@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="280" height="280" fill="none">
+  <style>
+    .spinner-outer {
+      transform-origin: 90px 90px;
+      animation: spinCW 1.35s linear infinite;
+    }
+    .spinner-inner {
+      transform-origin: 90px 90px;
+      animation: spinCCW 2.2s linear infinite;
+    }
+    .badge-breathe {
+      transform-origin: 90px 90px;
+      animation: breathe 2s ease-in-out infinite;
+    }
+    .pulse-ring {
+      transform-origin: 90px 90px;
+      animation: pulseHalo 2s ease-out infinite;
+    }
+    @keyframes spinCW {
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spinCCW {
+      to { transform: rotate(-360deg); }
+    }
+    @keyframes breathe {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.045); }
+    }
+    @keyframes pulseHalo {
+      0% { transform: scale(0.95); opacity: 0.55; }
+      100% { transform: scale(1.38); opacity: 0; }
+    }
+  </style>
+
+  <defs>
+    <linearGradient id="procGrad" x1="30" y1="30" x2="150" y2="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#2BB5C4"/>
+      <stop offset="100%" stop-color="#0066FF"/>
+    </linearGradient>
+    <linearGradient id="paisapeBadgeGrad" x1="48" y1="48" x2="132" y2="132" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2BB5C4"/>
+      <stop offset="100%" stop-color="#0066FF"/>
+    </linearGradient>
+    <linearGradient id="sheenGrad" x1="-100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <animate attributeName="x1" values="-120%;160%" dur="1.8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="-20%;260%" dur="1.8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <filter id="procShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#0066FF" flood-opacity="0.28"/>
+    </filter>
+    <clipPath id="roundClip">
+      <circle cx="90" cy="90" r="41"/>
+    </clipPath>
+  </defs>
+
+  <!-- Soft Processing Pulse -->
+  <circle class="pulse-ring" cx="90" cy="90" r="52" stroke="#38BDF8" stroke-width="2" fill="none"/>
+
+  <!-- Track Ring -->
+  <circle cx="90" cy="90" r="52" stroke="#E0F2FE" stroke-width="4.5" fill="none"/>
+
+  <!-- Continuous Spinning Outer Loader Arc -->
+  <g class="spinner-outer">
+    <circle cx="90" cy="90" r="52" stroke="url(#procGrad)" stroke-width="5" stroke-linecap="round" stroke-dasharray="110 220" fill="none"/>
+    <circle cx="90" cy="38" r="3.5" fill="#0066FF"/>
+  </g>
+
+  <!-- Counter-Rotating Inner Dashed Technical Ring -->
+  <g class="spinner-inner">
+    <circle cx="90" cy="90" r="46" stroke="#2BB5C4" stroke-width="1.5" stroke-dasharray="6 8" opacity="0.65" fill="none"/>
+  </g>
+
+  <!-- Round Official Branded Option 6 Paisape Shield-P Badge -->
+  <g class="badge-breathe" filter="url(#procShadow)">
+    <g clip-path="url(#roundClip)">
+      <circle cx="90" cy="90" r="41" fill="url(#paisapeBadgeGrad)"/>
+      <rect x="49" y="49" width="82" height="82" fill="url(#sheenGrad)"/>
+    </g>
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M90 60L113 68.5V87.5C113 102.5 103 114 90 118.5C77 114 67 102.5 67 87.5V68.5L90 60ZM80.5 73.5V103.5H87.8V92.8H93C99.5 92.8 104 88.6 104 83.2C104 77.8 99.5 73.5 93 73.5H80.5ZM87.8 80H92.5C95.1 80 96.8 81.3 96.8 83.2C96.8 85 95.1 86.3 92.5 86.3H87.8V80Z" fill="#FFFFFF"/>
+  </g>
+</svg>

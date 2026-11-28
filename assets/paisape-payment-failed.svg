@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="280" height="280" fill="none">
+  <style>
+    .ring-draw {
+      stroke-dasharray: 327;
+      stroke-dashoffset: 327;
+      transform-origin: 90px 90px;
+      transform: rotate(-90deg);
+      animation: drawCircle 3.4s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    .badge-shake {
+      transform-origin: 90px 90px;
+      animation: failShake 3.4s ease-in-out infinite;
+    }
+    .fail-badge-pop {
+      transform-origin: 120px 120px;
+      animation: failBadgePop 3.4s cubic-bezier(0.34, 1.56, 0.64, 1) infinite;
+    }
+    .cross-draw-1 {
+      stroke-dasharray: 18;
+      stroke-dashoffset: 18;
+      animation: drawCross1 3.4s ease-out infinite;
+    }
+    .cross-draw-2 {
+      stroke-dasharray: 18;
+      stroke-dashoffset: 18;
+      animation: drawCross2 3.4s ease-out infinite;
+    }
+    .ripple-fail {
+      transform-origin: 90px 90px;
+      animation: rippleFail 3.4s ease-out infinite;
+    }
+    @keyframes drawCircle {
+      0% { stroke-dashoffset: 327; opacity: 1; }
+      28%, 85% { stroke-dashoffset: 0; opacity: 1; }
+      95%, 100% { stroke-dashoffset: 0; opacity: 0; }
+    }
+    @keyframes failShake {
+      0%, 10% { transform: scale(0.84) translateX(0); opacity: 0.4; }
+      24% { transform: scale(1.03) translateX(0); opacity: 1; }
+      30% { transform: scale(1) translateX(-6px); }
+      35% { transform: scale(1) translateX(6px); }
+      40% { transform: scale(1) translateX(-4px); }
+      45% { transform: scale(1) translateX(4px); }
+      50%, 85% { transform: scale(1) translateX(0); opacity: 1; }
+      95%, 100% { transform: scale(0.88) translateX(0); opacity: 0; }
+    }
+    @keyframes failBadgePop {
+      0%, 26% { transform: scale(0); opacity: 0; }
+      38% { transform: scale(1.2); opacity: 1; }
+      46%, 85% { transform: scale(1); opacity: 1; }
+      95%, 100% { transform: scale(0); opacity: 0; }
+    }
+    @keyframes drawCross1 {
+      0%, 34% { stroke-dashoffset: 18; }
+      44%, 85% { stroke-dashoffset: 0; }
+      95%, 100% { stroke-dashoffset: 0; }
+    }
+    @keyframes drawCross2 {
+      0%, 40% { stroke-dashoffset: 18; }
+      50%, 85% { stroke-dashoffset: 0; }
+      95%, 100% { stroke-dashoffset: 0; }
+    }
+    @keyframes rippleFail {
+      0%, 24% { transform: scale(0.88); opacity: 0; }
+      32% { opacity: 0.65; }
+      75%, 100% { transform: scale(1.48); opacity: 0; }
+    }
+  </style>
+
+  <defs>
+    <linearGradient id="failRingGrad" x1="20" y1="20" x2="160" y2="160" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EF4444"/>
+      <stop offset="100%" stop-color="#F43F5E"/>
+    </linearGradient>
+    <linearGradient id="paisapeBadgeGrad" x1="48" y1="48" x2="132" y2="132" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2BB5C4"/>
+      <stop offset="100%" stop-color="#0066FF"/>
+    </linearGradient>
+    <filter id="failShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#EF4444" flood-opacity="0.28"/>
+    </filter>
+    <clipPath id="roundClip">
+      <circle cx="90" cy="90" r="41"/>
+    </clipPath>
+  </defs>
+
+  <!-- Alert Ripple -->
+  <circle class="ripple-fail" cx="90" cy="90" r="52" stroke="#EF4444" stroke-width="2.5" fill="none"/>
+
+  <!-- Outer Circular Error Ring -->
+  <circle cx="90" cy="90" r="52" stroke="#FEE2E2" stroke-width="4" fill="none" opacity="0.7"/>
+  <circle class="ring-draw" cx="90" cy="90" r="52" stroke="url(#failRingGrad)" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+
+  <!-- Round Official Branded Option 6 Paisape Shield-P Badge (with Shake) -->
+  <g class="badge-shake" filter="url(#failShadow)">
+    <g clip-path="url(#roundClip)">
+      <circle cx="90" cy="90" r="41" fill="url(#paisapeBadgeGrad)"/>
+      <circle cx="90" cy="90" r="41" fill="#EF4444" opacity="0.16"/>
+    </g>
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M90 60L113 68.5V87.5C113 102.5 103 114 90 118.5C77 114 67 102.5 67 87.5V68.5L90 60ZM80.5 73.5V103.5H87.8V92.8H93C99.5 92.8 104 88.6 104 83.2C104 77.8 99.5 73.5 93 73.5H80.5ZM87.8 80H92.5C95.1 80 96.8 81.3 96.8 83.2C96.8 85 95.1 86.3 92.5 86.3H87.8V80Z" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Popping Crimson Payment Failed X Badge -->
+  <g class="fail-badge-pop">
+    <circle cx="120" cy="120" r="14.5" fill="#EF4444" stroke="#FFFFFF" stroke-width="3.2"/>
+    <path class="cross-draw-1" d="M114.5 114.5L125.5 125.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
+    <path class="cross-draw-2" d="M125.5 114.5L114.5 125.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
+  </g>
+</svg>
