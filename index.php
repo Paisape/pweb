@@ -233,8 +233,8 @@
     <div class="rounded-3xl border border-white/90 bg-white/90 p-4 shadow-xl backdrop-blur space-y-3">
       <div class="flex items-center justify-between border-b border-slate-100 pb-2">
         <div class="flex items-center gap-2">
-          <div class="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-[#2BB5C4] to-[#0066FF] shadow-sm">
-            <svg class="h-5.5 w-5.5" viewBox="0 0 100 100" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M50 12L80 23V48C80 68 67.5 82.5 50 89C32.5 82.5 20 68 20 48V23L50 12ZM38 30V70H47.5V56H54C62.2 56 68 50.6 68 43.5C68 36.4 62.2 31 54 31H38ZM47.5 39.5H53.5C56.8 39.5 59 41.2 59 43.5C59 45.8 56.8 47.5 53.5 47.5H47.5V39.5Z" fill="#FFFFFF"/></svg>
+          <div class="flex h-8 w-8 items-center justify-center rounded-full shadow-sm overflow-hidden">
+            <img src="/assets/paisape-icon.svg" alt="Paisape" class="h-8 w-8" width="32" height="32" />
           </div>
           <div>
             <div class="text-[11px] font-extrabold text-ink">Paisape Orchestrator</div>
@@ -598,18 +598,16 @@
             </circle>
           </svg>
 
-          <!-- Center 3D Rotating Badge (Front: Security Shield, Back: Official Paisape Icon) -->
-          <div class="relative z-20 h-11 w-11 [perspective:600px]">
+          <!-- Center 3D Rotating Round Badge (Front: Security Shield, Back: Round Paisape Icon) -->
+          <div class="relative z-20 h-12 w-12 [perspective:600px]">
             <div class="relative h-full w-full animate-coin-flip [transform-style:preserve-3d]">
-              <!-- Front Face: Security Shield -->
-              <div class="absolute inset-0 flex items-center justify-center rounded-xl bg-gradient-to-tr from-[#0066FF] to-[#2BB5C4] text-white shadow-[0_8px_20px_rgba(0,102,255,0.35)] border border-white/40 [backface-visibility:hidden]">
+              <!-- Front Face: Round Security Shield -->
+              <div class="absolute inset-0 flex items-center justify-center rounded-full bg-gradient-to-tr from-[#0066FF] to-[#2BB5C4] text-white shadow-[0_8px_20px_rgba(0,102,255,0.35)] border-2 border-white/60 [backface-visibility:hidden]">
                 <svg class="h-5.5 w-5.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
               </div>
-              <!-- Back Face: Official Paisape Option 6 Shield-P Icon -->
-              <div class="absolute inset-0 flex items-center justify-center rounded-xl bg-gradient-to-br from-[#2BB5C4] to-[#0066FF] border border-white/40 shadow-[0_8px_20px_rgba(43,181,196,0.35)] [transform:rotateY(180deg)] [backface-visibility:hidden]">
-                <svg class="h-7 w-7" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path fill-rule="evenodd" clip-rule="evenodd" d="M50 10L82 22V48C82 69 68.5 84.5 50 91C31.5 84.5 18 69 18 48V22L50 10ZM37 29V71H47V56H54C62.8 56 69 50.2 69 42.5C69 34.8 62.8 29 54 29H37ZM47 38H53.5C57.1 38 59.5 39.8 59.5 42.5C59.5 45.2 57.1 47 53.5 47H47V38Z" fill="#FFFFFF"/>
-                </svg>
+              <!-- Back Face: Round Official Paisape Icon -->
+              <div class="absolute inset-0 flex items-center justify-center rounded-full shadow-[0_8px_20px_rgba(43,181,196,0.35)] border-2 border-white/60 overflow-hidden [transform:rotateY(180deg)] [backface-visibility:hidden]">
+                <img src="/assets/paisape-icon.svg" alt="Paisape" class="h-full w-full object-cover" width="48" height="48" />
               </div>
             </div>
           </div>
@@ -783,14 +781,17 @@
   if (payBtn && payLabel) {
     payBtn.addEventListener('click', function() {
       manualPauseUntil = Date.now() + 8000;
-      payLabel.textContent = 'Routed in 58ms ✓';
-      payBtn.classList.remove('bg-brand', 'hover:bg-brandDk');
-      payBtn.classList.add('bg-emerald-500');
+      payLabel.textContent = 'Processing...';
       setTimeout(function() {
-        payLabel.textContent = 'Pay ₹2,499';
-        payBtn.classList.remove('bg-emerald-500');
-        payBtn.classList.add('bg-brand', 'hover:bg-brandDk');
-      }, 1500);
+        payLabel.textContent = 'Routed in 58ms ✓';
+        payBtn.classList.remove('bg-brand', 'hover:bg-brandDk');
+        payBtn.classList.add('bg-emerald-500');
+        setTimeout(function() {
+          payLabel.textContent = 'Pay ₹2,499';
+          payBtn.classList.remove('bg-emerald-500');
+          payBtn.classList.add('bg-brand', 'hover:bg-brandDk');
+        }, 1500);
+      }, 500);
     });
   }
 })();

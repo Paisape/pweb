@@ -1,3 +1,25 @@
+<!-- Paisape Page Preloader -->
+<div id="paisape-loader" class="fixed inset-0 z-[100] flex items-center justify-center bg-[#F8FCFF] transition-opacity duration-400">
+  <img src="/assets/paisape-payment-processing.svg" alt="Loading Paisape..." class="h-24 w-24" width="96" height="96" />
+</div>
+<script>
+(function() {
+  var hidden = false;
+  function hideLoader() {
+    if (hidden) return;
+    hidden = true;
+    var el = document.getElementById('paisape-loader');
+    if (!el) return;
+    el.style.opacity = '0';
+    el.style.pointerEvents = 'none';
+    setTimeout(function() { if (el.parentNode) el.parentNode.removeChild(el); }, 420);
+  }
+  window.addEventListener('load', hideLoader);
+  document.addEventListener('DOMContentLoaded', function() { setTimeout(hideLoader, 250); });
+  setTimeout(hideLoader, 800);
+})();
+</script>
+
 <div id="progress" class="fixed top-0 left-0 z-[60] h-[3px] w-full bg-brand transition-transform duration-150"></div>
 <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[70] focus:rounded-lg focus:bg-brand focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white">Skip to content</a>
 
