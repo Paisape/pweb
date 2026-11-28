@@ -35,22 +35,22 @@
   <defs>
     <linearGradient id="procGrad" x1="30" y1="30" x2="150" y2="150" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#2BB5C4"/>
-      <stop offset="50%" stop-color="#38BDF8"/>
-      <stop offset="100%" stop-color="#0066FF"/>
+      <stop offset="65%" stop-color="#38CBD8"/>
+      <stop offset="100%" stop-color="#0A212D"/>
     </linearGradient>
-    <linearGradient id="paisapeBadgeGrad" x1="48" y1="48" x2="132" y2="132" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#2BB5C4"/>
-      <stop offset="100%" stop-color="#0066FF"/>
+    <linearGradient id="paisapeNavyGrad" x1="48" y1="48" x2="132" y2="132" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#103242"/>
+      <stop offset="100%" stop-color="#0A212D"/>
     </linearGradient>
     <linearGradient id="sheenGrad" x1="-100%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#2BB5C4" stop-opacity="0.28"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
       <animate attributeName="x1" values="-120%;160%" dur="1.8s" repeatCount="indefinite"/>
       <animate attributeName="x2" values="-20%;260%" dur="1.8s" repeatCount="indefinite"/>
     </linearGradient>
     <filter id="brandShadow" x="-25%" y="-25%" width="150%" height="150%">
-      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#0A212D" flood-opacity="0.22"/>
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#0A212D" flood-opacity="0.28"/>
     </filter>
     <clipPath id="roundClip">
       <circle cx="90" cy="90" r="41"/>
@@ -61,26 +61,29 @@
   <circle class="pulse-ring" cx="90" cy="90" r="52" stroke="#2BB5C4" stroke-width="2" fill="none"/>
 
   <!-- Track Ring -->
-  <circle cx="90" cy="90" r="52" stroke="#E0F2FE" stroke-width="4.5" fill="none"/>
+  <circle cx="90" cy="90" r="52" stroke="#D5EFF2" stroke-width="4.5" fill="none"/>
 
   <!-- Continuous Spinning Outer Loader Arc -->
   <g class="spinner-outer">
-    <circle cx="90" cy="90" r="52" stroke="url(#procGrad)" stroke-width="5" stroke-linecap="round" stroke-dasharray="110 220" fill="none"/>
-    <circle cx="90" cy="38" r="3.5" fill="#0A212D"/>
+    <circle cx="90" cy="90" r="52" stroke="url(#procGrad)" stroke-width="5" stroke-linecap="round" stroke-dasharray="115 215" fill="none"/>
+    <circle cx="90" cy="38" r="3.8" fill="#2BB5C4"/>
   </g>
 
   <!-- Counter-Rotating Inner Dashed Technical Ring -->
   <g class="spinner-inner">
-    <circle cx="90" cy="90" r="46" stroke="#0A212D" stroke-width="1.5" stroke-dasharray="6 8" opacity="0.25" fill="none"/>
+    <circle cx="90" cy="90" r="46" stroke="#0A212D" stroke-width="1.5" stroke-dasharray="6 8" opacity="0.3" fill="none"/>
   </g>
 
-  <!-- Round Official Branded Option 6 Paisape Shield-P Badge -->
+  <!-- Round Official Branded Paisape Badge (Deep Navy + White Shield + Exact Teal #2BB5C4 P) -->
   <g class="badge-breathe" filter="url(#brandShadow)">
     <g clip-path="url(#roundClip)">
-      <circle cx="90" cy="90" r="41" fill="url(#paisapeBadgeGrad)"/>
+      <circle cx="90" cy="90" r="41" fill="url(#paisapeNavyGrad)"/>
       <rect x="49" y="49" width="82" height="82" fill="url(#sheenGrad)"/>
     </g>
-    <circle cx="90" cy="90" r="41" stroke="#0A212D" stroke-opacity="0.12" stroke-width="1.5" fill="none"/>
-    <path fill-rule="evenodd" clip-rule="evenodd" d="M90 60L113 68.5V87.5C113 102.5 103 114 90 118.5C77 114 67 102.5 67 87.5V68.5L90 60ZM80.5 73.5V103.5H87.8V92.8H93C99.5 92.8 104 88.6 104 83.2C104 77.8 99.5 73.5 93 73.5H80.5ZM87.8 80H92.5C95.1 80 96.8 81.3 96.8 83.2C96.8 85 95.1 86.3 92.5 86.3H87.8V80Z" fill="#FFFFFF"/>
+    <circle cx="90" cy="90" r="41" stroke="#2BB5C4" stroke-opacity="0.45" stroke-width="1.5" fill="none"/>
+    <!-- White Shield -->
+    <path d="M90 60L113 68.5V87.5C113 102.5 103 114 90 118.5C77 114 67 102.5 67 87.5V68.5L90 60Z" fill="#FFFFFF"/>
+    <!-- Exact Paisape Cyan-Teal P -->
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M80.5 73.5V103.5H87.8V92.8H93C99.5 92.8 104 88.6 104 83.2C104 77.8 99.5 73.5 93 73.5H80.5ZM87.8 80H92.5C95.1 80 96.8 81.3 96.8 83.2C96.8 85 95.1 86.3 92.5 86.3H87.8V80Z" fill="#2BB5C4"/>
   </g>
 </svg>
