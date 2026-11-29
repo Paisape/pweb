@@ -30,7 +30,10 @@ if ($email) {
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Unsubscribe Newsletter — Paisape</title>
-<link rel="icon" type="image/svg+xml" href="/assets/paisape-logo.png" />
+<link rel="icon" type="image/svg+xml" href="/assets/paisape-icon.svg" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png" />
+<link rel="shortcut icon" href="/favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
 <script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased min-h-screen flex items-center justify-center p-4">

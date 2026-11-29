@@ -27,7 +27,10 @@
 <meta name="twitter:description" content="Learn what MID (Merchant Identification Number) and TID (Terminal Identification Number) mean in payment processing, how acquiring banks route transactions, and why managing them matters for fintechs &amp; merchants." />
 <meta name="twitter:image" content="https://paisape.in/assets/blog/blog_mid_tid.jpg" />
 
-  <link rel="icon" type="image/svg+xml" href="/assets/paisape-logo.png" />
+  <link rel="icon" type="image/svg+xml" href="/assets/paisape-icon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">

@@ -27,7 +27,10 @@
 <meta name="twitter:description" content="Comparing TRAI DLT-compliant SMS routing against Meta WhatsApp Cloud API webhooks for sub-2 second OTP delivery, transaction alerts, and interactive paymen..." />
 <meta name="twitter:image" content="https://paisape.in/assets/blog/blog_textzi_waba.jpg" />
 
-<link rel="icon" type="image/svg+xml" href="/assets/paisape-logo.png" />
+<link rel="icon" type="image/svg+xml" href="/assets/paisape-icon.svg" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png" />
+<link rel="shortcut icon" href="/favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

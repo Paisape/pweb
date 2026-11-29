@@ -28,7 +28,10 @@
 <meta name="twitter:description" content="A deep dive into NPCI's revised Merchant Discount Rate (MDR) rules for UPI transactions above Rs 2,000, 0.4% tier caps, essential service rates, 18% GST Input Tax Credit, and engineering adjustments for payment switches." />
 <meta name="twitter:image" content="https://paisape.in/assets/blog_upi_mdr.jpg" />
 
-<link rel="icon" type="image/svg+xml" href="/assets/paisape-logo.png" />
+<link rel="icon" type="image/svg+xml" href="/assets/paisape-icon.svg" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png" />
+<link rel="shortcut icon" href="/favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">

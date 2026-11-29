@@ -17,7 +17,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Intelligent Payment Switch � Paisape</title>
 <meta name="description" content="Take complete control of your transaction routing. Our high-throughput payment switch ensures maximum uptime by dynamically routing traffic across multiple" />
-<link rel="icon" type="image/svg+xml" href="/assets/paisape-logo.png" />
+<link rel="icon" type="image/svg+xml" href="/assets/paisape-icon.svg" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png" />
+<link rel="shortcut icon" href="/favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
