@@ -175,7 +175,7 @@
 <main id="main">
 
 <!-- Hero Section -->
-<section class="relative overflow-hidden bg-gradient-to-b from-[#EAF4FD] via-[#F4FAFE] to-white pt-28 pb-12 md:pt-36 md:pb-16">
+<section class="relative overflow-hidden bg-gradient-to-b from-[#EAF4FD] via-[#F4FAFE] to-white pt-20 pb-10 md:pt-24 md:pb-12">
   <div class="pointer-events-none absolute right-0 top-24 hidden h-[320px] w-[46%] rounded-3xl bg-gradient-to-br from-brand/15 via-brand/5 to-transparent blur-2xl lg:block"></div>
   <div class="pointer-events-none absolute -left-32 top-40 h-[380px] w-[380px] rounded-full bg-brand/[0.06] blur-3xl"></div>
 

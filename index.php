@@ -1029,86 +1029,166 @@
   </div>
 </section>
 
-<!-- ================= SOLUTIONS ================= -->
-<section id="solutions" class="bg-gradient-to-b from-white via-[#F5FAFE] to-white pt-6 pb-8 md:pt-8 md:pb-10">
+<!-- ================= SMART ROUTING & INSTANT FAILOVER ENGINE ================= -->
+<section id="solutions" class="bg-gradient-to-b from-white via-[#F5FAFE] to-white pt-10 pb-14 border-b border-slate-100">
   <div class="mx-auto max-w-site px-5">
-    <p data-reveal class="mb-3 text-center text-[11px] font-bold uppercase tracking-[0.24em] text-brand">
-      <span class="mr-2 inline-block h-px w-6 align-middle bg-brand"></span>Our Solutions
-    </p>
-    <h2 data-reveal data-delay="80" class="mx-auto max-w-3xl text-center font-display text-[27px] font-extrabold leading-tight tracking-tight text-ink sm:text-[34px]">
-      Everything you need to move money across India
-    </h2>
+    <div class="text-center max-w-3xl mx-auto mb-10">
+      <p data-reveal class="mb-3 text-[11px] font-bold uppercase tracking-[0.24em] text-brand">
+        <span class="mr-2 inline-block h-px w-6 align-middle bg-brand"></span>Autonomous Gateway Health &amp; Failover
+      </p>
+      <h2 data-reveal data-delay="80" class="font-display text-[28px] font-extrabold leading-tight tracking-tight text-ink sm:text-[38px]">
+        Sub-80ms Smart Routing &amp; Zero-Downtime Failover
+      </h2>
+      <p data-reveal data-delay="160" class="mt-4 text-[15px] leading-relaxed text-body">
+        Never lose a transaction to bank outages or gateway degradation. Paisape continuously monitors health telemetry across every acquirer rail, autonomously rerouting traffic before a checkout fails.
+      </p>
+    </div>
 
-    <div class="mt-7 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-      <article data-reveal data-delay="0" class="card-lift rounded-2xl border border-slate-100 bg-white p-6 shadow-sm">
-        <div class="mb-5 inline-flex h-10 w-10 items-center justify-center rounded-xl bg-brandLt text-brand">
-          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20"/></svg>
+    <!-- Interactive Failover Engine Visual Showcase -->
+    <div data-reveal data-delay="200" class="rounded-3xl border border-slate-200/80 bg-white p-6 sm:p-8 lg:p-10 shadow-xl relative overflow-hidden">
+      <!-- Glow ambient background -->
+      <div class="absolute -right-20 -top-20 h-72 w-72 rounded-full bg-brand/5 blur-3xl pointer-events-none"></div>
+      <div class="absolute -left-20 -bottom-20 h-72 w-72 rounded-full bg-cyan-400/5 blur-3xl pointer-events-none"></div>
+
+      <div class="grid gap-8 lg:grid-cols-12 lg:items-center">
+        <!-- Left: Live Rail Routing Telemetry Simulator -->
+        <div class="lg:col-span-7 space-y-4">
+          <div class="flex items-center justify-between pb-3 border-b border-slate-100">
+            <div class="flex items-center gap-2">
+              <span class="relative flex h-2.5 w-2.5">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
+              </span>
+              <span class="text-[12px] font-bold uppercase tracking-wider text-slate-700">Live Health Telemetry</span>
+            </div>
+            <span class="text-[11px] font-mono font-medium text-slate-500 bg-slate-100 px-2.5 py-1 rounded-full">Heartbeat: 250ms</span>
+          </div>
+
+          <!-- Rail 1: Primary Rail with Latency Spike Detection -->
+          <div class="relative rounded-2xl border border-amber-200 bg-amber-50/40 p-4 transition">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-white shadow-sm border border-slate-100">
+                  <img src="/assets/payu-logo.svg" alt="PayU" class="h-4 w-auto" width="50" height="18" />
+                </div>
+                <div>
+                  <div class="flex items-center gap-2">
+                    <span class="text-[13.5px] font-bold text-ink">Primary Acquirer (PayU)</span>
+                    <span class="inline-flex items-center gap-1 text-[10.5px] font-bold text-amber-700 bg-amber-100 px-2 py-0.5 rounded-full">
+                      <span class="h-1.5 w-1.5 rounded-full bg-amber-500 animate-pulse"></span> Degradation Detected
+                    </span>
+                  </div>
+                  <div class="text-[12px] text-slate-500 mt-0.5">Latency spike: 1,840ms &bull; SR drop threshold reached (&lt; 85%)</div>
+                </div>
+              </div>
+              <div class="text-right">
+                <div class="text-[11px] font-bold uppercase tracking-wider text-amber-700">Cascading Trigger</div>
+                <div class="text-[12px] font-mono text-slate-600 font-semibold">Failover in 48ms</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Rerouting Indicator Arrow -->
+          <div class="flex items-center justify-center -my-1">
+            <div class="flex items-center gap-2 px-3 py-1 rounded-full bg-brand/10 text-brand text-[11px] font-bold tracking-wide shadow-sm">
+              <svg class="h-3.5 w-3.5 animate-bounce" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
+              <span>Autonomous Sub-80ms Reroute Engaged</span>
+            </div>
+          </div>
+
+          <!-- Rail 2: Secondary Rail - Active Failover Destination -->
+          <div class="relative rounded-2xl border-2 border-emerald-400 bg-emerald-50/30 p-4 shadow-sm">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-white shadow-sm border border-slate-100">
+                  <img src="/assets/easebuzz-logo.svg" alt="Easebuzz" class="h-4 w-auto" width="65" height="18" />
+                </div>
+                <div>
+                  <div class="flex items-center gap-2">
+                    <span class="text-[13.5px] font-bold text-ink">Secondary Rail (Easebuzz)</span>
+                    <span class="inline-flex items-center gap-1 text-[10.5px] font-bold text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded-full">
+                      <span class="h-1.5 w-1.5 rounded-full bg-emerald-500"></span> Live Active Path
+                    </span>
+                  </div>
+                  <div class="text-[12px] text-slate-500 mt-0.5">Response: 54ms &bull; SR: 99.6% &bull; Zero Customer Drop-off</div>
+                </div>
+              </div>
+              <div class="text-right">
+                <div class="text-[11px] font-bold uppercase tracking-wider text-emerald-700">100% Routed</div>
+                <div class="text-[12px] font-mono text-emerald-600 font-bold">Transaction Success</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Rail 3: Warm Standby Rail -->
+          <div class="relative rounded-2xl border border-slate-200 bg-slate-50/60 p-3.5">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <div class="flex h-9 w-9 items-center justify-center rounded-xl bg-white shadow-sm border border-slate-100">
+                  <img src="/assets/zaakpay-logo.svg" alt="Zaakpay" class="h-3.5 w-auto" width="55" height="16" />
+                </div>
+                <div>
+                  <div class="flex items-center gap-2">
+                    <span class="text-[13px] font-semibold text-slate-700">Warm Standby Rail (Zaakpay)</span>
+                    <span class="text-[10.5px] font-medium text-slate-500 bg-slate-200/80 px-2 py-0.2 rounded-full">Standby Ready</span>
+                  </div>
+                  <div class="text-[11.5px] text-slate-500 mt-0.5">Response: 68ms &bull; SR: 99.1% &bull; Ready for Overflow</div>
+                </div>
+              </div>
+              <div class="text-right">
+                <div class="text-[11px] font-medium text-slate-500">Dynamic Weight: 10%</div>
+              </div>
+            </div>
+          </div>
         </div>
-        <h3 class="font-display text-[15px] font-bold text-ink">Payment Collection</h3>
-        <p class="mt-2 text-[13px] leading-relaxed text-body">UPI, cards, wallets &amp; BNPL via a single integration</p>
-        <a href="/qr-code-solution" class="mt-5 inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand">Learn more <span class="arrow">&rarr;</span></a>
-      </article>
-      <article data-reveal data-delay="80" class="card-lift rounded-2xl border border-slate-100 bg-white p-6 shadow-sm">
-        <div class="mb-5 inline-flex h-10 w-10 items-center justify-center rounded-xl bg-brandLt text-brand">
-          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+
+        <!-- Right: Key Orchestration Advantages & Metric Badges -->
+        <div class="lg:col-span-5 flex flex-col justify-between h-full bg-[#0A212D] text-white rounded-2xl p-6 sm:p-7 relative overflow-hidden">
+          <div class="absolute -right-10 -bottom-10 h-40 w-40 bg-brand/20 rounded-full blur-2xl pointer-events-none"></div>
+
+          <div>
+            <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-white/10 text-brand text-[11px] font-bold uppercase tracking-wider">
+              <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+              Enterprise Orchestration
+            </div>
+            <h3 class="font-display text-[22px] font-bold text-white mt-4 leading-snug">
+              Maximize Revenue with Intelligent Multi-Rail Routing
+            </h3>
+            <p class="text-[13px] leading-relaxed text-slate-300 mt-2.5">
+              Paisape sits between your application and multiple acquirers. Configure dynamic routing rules based on cost, card issuer BIN, transaction value, and real-time bank health.
+            </p>
+
+            <div class="mt-6 grid grid-cols-2 gap-3">
+              <div class="rounded-xl bg-white/5 border border-white/10 p-3">
+                <div class="text-[20px] font-extrabold text-white font-display">+14.2%</div>
+                <div class="text-[11px] text-slate-300 mt-0.5">Average SR Uplift</div>
+              </div>
+              <div class="rounded-xl bg-white/5 border border-white/10 p-3">
+                <div class="text-[20px] font-extrabold text-brand font-display">&lt; 80ms</div>
+                <div class="text-[11px] text-slate-300 mt-0.5">Failover Latency</div>
+              </div>
+              <div class="rounded-xl bg-white/5 border border-white/10 p-3">
+                <div class="text-[20px] font-extrabold text-white font-display">99.999%</div>
+                <div class="text-[11px] text-slate-300 mt-0.5">Orchestrator Uptime</div>
+              </div>
+              <div class="rounded-xl bg-white/5 border border-white/10 p-3">
+                <div class="text-[20px] font-extrabold text-emerald-400 font-display">0 Lock-in</div>
+                <div class="text-[11px] text-slate-300 mt-0.5">Own Your Merchant Accounts</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-5 border-t border-white/10 flex items-center justify-between">
+            <a href="/payment-orchestrator" class="inline-flex items-center gap-2 rounded-xl bg-brand px-5 py-2.5 text-[13px] font-bold text-white hover:bg-brand/90 transition shadow-lg shadow-brand/20">
+              Explore Payment Orchestrator <span class="arrow">&rarr;</span>
+            </a>
+            <span class="text-[11px] text-slate-400 hidden sm:inline">Plug-and-play SDKs</span>
+          </div>
         </div>
-        <h3 class="font-display text-[15px] font-bold text-ink">Disbursement &amp; Payout</h3>
-        <p class="mt-2 text-[13px] leading-relaxed text-body">IMPS, NEFT, RTGS &amp; UPI bulk transfers at scale</p>
-        <a href="/upi" class="mt-5 inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand">Learn more <span class="arrow">&rarr;</span></a>
-      </article>
-      <article data-reveal data-delay="160" class="card-lift rounded-2xl border border-slate-100 bg-white p-6 shadow-sm">
-        <div class="mb-5 inline-flex h-10 w-10 items-center justify-center rounded-xl bg-brandLt text-brand">
-          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M21 2v6h-6M3 22v-6h6"/><path d="M3.5 9a9 9 0 0 1 14.9-3.4L21 8M21 15a9 9 0 0 1-14.9 3.4L3 16"/></svg>
-        </div>
-        <h3 class="font-display text-[15px] font-bold text-ink">Automated Reconciliation</h3>
-        <p class="mt-2 text-[13px] leading-relaxed text-body">AI-powered 2-way &amp; 3-way recon with MIS dashboards</p>
-        <a href="/reconciliation-solution" class="mt-5 inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand">Learn more <span class="arrow">&rarr;</span></a>
-      </article>
-      <article data-reveal data-delay="240" class="card-lift rounded-2xl border border-slate-100 bg-white p-6 shadow-sm">
-        <div class="mb-5 inline-flex h-10 w-10 items-center justify-center rounded-xl bg-brandLt text-brand">
-          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M3 21h18M4 21V10l8-6 8 6v11M9 21v-6h6v6"/></svg>
-        </div>
-        <h3 class="font-display text-[15px] font-bold text-ink">TSP for Banks &amp; NBFCs</h3>
-        <p class="mt-2 text-[13px] leading-relaxed text-body">Enterprise-grade UPI switch, IMPS &amp; CBS middleware</p>
-        <a href="/switching-solution" class="mt-5 inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand">Learn more <span class="arrow">&rarr;</span></a>
-      </article>
-      <article data-reveal data-delay="0" class="card-lift rounded-2xl border border-slate-100 bg-white p-6 shadow-sm">
-        <div class="mb-5 inline-flex h-10 w-10 items-center justify-center rounded-xl bg-brandLt text-brand">
-          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="m13 2-9 12h7l-1 8 9-12h-7l1-8z"/></svg>
-        </div>
-        <h3 class="font-display text-[15px] font-bold text-ink">Orchestration Engine</h3>
-        <p class="mt-2 text-[13px] leading-relaxed text-body">AI-driven multi-PSP routing for near-zero downtime</p>
-        <a href="/switching-solution" class="mt-5 inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand">Learn more <span class="arrow">&rarr;</span></a>
-      </article>
-      <article data-reveal data-delay="80" class="card-lift rounded-2xl border border-slate-100 bg-white p-6 shadow-sm">
-        <div class="mb-5 inline-flex h-10 w-10 items-center justify-center rounded-xl bg-brandLt text-brand">
-          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 1 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>
-        </div>
-        <h3 class="font-display text-[15px] font-bold text-ink">Unified Gateway</h3>
-        <p class="mt-2 text-[13px] leading-relaxed text-body">One API for all payment methods and banks</p>
-        <a href="/upi" class="mt-5 inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand">Learn more <span class="arrow">&rarr;</span></a>
-      </article>
-      <article data-reveal data-delay="160" class="card-lift rounded-2xl border border-slate-100 bg-white p-6 shadow-sm">
-        <div class="mb-5 inline-flex h-10 w-10 items-center justify-center rounded-xl bg-brandLt text-brand">
-          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.7 11.4a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.6L21 7H6"/></svg>
-        </div>
-        <h3 class="font-display text-[15px] font-bold text-ink">Custom Branded Checkout</h3>
-        <p class="mt-2 text-[13px] leading-relaxed text-body">White-label, conversion-optimised checkout flows</p>
-        <a href="/pos-solution" class="mt-5 inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand">Learn more <span class="arrow">&rarr;</span></a>
-      </article>
-      <article data-reveal data-delay="240" class="card-lift rounded-2xl border border-slate-100 bg-white p-6 shadow-sm">
-        <div class="mb-5 inline-flex h-10 w-10 items-center justify-center rounded-xl bg-brandLt text-brand">
-          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M3 21h18M7 21V11M12 21V4M17 21v-7"/></svg>
-        </div>
-        <h3 class="font-display text-[15px] font-bold text-ink">Analytics &amp; MIS</h3>
-        <p class="mt-2 text-[13px] leading-relaxed text-body">Real-time dashboards and automated MIS reports</p>
-        <a href="/reconciliation-solution" class="mt-5 inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand">Learn more <span class="arrow">&rarr;</span></a>
-      </article>
+      </div>
     </div>
   </div>
 </section>
-
-<!-- ================= CHALLENGES ================= -->
 
 <!-- ================= INDUSTRY SOLUTIONS TABS ================= -->
 <section id="industry-solutions" class="bg-slate-50 border-y border-slate-100 py-8 md:py-12">

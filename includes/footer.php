@@ -10,8 +10,9 @@
         </p>
         <!-- Verified Trust & Compliance Badges Grid -->
         <div class="mt-5 flex flex-wrap items-center gap-2">
-          <a href="https://pmny.in/er1smJcqj6z5" target="_blank" rel="noopener" class="transition hover:scale-105 shrink-0" aria-label="PayU Certified Partner Verification">
-            <img width="80" height="80" src="https://partner.payu.in/packs/media/icons/certified-partner-9aa55562.png" alt="PayU Certified Partner" class="h-10 w-auto rounded-lg drop-shadow" />
+          <a href="https://pmny.in/er1smJcqj6z5" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-2.5 py-1.5 rounded-lg bg-white/95 hover:bg-white transition hover:scale-105 shrink-0 shadow-sm border border-white/20" aria-label="PayU Certified Partner Verification">
+            <img width="54" height="20" src="/assets/payu-logo.svg" alt="PayU" class="h-5 w-auto" />
+            <span class="text-[10px] font-semibold text-slate-700 leading-none tracking-tight">Certified Partner</span>
           </a>
           <a href="https://www.iafcertsearch.org/certification/RC4pwKgEYuifFY9MQAMuaxjM" target="_blank" rel="noopener" class="transition hover:scale-105 shrink-0" aria-label="ISO 9001:2015 IAF Verification">
             <img width="160" height="50" src="/assets/iso-9001-logo.svg" alt="ISO 9001:2015 Certified" class="h-10 w-auto rounded-xl shadow-sm" />
@@ -22,6 +23,21 @@
           <a href="/assets/startup-india-certificate.pdf" target="_blank" rel="noopener" class="transition hover:scale-105 shrink-0" aria-label="DPIIT Startup India Recognition Certificate DIPP282292">
             <img width="190" height="50" src="/assets/startup-india-logo.svg" alt="DPIIT Recognized Startup DIPP282292" class="h-10 w-auto rounded-xl shadow-sm" />
           </a>
+        </div>
+        <!-- Integrated Routing & Acquirer Network -->
+        <div class="mt-4 pt-3 border-t border-white/10">
+          <p class="text-[10px] font-semibold uppercase tracking-wider text-slate-400 mb-2">Integrated Acquirers &amp; Rails</p>
+          <div class="flex flex-wrap items-center gap-2">
+            <a href="/payment-orchestrator" class="inline-flex items-center px-2 py-1 rounded-md bg-white/90 hover:bg-white transition" title="PayU Integration">
+              <img src="/assets/payu-logo.svg" alt="PayU" class="h-3.5 w-auto" width="46" height="16" />
+            </a>
+            <a href="/payment-orchestrator" class="inline-flex items-center px-2 py-1 rounded-md bg-white/90 hover:bg-white transition" title="Easebuzz Integration">
+              <img src="/assets/easebuzz-logo.svg" alt="Easebuzz" class="h-3.5 w-auto" width="65" height="16" />
+            </a>
+            <a href="/payment-orchestrator" class="inline-flex items-center px-2 py-1 rounded-md bg-white/90 hover:bg-white transition" title="Zaakpay Integration">
+              <img src="/assets/zaakpay-logo.svg" alt="Zaakpay" class="h-3.5 w-auto" width="54" height="16" />
+            </a>
+          </div>
         </div>
       </div>
 
