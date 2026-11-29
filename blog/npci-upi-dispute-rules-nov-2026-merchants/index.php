@@ -119,9 +119,6 @@
     <!-- Handwritten Sketchnote Cover -->
     <figure class="my-8 overflow-hidden rounded-2xl border border-slate-200/90 bg-white p-2 shadow-sm">
       <img src="/assets/blog/blog_npci_upi_dispute_rules_handwritten.jpg" alt="Handwritten sketchnote illustrating NPCI UPI Dispute Rules OC 240 and 241 effective November 25, 2026" class="w-full h-auto rounded-xl" />
-      <figcaption class="px-2 pt-2.5 pb-1 text-xs text-slate-500">
-        Field sketch: How a UPI dispute now travels through NPCI&rsquo;s URCS switch under OC No. 240 &amp; 241.
-      </figcaption>
     </figure>
 
     <!-- Language Selector Bar -->
