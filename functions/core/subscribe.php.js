@@ -2,7 +2,7 @@ import { json, isAllowedOrigin, escapeHtml, readFields, EMAIL_RE } from '../../l
 
 export async function onRequestPost(context) {
   try {
-    if (!isAllowedOrigin(context.request)) {
+    if (!isAllowedOrigin(context.request, context.env)) {
       return json('error', 'Cross-origin request rejected.', 403);
     }
 
@@ -14,11 +14,15 @@ export async function onRequestPost(context) {
       return json('error', 'Please enter a valid email address.', 400);
     }
 
+    const success = json('success', 'Thank you for subscribing! You are on the list.');
     let recorded = false;
 
     // Durable store: bind a KV namespace named SUBSCRIBERS in Cloudflare Pages settings.
     const store = context.env.SUBSCRIBERS;
     if (store) {
+      // Already subscribed: same visitor message, but no rewrite and no notification email.
+      const existing = await store.get(email, 'json').catch(() => null);
+      if (existing && existing.status === 'active') return success;
       await store.put(email, JSON.stringify({ source, status: 'active', subscribed_at: new Date().toISOString() }));
       recorded = true;
     }
@@ -43,7 +47,7 @@ export async function onRequestPost(context) {
       return json('error', 'Subscription is temporarily unavailable. Please try again later.', 503);
     }
 
-    return json('success', 'Thank you for subscribing! You are on the list.');
+    return success;
   } catch {
     return json('error', 'Subscription failed. Please try again.', 500);
   }

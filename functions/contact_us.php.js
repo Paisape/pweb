@@ -6,7 +6,7 @@ export async function onRequestPost(context) {
   try {
     const { request, env } = context;
 
-    if (!isAllowedOrigin(request)) {
+    if (!isAllowedOrigin(request, env)) {
       return json('error', 'Cross-origin request rejected.', 403);
     }
 
