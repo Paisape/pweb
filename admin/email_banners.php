@@ -25,6 +25,7 @@ $daysList = [
 
 // Handle File Upload for Day-Wise Banner
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action']) && $_POST['action'] === 'upload_banner') {
+    verify_csrf();
     $targetDay = strtolower(trim($_POST['target_day'] ?? ''));
 
     if (isset($daysList[$targetDay]) && isset($_FILES['banner_file']) && $_FILES['banner_file']['error'] === UPLOAD_ERR_OK) {
@@ -33,7 +34,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action']) && $_POST['
         $fileExt  = strtolower(pathinfo($fileName, PATHINFO_EXTENSION));
 
         $allowedExts = ['png', 'jpg', 'jpeg', 'webp'];
-        if (in_array($fileExt, $allowedExts)) {
+        $imageInfo = @getimagesize($fileTmp);
+        if (in_array($fileExt, $allowedExts) && $imageInfo !== false) {
             // Remove existing banner files for this day
             foreach ($allowedExts as $ext) {
                 $oldFile = "{$bannersDir}/{$targetDay}.{$ext}";
@@ -133,6 +135,7 @@ require_once __DIR__ . '/layout/header.php';
 
                 <div class="p-4 bg-white">
                     <form method="POST" action="/admin/email_banners.php" enctype="multipart/form-data" class="space-y-3">
+                        <input type="hidden" name="csrf_token" value="<?= $_SESSION['csrf_token'] ?>">
                         <input type="hidden" name="action" value="upload_banner">
                         <input type="hidden" name="target_day" value="<?= $dayKey ?>">
 

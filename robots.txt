@@ -1,5 +1,7 @@
 # robots.txt for Paisape (https://paisape.in)
 User-agent: *
+Disallow: /admin/
+Disallow: /api/
 Allow: /
 
 # Explicit AI Search Engine & LLM Crawlers Permissions (GEO)

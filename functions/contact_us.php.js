@@ -9,6 +9,15 @@ function escapeHtml(str) {
 
 export async function onRequestPost(context) {
   try {
+    // Cross-origin request forgery protection
+    const origin = context.request.headers.get('origin') || '';
+    if (origin && !origin.includes('paisape.in') && !origin.includes('paisape.pages.dev') && !origin.includes('localhost')) {
+      return new Response(JSON.stringify({ status: 'error', message: 'Cross-origin request rejected.' }), {
+        status: 403,
+        headers: { 'Content-Type': 'application/json' }
+      });
+    }
+
     const contentType = context.request.headers.get('content-type') || '';
     let name = '';
     let email = '';
@@ -51,6 +60,13 @@ export async function onRequestPost(context) {
 
     if (!name || !email || !message) {
       return new Response(JSON.stringify({ status: 'error', message: 'Please fill in all required fields.' }), {
+        status: 400,
+        headers: { 'Content-Type': 'application/json' }
+      });
+    }
+
+    if (name.length > 100 || email.length > 254 || phone.length > 20 || company.length > 100 || message.length > 5000) {
+      return new Response(JSON.stringify({ status: 'error', message: 'Input exceeds maximum allowed length.' }), {
         status: 400,
         headers: { 'Content-Type': 'application/json' }
       });

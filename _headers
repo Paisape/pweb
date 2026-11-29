@@ -2,6 +2,15 @@
   X-Content-Type-Options: nosniff
   X-Frame-Options: SAMEORIGIN
   Referrer-Policy: strict-origin-when-cross-origin
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(self "https://*.payu.in" "https://*.easebuzz.in" "https://*.zaakpay.com")
+  Cross-Origin-Opener-Policy: same-origin-allow-popups
+
+/_redirects
+  X-Robots-Tag: noindex
+
+/_headers
+  X-Robots-Tag: noindex
 
 /email-banner.png
   Cache-Control: no-cache, no-store, must-revalidate, max-age=0
