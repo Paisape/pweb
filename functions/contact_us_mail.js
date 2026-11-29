@@ -64,7 +64,7 @@ export async function onRequestPost(context) {
         'Content-Type': 'application/json'
       },
       body: JSON.stringify({
-        from: 'Paisape Website <notifications@paisape.in>',
+        from: 'Paisape Website <notifications@mail.paisape.in>',
         to: ['info@paisape.in'],
         reply_to: email,
         subject: `New Lead from Website: ${safeName}`,
