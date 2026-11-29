@@ -18,7 +18,21 @@ if (!$email) {
 
 try {
     $pdo = getDB();
-    $stmt = $pdo->prepare("INSERT INTO subscribers (email, source) VALUES (?, ?) ON DUPLICATE KEY UPDATE status = 'active'");
+    // Check if email already exists
+    $check = $pdo->prepare("SELECT id, status FROM subscribers WHERE email = ?");
+    $check->execute([$email]);
+    $existing = $check->fetch();
+
+    if ($existing) {
+        if ($existing['status'] === 'unsubscribed') {
+            echo json_encode(['status' => 'info', 'message' => 'This address was previously unsubscribed. To respect your privacy, please contact support to reactivate.']);
+            exit;
+        }
+        echo json_encode(['status' => 'success', 'message' => 'You are already subscribed!']);
+        exit;
+    }
+
+    $stmt = $pdo->prepare("INSERT INTO subscribers (email, source, status) VALUES (?, ?, 'active')");
     $stmt->execute([$email, $source]);
     
     echo json_encode(['status' => 'success', 'message' => 'Thank you for subscribing! You are on the list.']);

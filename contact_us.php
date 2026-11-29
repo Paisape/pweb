@@ -71,6 +71,21 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['updte']) && $_POST['u
 		exit;
 	}
 	$Phone = $clean_phone;
+	$phone = $clean_phone;
+	$company = $subject;
+	$message = $message_body;
+
+	// 1b. Strict Email Validation
+	if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
+		$error_msg = "Please enter a valid business email address.";
+		if ($is_ajax) {
+			header('Content-Type: application/json');
+			echo json_encode(['status' => 'error', 'message' => $error_msg]);
+			exit;
+		}
+		header("Location: /contact?error=" . urlencode($error_msg));
+		exit;
+	}
 
 	// 2. Strict Anti-Gibberish & Input Length Validation
 	if (strlen($name) < 3 || is_gibberish_text($name)) {
@@ -193,6 +208,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['updte']) && $_POST['u
 			header("Location: /contact?error=" . urlencode($error_msg));
 			exit;
 		}
+	}
+
 	// Save lead to database
 	if (function_exists('getDB')) {
 		try {

@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 
 function querys($sql) {
     $con = connect_database();
@@ -293,110 +293,7 @@ function mail_attachment($filename, $path, $mailto, $from_mail, $from_name, $rep
 ##################################################################
 
 
-###################################################################
-//Start of function to Google send mail to the clients
-##################################################################
 
-
-function sendgooglemail($email_from, $email_to, $email_subject, $email_message) {
-
-  require_once 'PHPMailerAutoload.php';
-    @include_once __DIR__ . '/../config.php';
-
-  $mail = new PHPMailer;
-
-    //$mail->SMTPDebug = 2;                                     // Enable verbose debug output
-
-    $mail->isSMTP();                                       // Set mailer to use SMTP
-    $mail->Host = 'smtp.gmail.com';        // Specify main and backup SMTP servers
-    $mail->SMTPAuth = true;                                // Enable SMTP authentication
-    $mail->Username = 'bhanguz1510@gmail.com';                // SMTP username
-    $mail->Password = 'apou npnv xixb zwcs';                          // SMTP password
-    $mail->SMTPSecure = 'tls';                            // Enable TLS encryption, `ssl` also accepted
-    $mail->Port = 587;                                    // TCP port to connect to
-    $mail->setFrom('bhanguz1510@gmail.com');
-
-    $mail->addAddress($email_to);     // Add a recipient
-    $mail->addReplyTo('bhanguz1510@gmail.com');
-
-    //$mail->addAttachment('/var/tmp/file.tar.gz');         // Add attachments
-    //$mail->addAttachment('/tmp/image.jpg', 'new.jpg');    // Optional name
-    $mail->isHTML(true);                                  // Set email format to HTML
-
-    $mail->Subject = $email_subject;
-
-    $mail->Body = $email_message;
-
-    //$mail->Send();    
-
-    if (!$mail->send()) {
-        //echo 'Message could not be sent.';
-        //echo 'Mailer Error: ' . $mail->ErrorInfo;
-    } else {
-        //echo 'Message has been sent';
-        //$trv = 'Message has been sent';
-    }
-
-}
-
-###################################################################
-//End of Google mail function
-##################################################################
-
-
-
-###################################################################
-//Start of function to Server send mail to the clients
-##################################################################
-
-
-function sendmail($email_from, $email_to, $email_subject, $email_message, $sender_name = 'Bhanguz') {
-
-  require_once 'PHPMailerAutoload.php';
-    @include_once __DIR__ . '/../config.php';
-
-  $mail = new PHPMailer;
-
-    //$mail->SMTPDebug = 2;
-
-    $mail->isSMTP();
-    $mail->Host = 'depro4.fcomet.com';
-    $mail->SMTPAuth = true;
-    $mail->Username = 'hr@bhanguz.co.za';
-    $mail->Password = 'J2r4EBb0&C~D';
-    $mail->SMTPSecure = 'ssl';
-    $mail->Port = 465;
-    $mail->setFrom('hr@bhanguz.co.za');
-
-    $mail->addAddress($email_to);     // Add a recipient
-    $mail->setFrom('hr@bhanguz.co.za', $sender_name);
-    $mail->addReplyTo('hr@bhanguz.co.za');
-
-    //$mail->addBcc("rks291999@gmail.com");
-
-    //$mail->addAttachment('/var/tmp/file.tar.gz');
-    //$mail->addAttachment('/tmp/image.jpg', 'new.jpg');
-    $mail->isHTML(true);
-
-    $mail->Subject = $email_subject;
-
-    $mail->Body = $email_message;
-
-    //$mail->Send();    
-
-    if (!$mail->send()) {
-        // echo 'Message could not be sent.';
-        // echo 'Mailer Error: ' . $mail->ErrorInfo;
-    } else {
-        // echo 'Message has been sent';
-        // $trv = 'Message has been sent';
-    }
-
-}
-
-###################################################################
-//End of Server mail function
-##################################################################
 
 
 ###############################################################

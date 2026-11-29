@@ -16,7 +16,7 @@ function send_smtp_mail($email_to, $email_subject, $email_message) {
     $smtp_user = getenv('RESEND_USER') ?: (getenv('SMTP_USER') ?: ($db_settings['smtp_user'] ?? 'resend'));
     $smtp_pass = getenv('RESEND_API_KEY') ?: (getenv('SMTP_PASS') ?: ($db_settings['smtp_pass'] ?? ''));
     $smtp_port = getenv('SMTP_PORT') ?: ($db_settings['smtp_port'] ?? 587);
-    $smtp_from = getenv('SMTP_FROM') ?: ($db_settings['smtp_from'] ?? 'paispe@mail.paisape.in');
+    $smtp_from = getenv('SMTP_FROM') ?: ($db_settings['smtp_from'] ?? 'paisape@mail.paisape.in');
     $smtp_from_name = getenv('SMTP_FROM_NAME') ?: ($db_settings['smtp_from_name'] ?? 'Paisape Support');
 
     $mail = new PHPMailer; 

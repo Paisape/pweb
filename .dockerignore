@@ -1,6 +1,9 @@
-# Version control
+# Version control & environments
 .git/
 .gitignore
+.env
+.env.*
+config.php
 
 # Admin and internal tools
 admin/

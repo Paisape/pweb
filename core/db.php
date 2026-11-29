@@ -87,7 +87,6 @@ function ensureDBTables($pdo) {
                 created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
             );
 
-            INSERT IGNORE INTO admin_users (username, password) VALUES ('admin', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi');
             INSERT IGNORE INTO settings (setting_key, setting_value) VALUES ('site_name', 'Paisape');
             INSERT IGNORE INTO settings (setting_key, setting_value) VALUES ('contact_email', 'hello@paisape.in');
         ");

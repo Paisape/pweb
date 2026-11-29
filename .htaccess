@@ -15,6 +15,13 @@ Redirect 301 /index.html /
 # Enable rewrite engine
 RewriteEngine On
 
+# Block access to hidden files/directories (.env, .git, etc.) except .well-known
+RewriteRule (^|/)\.(?!well-known/) - [F,L]
+<FilesMatch "^(\.env|config\.php|composer\.(json|lock)|.*\.sql|.*\.log)$">
+  Order allow,deny
+  Deny from all
+</FilesMatch>
+
 # Force HTTPS if requested via plain HTTP behind reverse proxy
 RewriteCond %{HTTP:X-Forwarded-Proto} =http
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]

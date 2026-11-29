@@ -2,7 +2,9 @@
 // Microsoft 365 Dynamic Day-Wise Email Banner Router
 date_default_timezone_set('Asia/Kolkata');
 
-$requested_day = isset($_GET['day']) ? strtolower(trim($_GET['day'])) : strtolower(date('l'));
+$valid_days = ['monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday'];
+$input_day = isset($_GET['day']) ? strtolower(trim($_GET['day'])) : '';
+$requested_day = in_array($input_day, $valid_days, true) ? $input_day : strtolower(date('l'));
 
 $banners_dir = __DIR__ . '/../assets/banners';
 $fallback_file = __DIR__ . '/../assets/paisape-email-banner.png';
