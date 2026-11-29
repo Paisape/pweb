@@ -28,7 +28,7 @@ export async function onRequestPost(context) {
           'Content-Type': 'application/json'
         },
         body: JSON.stringify({
-          from: 'Paisape Website <notifications@paisape.in>',
+          from: 'Paisape Website <notifications@mail.paisape.in>',
           to: ['info@paisape.in'],
           subject: `New Newsletter Subscriber: ${email}`,
           html: `<p>New subscriber joined your newsletter list from the blog:</p><p><strong>${email}</strong></p>`

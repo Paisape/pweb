@@ -147,6 +147,7 @@ function walkAndCompile(dir) {
     if (stat.isDirectory()) {
       count += walkAndCompile(fullPath);
     } else if (item.endsWith('.php') || item.endsWith('.html')) {
+      if (['contact_us.php', 'contact_us_mail.php', 'contact_autoreply_mail.php', 'include.php'].includes(item)) continue;
       const relPath = path.relative(root, fullPath);
       let outRelPath = relPath.replace(/\.php$/, '.html');
       const outPath = path.join(dist, outRelPath);
