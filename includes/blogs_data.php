@@ -6,6 +6,17 @@
 function get_all_blogs() {
     $static_blogs = [
         [
+            'slug' => 'npci-upi-dispute-rules-nov-2026-merchants',
+            'url' => '/blog/npci-upi-dispute-rules-nov-2026-merchants',
+            'title' => 'NPCI Just Rewrote UPI Dispute Rules (Effective Nov 25) — Here’s What Actually Changes for Merchants',
+            'image' => '/assets/blog/blog_npci_upi_dispute_rules_handwritten.jpg',
+            'category' => 'Fintech News • NPCI Circular',
+            'read_time' => '7 min read',
+            'date' => '29 Nov 2026',
+            'timestamp' => strtotime('2026-11-29 17:35:00'),
+            'description' => "Two quiet circulars from NPCI — OC No. 240 and OC No. 241 — went live in the UPI dispute switch on November 25, 2026. Here is the plain-English breakdown of Wrong Payment Reversal Requests, deemed-approved TCC rules, new URCS reason codes, and the evidence merchants must keep ready."
+        ],
+        [
             'slug' => 'ai-chargeback-arbitration-prevention-engine',
             'url' => '/blog/ai-chargeback-arbitration-prevention-engine',
             'title' => 'Real-Time AI Chargeback Defense: Visa CE 3.0 & Automated Dispute Arbitration',
