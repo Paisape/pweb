@@ -166,6 +166,19 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['updte']) && $_POST['u
 
 	// 3. Canonical Cloudflare Turnstile Verification
 	$turnstile_secret = getenv('TURNSTILE_SECRET') ?: ($_ENV['TURNSTILE_SECRET'] ?? $_SERVER['TURNSTILE_SECRET'] ?? '');
+	if (empty($turnstile_secret)) {
+		// Fail closed: never accept submissions without bot verification.
+		error_log('TURNSTILE_SECRET is not configured; rejecting contact submission.');
+		$error_msg = "Contact service is temporarily unavailable.";
+		if ($is_ajax) {
+			http_response_code(503);
+			header('Content-Type: application/json');
+			echo json_encode(['status' => 'error', 'message' => $error_msg]);
+			exit;
+		}
+		header("Location: /contact?error=" . urlencode($error_msg));
+		exit;
+	}
 	if (!empty($turnstile_secret)) {
 		$turnstile_token = $_POST['cf-turnstile-response'] ?? '';
 		if (empty($turnstile_token)) {

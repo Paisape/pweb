@@ -26,7 +26,6 @@ services:
       - MYSQL_DATABASE=paisape_db
     volumes:
       - db_data:/var/lib/mysql
-      - ./admin/init.sql:/docker-entrypoint-initdb.d/init.sql
 
 volumes:
   db_data:

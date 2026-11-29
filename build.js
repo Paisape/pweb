@@ -141,13 +141,14 @@ function walkAndCompile(dir) {
   let count = 0;
   const list = fs.readdirSync(dir);
   for (const item of list) {
-    if (['node_modules', '.git', 'dist', 'admin', 'includes', 'core', 'scripts', '.agents'].includes(item)) continue;
+    if (['node_modules', '.git', '.github', 'dist', 'admin', 'includes', 'core', 'scripts', '.agents', 'api', 'functions', 'lib', 'docker'].includes(item)) continue;
     const fullPath = path.join(dir, item);
     const stat = fs.statSync(fullPath);
     if (stat.isDirectory()) {
       count += walkAndCompile(fullPath);
     } else if (item.endsWith('.php') || item.endsWith('.html')) {
-      if (['contact_us.php', 'contact_us_mail.php', 'contact_autoreply_mail.php', 'include.php'].includes(item)) continue;
+      // Server-only PHP (forms, DB, mail, API) has no static equivalent; edge handlers live in functions/.
+      if (['contact_us.php', 'contact_us_mail.php', 'contact_autoreply_mail.php', 'include.php', 'config.php', 'unsubscribe.php'].includes(item)) continue;
       const relPath = path.relative(root, fullPath);
       let outRelPath = relPath.replace(/\.php$/, '.html');
       const outPath = path.join(dist, outRelPath);
