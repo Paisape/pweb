@@ -7,3 +7,5 @@ config.php
 .agents/
 GEMINI.md
 dist/
+
+.wrangler/
