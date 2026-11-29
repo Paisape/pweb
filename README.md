@@ -14,62 +14,64 @@ The easiest way to run this project on your local machine is using Docker. You d
 > **Drive Installation Note:** Do NOT install Docker, your IDE, or clone this repository into the `C:\` drive. The `C:\` drive is reserved strictly for Windows system files. Please install Docker and clone this project onto your `D:\` drive (or `F:\` drive) for all development work.
 
 ### Installation Steps:
-1. Open your terminal (PowerShell, CMD, or VS Code Terminal) in the project folder (`paisape-website`).
-2. Run the following command to build and start the servers:
+1. Open your terminal in the project folder.
+2. Run:
    ```bash
    docker-compose up -d --build
    ```
-3. Docker will automatically:
-   - Start an Apache web server with PHP 8.2 on port 8000.
-   - Start a MariaDB database and automatically create the required tables and default admin user using `admin/init.sql`.
+3. Docker starts Apache + PHP 8.2 on port 8000 and a MariaDB database. `core/db.php` creates the tables it needs on first connection.
 
 ### Viewing the Site:
-- **Public Website:** Open `http://localhost:8000` in your browser.
-- **Admin Panel:** Open `http://localhost:8000/admin/login.php`
-  - **Username:** `admin`
-  - **Password:** `admin123`
+- **Public Website:** `http://localhost:8000`
+- **Admin:** `/admin` redirects to the Paisape portal (`portal.paisape.in`). There is no local admin login and no default credentials.
 
-To stop the servers when you are done, run:
+To stop the servers, run:
 ```bash
 docker-compose down
 ```
 
 ---
 
-## 2. Server Deployment (Coolify)
+## 2. Deployment
 
-When deploying to a production server (like Coolify using Nixpacks):
-1. The platform will automatically detect `index.php` and serve the site.
-2. You must provision a **MariaDB Database** on your server.
-3. Set the following Environment Variables in your Coolify project settings so the website can connect to the database:
-   - `DB_HOST` (e.g., your database container IP or hostname)
-   - `DB_NAME` (e.g., paisape_db)
-   - `DB_USER` (e.g., root)
-   - `DB_PASS` (Your database password)
-4. Execute the SQL script located in `admin/init.sql` inside your production database to create the tables.
+### Cloudflare Pages (primary)
+- **Build command:** `npm run build` (runs `node build.js`, which turns the PHP pages into static HTML in `dist/`).
+- **Output directory:** `dist`
+- Server-only PHP files (`contact_us.php`, `unsubscribe.php`, `api/`, `core/`, `admin/`) are not built. Their edge equivalents live in `functions/`:
+  - `functions/contact_us.php.js` handles the contact form.
+  - `functions/core/subscribe.php.js` handles newsletter sign-ups.
+  - `functions/email-banner.png.js` serves the day-wise email banner.
+- **Required environment variables / bindings:**
+  - `RESEND_API_KEY` (secret) for sending mail.
+  - `TURNSTILE_SECRET` (secret). The contact form rejects every submission while this is missing.
+  - `SUBSCRIBERS` KV namespace binding to store newsletter subscribers. Without it, sign-ups are only emailed to `info@paisape.in`.
+- Edge handlers accept POSTs only from `https://paisape.in`, `https://www.paisape.in`, `https://paisape.pages.dev` and `http://localhost:8788` (see `lib/edge.js`).
+
+### Coolify / Docker (PHP)
+1. Deploy with the root `Dockerfile`.
+2. Provision a MariaDB database and set `DB_HOST`, `DB_NAME`, `DB_USER`, `DB_PASS`.
+3. Set the SMTP variables used by `core/mail.php` and `TURNSTILE_SECRET` as environment variables. Never commit credentials.
 
 ---
 
 ## 3. Folder Structure
 
 ```
-paisape-website/
-├── index.php                       Home / landing
-├── config.php                      Global configuration & DB credentials
+pweb/
+├── index.php                 Home / landing
+├── build.js                  Cloudflare Pages static build
+├── functions/                Cloudflare Pages edge handlers
+├── lib/edge.js               Shared helpers for the edge handlers
 ├── core/
-│   ├── db.php                      Database connection logic (PDO)
-│   ├── mail.php                    Email sending logic
-├── admin/                          CMS Dashboard
-│   ├── init.sql                    Database schema and default data
-│   ├── login.php                   Admin authentication
-│   ├── dashboard.php               Stats overview
-│   └── blogs.php                   Blog manager with Quill.js
-├── blog/                           Public blog folder
-├── contact/                        Contact Us page
-├── contact_us.php                  Form processor (sends emails)
-├── css/style.css                   Custom CSS (animations, mega menu)
-├── docker/                         Local Docker environment files
-└── docker-compose.yml              Docker service configuration
+│   ├── db.php                Database connection (PDO) and schema
+│   ├── mail.php              SMTP email sending
+│   └── subscribe.php         Newsletter sign-up (PHP deploy)
+├── blog/                     Public blog
+├── contact/                  Contact Us page
+├── contact_us.php            Contact form processor (PHP deploy)
+├── css/style.css             Custom CSS
+├── docker/                   Local Docker environment files
+└── docker-compose.yml        Docker service configuration
 ```
 
 ---

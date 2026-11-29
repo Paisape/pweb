@@ -1,49 +1,50 @@
+import { json, isAllowedOrigin, escapeHtml, readFields, EMAIL_RE } from '../../lib/edge.js';
+
 export async function onRequestPost(context) {
   try {
-    const contentType = context.request.headers.get('content-type') || '';
-    let email = '';
-
-    if (contentType.includes('application/json')) {
-      const body = await context.request.json();
-      email = body.email || '';
-    } else {
-      const formData = await context.request.formData();
-      email = formData.get('email') || '';
+    if (!isAllowedOrigin(context.request)) {
+      return json('error', 'Cross-origin request rejected.', 403);
     }
 
-    if (!email || !email.includes('@')) {
-      return new Response(JSON.stringify({ status: 'error', message: 'Please enter a valid email address.' }), {
-        status: 400,
-        headers: { 'Content-Type': 'application/json' }
-      });
+    const { email: rawEmail, source: rawSource } = await readFields(context.request, ['email', 'source']);
+    const email = rawEmail.toLowerCase();
+    const source = /^[a-z0-9_-]{1,32}$/i.test(rawSource) ? rawSource : 'website';
+
+    if (email.length > 254 || !EMAIL_RE.test(email)) {
+      return json('error', 'Please enter a valid email address.', 400);
     }
 
-    // Optional: Notify team or send confirmation via Resend if API key is present
+    let recorded = false;
+
+    // Durable store: bind a KV namespace named SUBSCRIBERS in Cloudflare Pages settings.
+    const store = context.env.SUBSCRIBERS;
+    if (store) {
+      await store.put(email, JSON.stringify({ source, status: 'active', subscribed_at: new Date().toISOString() }));
+      recorded = true;
+    }
+
     const resendApiKey = context.env.RESEND_API_KEY;
     if (resendApiKey) {
-      await fetch('https://api.resend.com/emails', {
+      const safeEmail = escapeHtml(email);
+      const res = await fetch('https://api.resend.com/emails', {
         method: 'POST',
-        headers: {
-          'Authorization': `Bearer ${resendApiKey}`,
-          'Content-Type': 'application/json'
-        },
+        headers: { 'Authorization': `Bearer ${resendApiKey}`, 'Content-Type': 'application/json' },
         body: JSON.stringify({
           from: 'Paisape Website <notifications@mail.paisape.in>',
           to: ['info@paisape.in'],
           subject: `New Newsletter Subscriber: ${email}`,
-          html: `<p>New subscriber joined your newsletter list from the blog:</p><p><strong>${email}</strong></p>`
+          html: `<p>New subscriber joined the newsletter list (source: ${escapeHtml(source)}):</p><p><strong>${safeEmail}</strong></p>`
         })
-      }).catch(() => {});
+      }).catch(() => null);
+      if (res && res.ok) recorded = true;
     }
 
-    return new Response(JSON.stringify({ status: 'success', message: 'Thank you for subscribing! You are on the list.' }), {
-      status: 200,
-      headers: { 'Content-Type': 'application/json' }
-    });
-  } catch (error) {
-    return new Response(JSON.stringify({ status: 'error', message: 'Subscription failed. Please try again.' }), {
-      status: 500,
-      headers: { 'Content-Type': 'application/json' }
-    });
+    if (!recorded) {
+      return json('error', 'Subscription is temporarily unavailable. Please try again later.', 503);
+    }
+
+    return json('success', 'Thank you for subscribing! You are on the list.');
+  } catch {
+    return json('error', 'Subscription failed. Please try again.', 500);
   }
 }
