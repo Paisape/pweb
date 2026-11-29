@@ -1,22 +1,55 @@
 <!-- Paisape Page Preloader -->
-<div id="paisape-loader" class="fixed inset-0 z-[100] flex items-center justify-center bg-[#F8FCFF] transition-opacity duration-400">
-  <img src="/assets/paisape-payment-processing.svg" alt="Loading Paisape..." class="h-24 w-24" width="96" height="96" />
+<style>
+#paisape-loader{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;background:#F8FCFF;transition:opacity .4s ease}
+#paisape-loader svg{width:112px;height:112px}
+#paisape-loader .pl-outer,#paisape-loader .pl-inner,#paisape-loader .pl-badge,#paisape-loader .pl-pulse{transform-origin:90px 90px}
+#paisape-loader .pl-outer{animation:pl-cw 1.35s linear infinite}
+#paisape-loader .pl-inner{animation:pl-ccw 2.2s linear infinite}
+#paisape-loader .pl-badge{animation:pl-breathe 2s ease-in-out infinite}
+#paisape-loader .pl-pulse{animation:pl-halo 2s ease-out infinite}
+@keyframes pl-cw{to{transform:rotate(360deg)}}
+@keyframes pl-ccw{to{transform:rotate(-360deg)}}
+@keyframes pl-breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.045)}}
+@keyframes pl-halo{0%{transform:scale(.95);opacity:.55}100%{transform:scale(1.38);opacity:0}}
+@media (prefers-reduced-motion:reduce){#paisape-loader{transition:none}#paisape-loader .pl-outer,#paisape-loader .pl-inner,#paisape-loader .pl-badge,#paisape-loader .pl-pulse{animation:none}#paisape-loader .pl-pulse{opacity:0}}
+</style>
+<noscript><style>#paisape-loader{display:none}</style></noscript>
+<div id="paisape-loader" role="status" aria-label="Loading Paisape">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" fill="none" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="pl-proc" x1="30" y1="30" x2="150" y2="150" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#38BDF8"/><stop offset="50%" stop-color="#2BB5C4"/><stop offset="100%" stop-color="#0066FF"/></linearGradient>
+      <linearGradient id="pl-badgeGrad" x1="48" y1="48" x2="132" y2="132" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#2BB5C4"/><stop offset="100%" stop-color="#0066FF"/></linearGradient>
+      <linearGradient id="pl-sheen" x1="-100%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.45"/><stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/><animate attributeName="x1" values="-120%;160%" dur="1.8s" repeatCount="indefinite"/><animate attributeName="x2" values="-20%;260%" dur="1.8s" repeatCount="indefinite"/></linearGradient>
+      <filter id="pl-shadow" x="-25%" y="-25%" width="150%" height="150%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#0066FF" flood-opacity="0.28"/></filter>
+      <clipPath id="pl-clip"><circle cx="90" cy="90" r="41"/></clipPath>
+    </defs>
+    <circle class="pl-pulse" cx="90" cy="90" r="52" stroke="#38BDF8" stroke-width="2"/>
+    <circle cx="90" cy="90" r="52" stroke="#E0F2FE" stroke-width="4.5"/>
+    <g class="pl-outer"><circle cx="90" cy="90" r="52" stroke="url(#pl-proc)" stroke-width="5" stroke-linecap="round" stroke-dasharray="110 220"/><circle cx="90" cy="38" r="3.5" fill="#0066FF"/></g>
+    <g class="pl-inner"><circle cx="90" cy="90" r="46" stroke="#2BB5C4" stroke-width="1.5" stroke-dasharray="6 8" opacity="0.65"/></g>
+    <g class="pl-badge" filter="url(#pl-shadow)">
+      <g clip-path="url(#pl-clip)"><circle cx="90" cy="90" r="41" fill="url(#pl-badgeGrad)"/><rect x="49" y="49" width="82" height="82" fill="url(#pl-sheen)"/></g>
+      <path fill-rule="evenodd" clip-rule="evenodd" d="M90 60L113 68.5V87.5C113 102.5 103 114 90 118.5C77 114 67 102.5 67 87.5V68.5L90 60ZM80.5 73.5V103.5H87.8V92.8H93C99.5 92.8 104 88.6 104 83.2C104 77.8 99.5 73.5 93 73.5H80.5ZM87.8 80H92.5C95.1 80 96.8 81.3 96.8 83.2C96.8 85 95.1 86.3 92.5 86.3H87.8V80Z" fill="#FFFFFF"/>
+    </g>
+  </svg>
 </div>
 <script>
-(function() {
+(function () {
+  var el = document.getElementById('paisape-loader');
+  if (!el) return;
+  var svg = el.querySelector('svg');
+  if (svg && svg.pauseAnimations && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) svg.pauseAnimations();
   var hidden = false;
-  function hideLoader() {
+  function hide() {
     if (hidden) return;
     hidden = true;
-    var el = document.getElementById('paisape-loader');
-    if (!el) return;
     el.style.opacity = '0';
     el.style.pointerEvents = 'none';
-    setTimeout(function() { if (el.parentNode) el.parentNode.removeChild(el); }, 420);
+    setTimeout(function () { if (el.parentNode) el.parentNode.removeChild(el); }, 420);
   }
-  window.addEventListener('load', hideLoader);
-  document.addEventListener('DOMContentLoaded', function() { setTimeout(hideLoader, 250); });
-  setTimeout(hideLoader, 800);
+  window.addEventListener('load', hide);
+  document.addEventListener('DOMContentLoaded', function () { setTimeout(hide, 250); });
+  setTimeout(hide, 800);
 })();
 </script>
 

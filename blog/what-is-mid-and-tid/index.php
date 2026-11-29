@@ -83,7 +83,7 @@
 </script>
 </head>
 <body class="bg-[#F8FCFF] text-body antialiased">
-<?php include_once __DIR__ . '/../../includes/header.php'; ?>
+<?php include_once $_SERVER['DOCUMENT_ROOT'] . '/includes/header.php'; ?>
 
 <main id="main" class="relative overflow-hidden bg-gradient-to-b from-[#EAF4FD] via-[#F4FAFE] to-white pt-28 pb-20">
   <div class="pointer-events-none absolute -right-40 -top-40 h-[520px] w-[520px] rounded-full bg-brand/10 blur-3xl"></div>
@@ -374,7 +374,7 @@ document.addEventListener('DOMContentLoaded', function(){
 });
 </script>
 
-<?php include_once __DIR__ . '/../../includes/footer.php'; ?>
+<?php include_once $_SERVER['DOCUMENT_ROOT'] . '/includes/footer.php'; ?>
 <script src="/js/main.js"></script>
 </body>
 </html>
