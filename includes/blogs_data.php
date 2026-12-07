@@ -6,6 +6,17 @@
 function get_all_blogs() {
     $static_blogs = [
         [
+            'slug' => 'post-quantum-security-in-fintech',
+            'url' => '/blog/post-quantum-security-in-fintech',
+            'title' => 'Post-Quantum Security in Fintech: Why Indian Payment Infrastructure Must Prepare Today',
+            'image' => '/assets/blog/blog_post_quantum_security_fintech.png',
+            'category' => 'Security • Post-Quantum Cryptography',
+            'read_time' => '5 min read',
+            'date' => '07 Dec 2026',
+            'timestamp' => strtotime('2026-12-07 12:30:00'),
+            'description' => "Why banks, NBFCs, and Indian payment infrastructure providers must prepare for Post-Quantum Cryptography (PQC) today — covering Harvest Now, Decrypt Later (HNDL), NIST ML-KEM & ML-DSA standards, crypto-agility, and hybrid TLS."
+        ],
+        [
             'slug' => 'npci-upi-dispute-rules-nov-2026-merchants',
             'url' => '/blog/npci-upi-dispute-rules-nov-2026-merchants',
             'title' => 'NPCI Just Rewrote UPI Dispute Rules (Effective Nov 25) — Here’s What Actually Changes for Merchants',
