@@ -14,6 +14,10 @@
             <img width="54" height="20" src="/assets/payu-logo.svg" alt="PayU" class="h-5 w-auto" />
             <span class="text-[10px] font-semibold text-slate-700 leading-none tracking-tight">Certified Partner</span>
           </a>
+          <a href="https://easebuzz.in/merchant/signup/Paisape1BU" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-2.5 py-1.5 rounded-lg bg-white/95 hover:bg-white transition hover:scale-105 shrink-0 shadow-sm border border-white/20" aria-label="Easebuzz Registered Partner">
+            <img width="72" height="20" src="/assets/easebuzz-logo.svg" alt="Easebuzz" class="h-4 w-auto" />
+            <span class="text-[10px] font-semibold text-slate-700 leading-none tracking-tight">Registered Partner</span>
+          </a>
           <a href="https://www.iafcertsearch.org/certification/RC4pwKgEYuifFY9MQAMuaxjM" target="_blank" rel="noopener" class="transition hover:scale-105 shrink-0" aria-label="ISO 9001:2015 IAF Verification">
             <img width="160" height="50" src="/assets/iso-9001-logo.svg" alt="ISO 9001:2015 Certified" class="h-10 w-auto rounded-xl shadow-sm" />
           </a>
@@ -31,7 +35,7 @@
             <a href="/payment-orchestrator" class="inline-flex items-center px-2 py-1 rounded-md bg-white/90 hover:bg-white transition" title="PayU Integration">
               <img src="/assets/payu-logo.svg" alt="PayU" class="h-3.5 w-auto" width="46" height="16" />
             </a>
-            <a href="/payment-orchestrator" class="inline-flex items-center px-2 py-1 rounded-md bg-white/90 hover:bg-white transition" title="Easebuzz Integration">
+            <a href="https://easebuzz.in/merchant/signup/Paisape1BU" target="_blank" rel="noopener" class="inline-flex items-center px-2 py-1 rounded-md bg-white/90 hover:bg-white transition" title="Easebuzz Registered Partner">
               <img src="/assets/easebuzz-logo.svg" alt="Easebuzz" class="h-3.5 w-auto" width="65" height="16" />
             </a>
             <a href="/payment-orchestrator" class="inline-flex items-center px-2 py-1 rounded-md bg-white/90 hover:bg-white transition" title="Zaakpay Integration">
@@ -48,7 +52,8 @@
           <li><a href="/about-us" class="transition hover:text-brand">About Us</a></li>
           <li><a href="/blog" class="transition hover:text-brand">Blog</a></li>
           <li><a href="/contact" class="transition hover:text-brand">Contact Us</a></li>
-          <li><a href="/contact" class="inline-flex items-center gap-1 transition hover:text-brand"><svg class="h-3 w-3 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>PayU Partner</a></li>
+          <li><a href="https://pmny.in/er1smJcqj6z5" target="_blank" rel="noopener" class="inline-flex items-center gap-1 transition hover:text-brand"><svg class="h-3 w-3 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>PayU Partner</a></li>
+          <li><a href="https://easebuzz.in/merchant/signup/Paisape1BU" target="_blank" rel="noopener" class="inline-flex items-center gap-1 transition hover:text-brand"><svg class="h-3 w-3 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>Easebuzz Partner</a></li>
         </ul>
       </div>
 

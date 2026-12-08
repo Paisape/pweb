@@ -146,6 +146,10 @@
             <a href="https://pmny.in/er1smJcqj6z5" target="_blank" rel="noopener" class="transition hover:scale-105 shrink-0" aria-label="PayU Certified Partner Verification">
               <img width="80" height="80" src="https://partner.payu.in/packs/media/icons/certified-partner-9aa55562.png" alt="PayU Certified Partner" class="h-14 w-auto drop-shadow-md rounded-xl" />
             </a>
+            <a href="https://easebuzz.in/merchant/signup/Paisape1BU" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-3 py-2.5 rounded-xl bg-white border border-slate-200 shadow-sm transition hover:scale-105 hover:border-brand/40 shrink-0" aria-label="Easebuzz Registered Partner">
+              <img width="90" height="20" src="/assets/easebuzz-logo.svg" alt="Easebuzz Registered Partner" class="h-5 w-auto" />
+              <span class="text-[10px] font-bold uppercase tracking-tight text-emerald-700 bg-emerald-50 px-1.5 py-0.5 rounded">Partner</span>
+            </a>
             <a href="https://www.iafcertsearch.org/certification/RC4pwKgEYuifFY9MQAMuaxjM" target="_blank" rel="noopener" class="transition hover:scale-105 shrink-0" aria-label="ISO 9001:2015 IAF Verification">
               <img width="160" height="50" src="/assets/iso-9001-logo.svg" alt="ISO 9001:2015 Certified" class="h-12 w-auto rounded-xl shadow-sm" />
             </a>
@@ -158,8 +162,8 @@
           </div>
           <div>
             <span class="text-[11px] font-extrabold uppercase tracking-wider text-brand">Certified Partnerships &amp; Enterprise Compliance</span>
-            <h4 class="text-lg font-extrabold text-ink flex items-center gap-2">PayU Certified Partner &amp; IAF ISO Certified <span class="text-[10px] font-extrabold uppercase text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">Verified &rarr;</span></h4>
-            <p class="text-xs text-body mt-1 max-w-lg">Paisape is an official PayU Certified Partner, ISO 9001:2015 QMS &amp; ISO 27001:2022 ISMS IAF-validated entity, and DPIIT Recognized Startup (DIPP282292), delivering bank-grade payment orchestration across India.</p>
+            <h4 class="text-lg font-extrabold text-ink flex items-center gap-2">PayU &amp; Easebuzz Registered Partner &amp; IAF ISO Certified <span class="text-[10px] font-extrabold uppercase text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">Verified &rarr;</span></h4>
+            <p class="text-xs text-body mt-1 max-w-lg">Paisape is an official PayU Certified Partner, Easebuzz Registered Partner, ISO 9001:2015 QMS &amp; ISO 27001:2022 ISMS IAF-validated entity, and DPIIT Recognized Startup (DIPP282292), delivering bank-grade payment orchestration across India.</p>
           </div>
         </div>
         <a href="https://pmny.in/er1smJcqj6z5" target="_blank" rel="noopener" class="shrink-0 rounded-full bg-brand px-6 py-3 text-xs font-bold text-white hover:bg-brandDk transition shadow-md flex items-center gap-1.5">Verify Partner Status &rarr;</a>

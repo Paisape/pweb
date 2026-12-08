@@ -837,9 +837,9 @@
         </a>
 
         <!-- Easebuzz -->
-        <div class="group flex items-center justify-center rounded-xl border border-slate-200/80 bg-white h-16 p-4 shadow-sm transition hover:-translate-y-0.5 hover:border-brand/40 hover:shadow-md">
-          <img src="/assets/easebuzz-logo.svg" alt="Easebuzz" class="h-6.5 w-auto object-contain transition group-hover:scale-105" width="191" height="28" />
-        </div>
+        <a href="https://easebuzz.in/merchant/signup/Paisape1BU" target="_blank" rel="noopener" aria-label="Easebuzz Registered Partner Signup" class="group flex items-center justify-center rounded-xl border border-slate-200/80 bg-white h-16 p-4 shadow-sm transition hover:-translate-y-0.5 hover:border-brand/40 hover:shadow-md">
+          <img src="/assets/easebuzz-logo.svg" alt="Easebuzz Registered Partner" class="h-6.5 w-auto object-contain transition group-hover:scale-105" width="191" height="28" />
+        </a>
 
         <!-- Zaakpay -->
         <div class="group flex items-center justify-center rounded-xl border border-slate-200/80 bg-white h-16 p-4 shadow-sm transition hover:-translate-y-0.5 hover:border-brand/40 hover:shadow-md">
