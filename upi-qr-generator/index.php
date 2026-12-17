@@ -236,6 +236,28 @@
       </div>
     </div>
   </div>
+
+  <!-- Google Review Support Banner -->
+  <section class="mx-auto max-w-4xl px-5 mt-12 mb-4">
+    <div class="rounded-3xl border border-slate-200/80 bg-white p-6 sm:p-7 shadow-sm flex flex-col sm:flex-row items-center justify-between gap-5">
+      <div class="flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left">
+        <a href="https://g.page/r/CQMqNajMDI2iEBM/review" target="_blank" rel="noopener" class="shrink-0 transition hover:scale-105" aria-label="Scan to review Paisape on Google">
+          <img src="/assets/google-review-qr.png" alt="Review Paisape on Google QR Code" class="h-20 w-20 rounded-xl border border-slate-100 bg-white p-1 shadow-sm" width="80" height="80" loading="lazy" />
+        </a>
+        <div>
+          <div class="inline-flex items-center gap-1.5 text-[11px] font-extrabold uppercase tracking-wider text-brand">
+            <span>Free Tool by Paisape</span>
+            <span class="text-amber-500 text-xs" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          </div>
+          <h3 class="mt-0.5 font-display text-[17px] font-extrabold text-ink">Did this tool save you time?</h3>
+          <p class="mt-1 text-[13px] text-body max-w-lg">Support our free fintech utilities by leaving a quick Google review &mdash; scan the QR on desktop or tap the button on mobile.</p>
+        </div>
+      </div>
+      <a href="https://g.page/r/CQMqNajMDI2iEBM/review" target="_blank" rel="noopener" class="shrink-0 rounded-full bg-brand px-5 py-2.5 text-[13px] font-bold text-white shadow-md shadow-brand/20 transition hover:-translate-y-0.5 hover:bg-brandDk">
+        Review on Google &rarr;
+      </a>
+    </div>
+  </section>
 </main>
 
 <div id="qrPrintArea" class="hidden"></div>

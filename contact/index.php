@@ -395,6 +395,26 @@ $msgID = isset($_GET['msg']) ? $_GET['msg'] : '';
         </div>
       </div>
 
+      <!-- Check Us Out on Google QR Card -->
+      <div class="rounded-3xl border border-slate-100 bg-white p-6 shadow-sm">
+        <div class="flex items-center justify-between gap-2">
+          <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-brand">Google Business Profile</p>
+          <span class="text-xs font-bold text-amber-500 tracking-tight" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        </div>
+        <div class="mt-4 flex items-center gap-4">
+          <a href="https://g.page/r/CQMqNajMDI2iEBM/review" target="_blank" rel="noopener" class="shrink-0 transition hover:scale-105" aria-label="Scan or click to review Paisape on Google">
+            <img src="/assets/google-review-qr.png" alt="Paisape Google Business Profile QR Code" class="h-24 w-24 rounded-xl border border-slate-100 bg-white p-1 shadow-sm" width="96" height="96" loading="lazy" />
+          </a>
+          <div class="min-w-0">
+            <h3 class="font-display text-[15px] font-bold text-ink">Check us out on Google</h3>
+            <p class="mt-1 text-[12.5px] leading-relaxed text-body">Scan with your phone or tap below to view our verified Google profile and share your review.</p>
+            <a href="https://g.page/r/CQMqNajMDI2iEBM/review" target="_blank" rel="noopener" class="mt-3 inline-flex items-center gap-1.5 rounded-full bg-brand/10 px-3.5 py-1.5 text-[12px] font-bold text-brand transition hover:bg-brand hover:text-white">
+              Write a Google Review &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+
     </aside>
   </div>
 </section>
