@@ -172,7 +172,7 @@
       <!-- Google Business Profile & Customer Reviews Card -->
       <div class="mt-6 rounded-3xl border border-slate-200/80 bg-white p-6 sm:p-7 shadow-sm flex flex-col sm:flex-row items-center justify-between gap-6">
         <div class="flex flex-col sm:flex-row items-center gap-5 text-center sm:text-left">
-          <a href="https://g.page/r/CQMqNajMDI2iEBM/review" target="_blank" rel="noopener" class="shrink-0 transition hover:scale-105" aria-label="Scan to review Paisape on Google">
+          <a href="https://g.page/r/CQtkbB5VM2iYEBM/review" target="_blank" rel="noopener" class="shrink-0 transition hover:scale-105" aria-label="Scan to review Paisape on Google">
             <img src="/assets/google-review-qr.png" alt="Paisape Google Business Profile QR Code" class="h-24 w-24 rounded-2xl border border-slate-100 bg-white p-1 shadow-sm" width="96" height="96" loading="lazy" />
           </a>
           <div>
@@ -184,7 +184,7 @@
             <p class="mt-1 text-xs sm:text-sm text-body max-w-xl">Working with Paisape for payments, payouts, or our free fintech tools? Scan the QR code on desktop or tap the button to leave us a quick Google review.</p>
           </div>
         </div>
-        <a href="https://g.page/r/CQMqNajMDI2iEBM/review" target="_blank" rel="noopener" class="shrink-0 rounded-full border border-brand bg-brand/5 px-6 py-3 text-xs font-bold text-brand hover:bg-brand hover:text-white transition shadow-sm flex items-center gap-1.5">Review Us on Google &rarr;</a>
+        <a href="https://g.page/r/CQtkbB5VM2iYEBM/review" target="_blank" rel="noopener" class="shrink-0 rounded-full border border-brand bg-brand/5 px-6 py-3 text-xs font-bold text-brand hover:bg-brand hover:text-white transition shadow-sm flex items-center gap-1.5">Review Us on Google &rarr;</a>
       </div>  </div>
     </div>
   </section>

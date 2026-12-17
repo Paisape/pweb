@@ -44,7 +44,7 @@
           </div>
         </div>
         <!-- Google Business Profile & Reviews QR -->
-        <a href="https://g.page/r/CQMqNajMDI2iEBM/review" target="_blank" rel="noopener" class="mt-4 flex items-center gap-3 rounded-xl border border-white/10 bg-white/5 p-2.5 max-w-[290px] transition hover:border-brand/60 hover:bg-white/10 group" aria-label="Check out Paisape and leave a review on Google">
+        <a href="https://g.page/r/CQtkbB5VM2iYEBM/review" target="_blank" rel="noopener" class="mt-4 flex items-center gap-3 rounded-xl border border-white/10 bg-white/5 p-2.5 max-w-[290px] transition hover:border-brand/60 hover:bg-white/10 group" aria-label="Check out Paisape and leave a review on Google">
           <img src="/assets/google-review-qr.png" alt="Scan to review Paisape on Google" class="h-14 w-14 shrink-0 rounded-lg bg-white p-0.5 shadow-sm transition group-hover:scale-105" width="56" height="56" loading="lazy" />
           <div class="min-w-0">
             <div class="flex items-center gap-1 text-[11px] font-bold text-white">
