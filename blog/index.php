@@ -755,28 +755,6 @@
         </div>
       </article>
 
-      <!-- UIDAI Face Authentication (FaceRD) -->
-      <article class="post card-lift flex flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm" data-cat="compliance" data-reveal data-delay="0">
-        <a href="/blog/uidai-face-auth-facerd-liveness" class="block overflow-hidden h-48 bg-slate-100">
-          <img src="/assets/blog/blog_facerd_liveness_handwritten.jpg" alt="UIDAI Face Auth (FaceRD) & Passive 3D AI Liveness Detection" class="h-full w-full object-cover transition duration-500 hover:scale-105" />
-        </a>
-        <div class="flex flex-1 flex-col p-6">
-          <div class="flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.14em]">
-            <span class="text-brand">Compliance &bull; Identity</span>
-            <span class="text-body/50">10 min read</span>
-          </div>
-          <a href="/blog/uidai-face-auth-facerd-liveness">
-            <h3 class="mt-3 font-display text-[16px] font-bold leading-snug text-ink hover:text-brand">UIDAI Face Authentication (FaceRD) &amp; Passive 3D AI Liveness Detection in Digital Onboarding</h3>
-          </a>
-          <p class="mt-2.5 flex-1 text-[13.5px] leading-relaxed text-body">
-            An engineering guide to UIDAI's FaceRD biometric SDK — incorporating passive 3D liveness detection AI, preventing presentation attacks, signed auth token verification, and Aadhaar Act compliance.
-          </p>
-          <div class="mt-5 flex items-center justify-between border-t border-slate-100 pt-4">
-            <span class="text-[12px] text-body/70">26 Sep 2026</span>
-            <a href="/blog/uidai-face-auth-facerd-liveness" class="inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand">Read &rarr;</a>
-          </div>
-        </div>
-      </article>
 
       <!-- RuPay Credit Card on UPI -->
       <article class="post card-lift flex flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm" data-cat="upi" data-reveal data-delay="0">
@@ -916,28 +894,6 @@
         </div>
       </article>
 
-      <!-- NPCI UPI AutoPay Mandate Lifecycle -->
-      <article class="post card-lift flex flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm" data-cat="upi" data-reveal data-delay="0">
-        <a href="/blog/upi-autopay-mandate-lifecycle" class="block overflow-hidden h-48 bg-slate-100">
-          <img src="/assets/blog/blog_upi_autopay_handwritten.jpg" alt="NPCI UPI AutoPay Mandate Lifecycle & Recurring Debits Technical Whiteboard Diagram" class="h-full w-full object-cover transition duration-500 hover:scale-105" />
-        </a>
-        <div class="flex flex-1 flex-col p-6">
-          <div class="flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.14em]">
-            <span class="text-brand">UPI &bull; Subscriptions</span>
-            <span class="text-body/50">10 min read</span>
-          </div>
-          <a href="/blog/upi-autopay-mandate-lifecycle">
-            <h3 class="mt-3 font-display text-[16px] font-bold leading-snug text-ink hover:text-brand">NPCI UPI AutoPay &amp; Recurring Mandates: VPA Binding, Token Lifecycle &amp; Sub-Second Execution</h3>
-          </a>
-          <p class="mt-2.5 flex-1 text-[13.5px] leading-relaxed text-body">
-            An engineering deep-dive into NPCI UPI AutoPay architecture — mandate registration APIs, VPA tokenization, 24-hour pre-debit notification rules, recurring scheduler execution, and webhook reconciliation.
-          </p>
-          <div class="mt-5 flex items-center justify-between border-t border-slate-100 pt-4">
-            <span class="text-[12px] text-body/70">31 Aug 2026</span>
-            <a href="/blog/upi-autopay-mandate-lifecycle" class="inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand">Read &rarr;</a>
-          </div>
-        </div>
-      </article>
 
       <!-- Payment Gateway Switch Failover Architecture -->
       <article class="post card-lift flex flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm" data-cat="engineering" data-reveal data-delay="0">
@@ -992,16 +948,7 @@
           <div class="mt-5 flex items-center justify-between border-t border-slate-100 pt-4"><span class="text-[12px] text-body/70">25 Aug 2026</span><a href="/blog/upi-lite-x-offline-payments" class="inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand">Read &rarr;</a></div>
         </div>
       </article>
-      <article class="post card-lift flex flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm" data-cat="upi" data-reveal data-delay="0">
-        <a href="/blog/credit-line-on-upi" class="block overflow-hidden h-48 bg-slate-100"><img src="/assets/blog/blog_credit_line_upi.jpg" alt="Credit Line on UPI API Architecture" class="h-full w-full object-cover transition duration-500 hover:scale-105" /></a>
-        <div class="flex flex-1 flex-col p-6">
-          <div class="flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.14em]"><span class="text-brand">upi · credit</span><span class="text-body/50">9 min read</span></div>
-          <a href="/blog/credit-line-on-upi"><h3 class="mt-3 font-display text-[16px] font-bold leading-snug text-ink hover:text-brand">Credit Line on UPI: API Architecture &amp; Integration Guide for Indian Fintechs</h3></a>
-          <p class="mt-2.5 flex-1 text-[13.5px] leading-relaxed text-body">Technical and compliance guide to NPCI Credit Line on UPI — pre-approved credit linking, LAA systems, real-time transaction authorization, and MDR rules.</p>
-          <div class="mt-5 flex items-center justify-between border-t border-slate-100 pt-4"><span class="text-[12px] text-body/70">25 Aug 2026</span><a href="/blog/credit-line-on-upi" class="inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand">Read &rarr;</a></div>
-        </div>
-      </article>
-      <article class="post card-lift flex flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm" data-cat="engineering" data-reveal data-delay="0">
+            <article class="post card-lift flex flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm" data-cat="engineering" data-reveal data-delay="0">
         <a href="/blog/waba-business-api" class="block overflow-hidden h-48 bg-slate-100"><img src="/assets/blog/blog_waba_api.jpg" alt="WhatsApp Business API WABA Engineering Guide" class="h-full w-full object-cover transition duration-500 hover:scale-105" /></a>
         <div class="flex flex-1 flex-col p-6">
           <div class="flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.14em]"><span class="text-brand">engineering · whatsapp</span><span class="text-body/50">12 min read</span></div>
@@ -1232,23 +1179,7 @@
           </div>
         </div>
       </article>
-      <article class="post card-lift flex flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm" data-cat="orchestration" data-reveal data-delay="160">
-        <a href="/blog/zero-downtime-payment-switch" class="block overflow-hidden h-48 bg-slate-100">
-          <img src="/assets/blog/blog_switch_scaling.jpg" alt="Designing Zero-Downtime Payment Switches for 50,000 TPS Flash Sales" class="h-full w-full object-cover transition duration-500 hover:scale-105" />
-        </a>
-        <div class="flex flex-1 flex-col p-6">
-          <div class="flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.14em]">
-            <span class="text-brand">orchestration</span><span class="text-body/50">11 min</span>
-          </div>
-          <a href="/blog/zero-downtime-payment-switch"><h3 class="mt-3 font-display text-[16px] font-bold leading-snug text-ink hover:text-brand">Designing Zero-Downtime Payment Switches for 50,000 TPS Flash Sales</h3></a>
-          <p class="mt-2.5 flex-1 text-[13.5px] leading-relaxed text-body">How multi-region active-active architectures handle high-concurrency payment spikes, circuit breakers, and idempotency.</p>
-          <div class="mt-5 flex items-center justify-between border-t border-slate-100 pt-4">
-            <span class="text-[12px] text-body/70">05 Aug 2026</span>
-            <a href="/blog/zero-downtime-payment-switch" class="inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand">Read <span class="arrow">&rarr;</span></a>
-          </div>
-        </div>
-      </article>
-      <article class="post card-lift flex flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm" data-cat="orchestration" data-reveal data-delay="0">
+            <article class="post card-lift flex flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm" data-cat="orchestration" data-reveal data-delay="0">
         <a href="/blog/payment-orchestration" class="block overflow-hidden h-48 bg-slate-100">
           <img src="/assets/blog/blog_orchestration.jpg" alt="The Ultimate Guide to Payment Orchestration in India" class="h-full w-full object-cover transition duration-500 hover:scale-105" />
         </a>
@@ -1296,39 +1227,7 @@
           </div>
         </div>
       </article>
-      <article class="post card-lift flex flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm" data-cat="upi" data-reveal data-delay="0">
-        <a href="/blog/upi-autopay" class="block overflow-hidden h-48 bg-slate-100">
-          <img src="/assets/blog/blog_upi_autopay.jpg" alt="Mastering UPI Autopay for Recurring Subscriptions" class="h-full w-full object-cover transition duration-500 hover:scale-105" />
-        </a>
-        <div class="flex flex-1 flex-col p-6">
-          <div class="flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.14em]">
-            <span class="text-brand">upi</span><span class="text-body/50">11 min</span>
-          </div>
-          <a href="/blog/upi-autopay"><h3 class="mt-3 font-display text-[16px] font-bold leading-snug text-ink hover:text-brand">Mastering UPI Autopay for Recurring Subscriptions</h3></a>
-          <p class="mt-2.5 flex-1 text-[13.5px] leading-relaxed text-body">The technical flow of mandates, pre-debit notifications, and subscription management.</p>
-          <div class="mt-5 flex items-center justify-between border-t border-slate-100 pt-4">
-            <span class="text-[12px] text-body/70">24 Jul 2026</span>
-            <a href="/blog/upi-autopay" class="inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand">Read <span class="arrow">&rarr;</span></a>
-          </div>
-        </div>
-      </article>
-      <article class="post card-lift flex flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm" data-cat="orchestration" data-reveal data-delay="80">
-        <a href="/blog/automated-reconciliation" class="block overflow-hidden h-48 bg-slate-100">
-          <img src="/assets/blog/blog_reconciliation.jpg" alt="Automated Reconciliation in Multi-Gateway Setups" class="h-full w-full object-cover transition duration-500 hover:scale-105" />
-        </a>
-        <div class="flex flex-1 flex-col p-6">
-          <div class="flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.14em]">
-            <span class="text-brand">orchestration</span><span class="text-body/50">14 min</span>
-          </div>
-          <a href="/blog/automated-reconciliation"><h3 class="mt-3 font-display text-[16px] font-bold leading-snug text-ink hover:text-brand">Automated Reconciliation in Multi-Gateway Setups</h3></a>
-          <p class="mt-2.5 flex-1 text-[13.5px] leading-relaxed text-body">Math and strategies for matching T+1 settlements across multiple payment aggregators.</p>
-          <div class="mt-5 flex items-center justify-between border-t border-slate-100 pt-4">
-            <span class="text-[12px] text-body/70">20 Jul 2026</span>
-            <a href="/blog/automated-reconciliation" class="inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand">Read <span class="arrow">&rarr;</span></a>
-          </div>
-        </div>
-      </article>
-      <article class="post card-lift flex flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm" data-cat="upi" data-reveal data-delay="160">
+                  <article class="post card-lift flex flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm" data-cat="upi" data-reveal data-delay="160">
         <a href="/blog/upi-decline-codes" class="block overflow-hidden h-48 bg-slate-100">
           <img src="/assets/blog/blog_decline_codes.jpg" alt="Reading a UPI Decline Code Without Guessing" class="h-full w-full object-cover transition duration-500 hover:scale-105" />
         </a>
@@ -1344,23 +1243,7 @@
           </div>
         </div>
       </article>
-      <article class="post card-lift flex flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm" data-cat="engineering" data-reveal data-delay="0">
-        <a href="/blog/failover-design" class="block overflow-hidden h-48 bg-slate-100">
-          <img src="/assets/blog/blog_failover.jpg" alt="Designing Failover That Doesn't Double-Charge" class="h-full w-full object-cover transition duration-500 hover:scale-105" />
-        </a>
-        <div class="flex flex-1 flex-col p-6">
-          <div class="flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.14em]">
-            <span class="text-brand">engineering</span><span class="text-body/50">9 min</span>
-          </div>
-          <a href="/blog/failover-design"><h3 class="mt-3 font-display text-[16px] font-bold leading-snug text-ink hover:text-brand">Designing Failover That Doesn't Double-Charge</h3></a>
-          <p class="mt-2.5 flex-1 text-[13.5px] leading-relaxed text-body">Idempotency keys, settlement windows and the reconciliation checks that make automatic retries safe.</p>
-          <div class="mt-5 flex items-center justify-between border-t border-slate-100 pt-4">
-            <span class="text-[12px] text-body/70">11 Jul 2026</span>
-            <a href="/blog/failover-design" class="inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand">Read <span class="arrow">&rarr;</span></a>
-          </div>
-        </div>
-      </article>
-      <article class="post card-lift flex flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm" data-cat="compliance" data-reveal data-delay="80">
+            <article class="post card-lift flex flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm" data-cat="compliance" data-reveal data-delay="80">
         <a href="/blog/nodal-accounts" class="block overflow-hidden h-48 bg-slate-100">
           <img src="/assets/blog/blog_nodal.jpg" alt="Nodal Accounts and Settlement Cycles" class="h-full w-full object-cover transition duration-500 hover:scale-105" />
         </a>

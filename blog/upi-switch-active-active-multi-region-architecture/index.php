@@ -217,7 +217,7 @@ async function executeActiveActiveUPI(txnPayload) {
         <div class="mt-8 rounded-2xl bg-slate-900 text-white p-6 space-y-3">
           <h3 class="text-white font-display text-base font-bold mt-0">Related High-Scale Architecture Guides</h3>
           <div class="grid gap-3 sm:grid-cols-2 text-xs">
-            <a href="/blog/zero-downtime-payment-switch" class="rounded-xl bg-slate-800/80 p-3 border border-slate-700 block hover:border-brand transition">
+            <a href="/blog/payment-gateway-failover-architecture" class="rounded-xl bg-slate-800/80 p-3 border border-slate-700 block hover:border-brand transition">
               <span class="font-bold text-brand block mb-1">Zero Downtime Payment Switch &rarr;</span>
               <span class="text-slate-400">Canary deployments and database rolling updates.</span>
             </a>
@@ -248,7 +248,7 @@ async function executeActiveActiveUPI(txnPayload) {
         <div class="mt-8 rounded-2xl bg-slate-900 text-white p-6 space-y-3">
           <h3 class="text-white font-display text-base font-bold mt-0">संबंधित लेख</h3>
           <div class="grid gap-3 sm:grid-cols-2 text-xs">
-            <a href="/blog/zero-downtime-payment-switch" class="rounded-xl bg-slate-800/80 p-3 border border-slate-700 block hover:border-brand transition">
+            <a href="/blog/payment-gateway-failover-architecture" class="rounded-xl bg-slate-800/80 p-3 border border-slate-700 block hover:border-brand transition">
               <span class="font-bold text-brand block mb-1">जीरो डाउनटाइम पेमेंट स्विच &rarr;</span>
             </a>
             <a href="/blog/payment-gateway-failover-architecture" class="rounded-xl bg-slate-800/80 p-3 border border-slate-700 block hover:border-brand transition">

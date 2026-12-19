@@ -221,7 +221,7 @@ X-Signature: sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852
               <span class="font-bold text-brand block mb-1">RuPay Credit Card on UPI &rarr;</span>
               <span class="text-slate-400">ISO 8583 issuer switch and interchange fee mechanics.</span>
             </a>
-            <a href="/blog/upi-autopay-mandate-lifecycle" class="rounded-xl bg-slate-800/80 p-3 border border-slate-700 block hover:border-brand transition">
+            <a href="/blog/npci-autopay-recurring-mandate-switch" class="rounded-xl bg-slate-800/80 p-3 border border-slate-700 block hover:border-brand transition">
               <span class="font-bold text-brand block mb-1">UPI AutoPay Mandates &rarr;</span>
               <span class="text-slate-400">VPA binding, pre-debit notifications and recurring debits.</span>
             </a>
@@ -254,7 +254,7 @@ X-Signature: sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852
             <a href="/blog/rupay-credit-card-on-upi" class="rounded-xl bg-slate-800/80 p-3 border border-slate-700 block hover:border-brand transition">
               <span class="font-bold text-brand block mb-1">RuPay क्रेडिट कार्ड ऑन UPI &rarr;</span>
             </a>
-            <a href="/blog/upi-autopay-mandate-lifecycle" class="rounded-xl bg-slate-800/80 p-3 border border-slate-700 block hover:border-brand transition">
+            <a href="/blog/npci-autopay-recurring-mandate-switch" class="rounded-xl bg-slate-800/80 p-3 border border-slate-700 block hover:border-brand transition">
               <span class="font-bold text-brand block mb-1">UPI ऑटोपे मैंडेट्स &rarr;</span>
             </a>
           </div>

@@ -168,7 +168,7 @@
               <span class="font-bold text-brand block mb-1">Aadhaar eKYC vs CKYC vs V-CIP &rarr;</span>
               <span class="text-slate-400">KYC cost comparison and waterfall fallback framework.</span>
             </a>
-            <a href="/blog/credit-line-on-upi" class="rounded-xl bg-slate-800/80 p-3 border border-slate-700 block hover:border-brand transition">
+            <a href="/blog/credit-lines-on-upi-shadow-ledgers" class="rounded-xl bg-slate-800/80 p-3 border border-slate-700 block hover:border-brand transition">
               <span class="font-bold text-brand block mb-1">Credit Line on UPI Architecture &rarr;</span>
               <span class="text-slate-400">NPCI pre-approved credit integration and LAA rules.</span>
             </a>
@@ -190,7 +190,7 @@
             <a href="/blog/aadhaar-ekyc-vs-ckyc-vcip" class="rounded-xl bg-slate-800/80 p-3 border border-slate-700 block hover:border-brand transition">
               <span class="font-bold text-brand block mb-1">Aadhaar eKYC बनाम CKYC &rarr;</span>
             </a>
-            <a href="/blog/credit-line-on-upi" class="rounded-xl bg-slate-800/80 p-3 border border-slate-700 block hover:border-brand transition">
+            <a href="/blog/credit-lines-on-upi-shadow-ledgers" class="rounded-xl bg-slate-800/80 p-3 border border-slate-700 block hover:border-brand transition">
               <span class="font-bold text-brand block mb-1">क्रेडिट लाइन ऑन UPI आर्किटेक्चर &rarr;</span>
             </a>
           </div>

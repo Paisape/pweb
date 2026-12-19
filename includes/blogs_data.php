@@ -281,17 +281,6 @@ function get_all_blogs() {
             'description' => 'A technical architecture guide to building sub-50ms payment fraud prevention systems — Kafka event streams, Redis velocity evaluation, XGBoost ML risk models, and automated mule account freeze hooks.'
         ],
         [
-            'slug' => 'uidai-face-auth-facerd-liveness',
-            'url' => '/blog/uidai-face-auth-facerd-liveness',
-            'title' => 'UIDAI Face Authentication (FaceRD) & Passive 3D AI Liveness Detection in Digital Onboarding',
-            'image' => '/assets/blog/blog_facerd_liveness_handwritten.jpg',
-            'category' => 'Compliance • Identity & KYC',
-            'read_time' => '10 min read',
-            'date' => '26 Sep 2026',
-            'timestamp' => strtotime('2026-09-26 15:54:00'),
-            'description' => "An engineering guide to UIDAI's FaceRD biometric SDK — incorporating passive 3D liveness detection AI, preventing presentation attacks, signed auth token verification, and Aadhaar Act compliance."
-        ],
-        [
             'slug' => 'rupay-credit-card-on-upi',
             'url' => '/blog/rupay-credit-card-on-upi',
             'title' => 'RuPay Credit Card on UPI: Issuer Switch Rails, Interchange Fee Mechanics & ISO 8583 Authorization',
@@ -358,17 +347,6 @@ function get_all_blogs() {
             'description' => 'An engineering guide to multi-bank automated reconciliation architecture — 3-way matching algorithms, PG MIS parsing, T+0 ledger updates, and automated exception bucket workflows.'
         ],
         [
-            'slug' => 'upi-autopay-mandate-lifecycle',
-            'url' => '/blog/upi-autopay-mandate-lifecycle',
-            'title' => 'NPCI UPI AutoPay & Recurring Mandates: VPA Binding, Token Lifecycle & Sub-Second Execution',
-            'image' => '/assets/blog/blog_upi_autopay_handwritten.jpg',
-            'category' => 'UPI • Subscriptions',
-            'read_time' => '10 min read',
-            'date' => '31 Aug 2026',
-            'timestamp' => strtotime('2026-08-31'),
-            'description' => 'An engineering deep-dive into NPCI UPI AutoPay architecture — mandate registration APIs, VPA tokenization, 24-hour pre-debit notification rules, recurring scheduler execution, and webhook reconciliation.'
-        ],
-        [
             'slug' => 'payment-gateway-failover-architecture',
             'url' => '/blog/payment-gateway-failover-architecture',
             'title' => 'Payment Gateway Switch Failover Architecture: How Intelligent Routing Achieves 99.99% Uptime',
@@ -400,17 +378,6 @@ function get_all_blogs() {
             'date' => '25 Aug 2026',
             'timestamp' => strtotime('2026-08-25'),
             'description' => 'Engineering guide to NPCI UPI Lite X — offline wallet architecture, Secure Element storage, NFC peer-to-peer data exchange, and batch sync settlement.'
-        ],
-        [
-            'slug' => 'credit-line-on-upi',
-            'url' => '/blog/credit-line-on-upi',
-            'title' => 'Credit Line on UPI: API Architecture & Integration Guide for Indian Fintechs',
-            'image' => '/assets/blog/blog_credit_line_upi.jpg',
-            'category' => 'UPI • Credit',
-            'read_time' => '9 min read',
-            'date' => '25 Aug 2026',
-            'timestamp' => strtotime('2026-08-25'),
-            'description' => 'Technical and compliance guide to NPCI Credit Line on UPI — pre-approved credit linking, LAA systems, real-time transaction authorization, and MDR rules.'
         ],
         [
             'slug' => 'waba-business-api',
