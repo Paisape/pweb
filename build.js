@@ -12,6 +12,12 @@ console.log('--- Starting Cloudflare Pages Build ---');
 if (fs.existsSync(path.join(root, 'src', 'input.css'))) {
   console.log('Compiling minified Tailwind CSS -> css/site.css ...');
   execSync('npx tailwindcss -i src/input.css -o css/site.css --minify', { cwd: root, stdio: 'inherit' });
+  const customStylePath = path.join(root, 'css', 'style.css');
+  if (fs.existsSync(customStylePath)) {
+    const twCss = fs.readFileSync(path.join(root, 'css', 'site.css'), 'utf8');
+    const customCss = fs.readFileSync(customStylePath, 'utf8');
+    fs.writeFileSync(path.join(root, 'css', 'site.css'), twCss + '\n' + customCss, 'utf8');
+  }
 }
 
 // 1. Clean and create dist directory
