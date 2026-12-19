@@ -119,7 +119,7 @@
       </div>
 
       <div class="my-10 overflow-hidden rounded-3xl border border-slate-200 shadow-md">
-        <img src="/assets/blog/blog_nodal.jpg" alt="Hero Image" class="w-full h-auto object-cover" />
+        <img src="/assets/blog/blog_nodal.jpg" alt="Nodal Accounts and Settlement Cycles — illustration" class="w-full h-auto object-cover" />
       </div>
   
       <div class="prose prose-slate max-w-none space-y-6 text-[15.5px] leading-relaxed text-body">

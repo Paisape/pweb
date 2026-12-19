@@ -119,7 +119,7 @@
       </div>
 
       <div class="my-10 overflow-hidden rounded-3xl border border-slate-200 shadow-md">
-        <img src="/assets/blog/blog_dpdpa_breach.jpg" alt="Hero Image" class="w-full h-auto object-cover" />
+        <img src="/assets/blog/blog_dpdpa_breach.jpg" alt="Data Breach Management: How to Report Incidents to DPBI to Avoid Rs 200 Cr Fines — illustration" class="w-full h-auto object-cover" />
       </div>
 
       <!-- Language Toggle Control -->

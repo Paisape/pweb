@@ -119,7 +119,7 @@
       </div>
 
       <div class="my-10 overflow-hidden rounded-3xl border border-slate-200 shadow-md">
-        <img src="/assets/blog/blog_dpdpa_erasure.jpg" alt="Hero Image" class="w-full h-auto object-cover" />
+        <img src="/assets/blog/blog_dpdpa_erasure.jpg" alt="Right to Erasure vs. 10-Year KYC Retention: Resolving the Fintech Conflict — illustration" class="w-full h-auto object-cover" />
       </div>
 
       <!-- Language Toggle Control -->

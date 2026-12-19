@@ -618,28 +618,7 @@
       </article>
 
       <!-- Happy Navratri 2026 -->
-      <article class="post card-lift flex flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm" data-cat="all" data-reveal data-delay="0">
-        <a href="/blog/happy-navratri-2026" class="block overflow-hidden h-48 bg-slate-100">
-          <img src="/assets/blog/blog_happy_navratri_2026.jpg" alt="Happy Navratri 2026 Greetings from Paisape" class="h-full w-full object-cover object-top transition duration-500 hover:scale-105" />
-        </a>
-        <div class="flex flex-1 flex-col p-6">
-          <div class="flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.14em]">
-            <span class="text-amber-600 font-bold">Celebration &bull; Festive</span>
-            <span class="text-body/50">4 min read</span>
-          </div>
-          <a href="/blog/happy-navratri-2026">
-            <h3 class="mt-3 font-display text-[16px] font-bold leading-snug text-ink hover:text-brand">Happy Navratri 2026: May Maa Shailputri Bless You With Strength, Health &amp; Prosperity</h3>
-          </a>
-          <p class="mt-2.5 flex-1 text-[13.5px] leading-relaxed text-body">
-            Warm Navratri greetings from Team Paisape. Celebrating auspicious beginnings, resilience, and prosperity for merchants, partners, and businesses across India.
-          </p>
-          <div class="mt-5 flex items-center justify-between border-t border-slate-100 pt-4">
-            <span class="text-[12px] text-body/70">11 Oct 2026</span>
-            <a href="/blog/happy-navratri-2026" class="inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand">Read &rarr;</a>
-          </div>
-        </div>
-      </article>
-
+      
       <!-- PCI-DSS v4.0.1 Compliance & Vault Tokenization -->
       <article class="post card-lift flex flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm" data-cat="engineering" data-reveal data-delay="0">
         <a href="/blog/pci-dss-v4-vault-tokenization-architecture" class="block overflow-hidden h-48 bg-slate-100">
@@ -1119,23 +1098,7 @@
 
 
 <!-- Independence Day Post -->
-      <article class="post card-lift flex flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm" data-cat="engineering" data-reveal data-delay="0">
-        <a href="/blog/independence-day-2026" class="block overflow-hidden h-48 bg-slate-100">
-          <img src="/assets/blog/blog_independence_day.jpg" alt="Celebrating Financial Independence" class="h-full w-full object-cover transition duration-500 hover:scale-105" />
-        </a>
-        <div class="flex flex-1 flex-col p-6">
-          <div class="flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.14em]">
-            <span class="text-brand">engineering</span><span class="text-body/50">4 min</span>
-          </div>
-          <a href="/blog/independence-day-2026"><h3 class="mt-3 font-display text-[16px] font-bold leading-snug text-ink hover:text-brand">Celebrating Financial Independence: India's Digital Payment Revolution</h3></a>
-          <p class="mt-2.5 flex-1 text-[13.5px] leading-relaxed text-body">Reflecting on India's incredible journey towards true financial independence through Digital Public Infrastructure.</p>
-          <div class="mt-5 flex items-center justify-between border-t border-slate-100 pt-4">
-            <span class="text-[12px] text-body/70">15 Aug 2026</span>
-            <a href="/blog/independence-day-2026" class="inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand">Read <span class="arrow">&rarr;</span></a>
-          </div>
-        </div>
-      </article>
-
+      
       <!-- Soundbox Post -->
       <article class="post card-lift flex flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm" data-cat="engineering" data-reveal data-delay="80">
         <a href="/blog/soundbox-retail-revolution" class="block overflow-hidden h-48 bg-slate-100">

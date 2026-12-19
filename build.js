@@ -241,22 +241,49 @@ function escapeJsonStr(s) {
 function buildAutoJsonLd(urlPath, html) {
   const blocks = [];
   const titleM = html.match(/<title>([\s\S]*?)<\/title>/i);
-  const descM = html.match(/<meta\s+name=["']description["']\s+content=["']([^"']*)["']/i);
-  const imgM = html.match(/<meta\s+property=["']og:image["']\s+content=["']([^"']*)["']/i);
+  const descM = html.match(/<meta\s+name="description"\s+content="([^"]*)"/i) || html.match(/<meta\s+name='description'\s+content='([^']*)'/i);
+  const imgM = html.match(/<meta\s+property=["']og:image["']\s+content="([^"]*)"/i);
   const pageTitle = titleM ? escapeJsonStr(titleM[1]).replace(/\s*[—|\-]\s*Paisape.*$/i, '') : 'Paisape';
   const pageDesc = descM ? escapeJsonStr(descM[1]) : 'Enterprise financial infrastructure platform in India.';
   const pageImg = imgM ? imgM[1] : `${SITE}/assets/paisape-og-banner.jpg`;
   const canonicalUrl = urlPath === '/' ? `${SITE}/` : `${SITE}${urlPath}`;
 
-  // Home page: add WebSite + Organization if missing WebSite
-  if (urlPath === '/' && !html.includes('"@type": "WebSite"')) {
-    blocks.push({
-      '@context': 'https://schema.org',
-      '@type': 'WebSite',
-      name: 'Paisape',
-      alternateName: 'Paisape Techfin Private Limited',
-      url: `${SITE}/`
-    });
+  // Home page: add Organization + WebSite
+  if (urlPath === '/') {
+    if (!html.includes('"@type": "Organization"')) {
+      blocks.push({
+        '@context': 'https://schema.org',
+        '@type': 'Organization',
+        name: 'Paisape Techfin Private Limited',
+        alternateName: 'Paisape',
+        url: `${SITE}/`,
+        logo: `${SITE}/assets/paisape-logo.png`,
+        address: {
+          '@type': 'PostalAddress',
+          streetAddress: '409, Fortune Emporio, Opposite Thakur Mall, Western Express Hwy, Mira Road East',
+          addressLocality: 'Mira Bhayandar',
+          addressRegion: 'Maharashtra',
+          postalCode: '401107',
+          addressCountry: 'IN'
+        },
+        contactPoint: {
+          '@type': 'ContactPoint',
+          telephone: '+91-22-68833223',
+          email: 'info@paisape.in',
+          contactType: 'sales',
+          areaServed: 'IN'
+        }
+      });
+    }
+    if (!html.includes('"@type": "WebSite"')) {
+      blocks.push({
+        '@context': 'https://schema.org',
+        '@type': 'WebSite',
+        name: 'Paisape',
+        alternateName: 'Paisape Techfin Private Limited',
+        url: `${SITE}/`
+      });
+    }
   }
 
   // BreadcrumbList for all inner pages (skip 404)
@@ -368,12 +395,13 @@ function renderPhpToHtml(content, filePath, urlPath) {
       .replace(/\s+data-delay="[^"]*"/g, '');
   });
 
-  // SEO Fix #6: Auto-inject contextual Product CTA inside blog posts if not already linked
+  // SEO Fix #6: Auto-inject contextual Product CTA + Related Articles inside blog posts
   if (urlPath.startsWith('/blog/') && content.includes('</article>')) {
     const slug = urlPath.replace(/^\/blog\//, '');
     const mapping = getBlogProductMapping(slug);
+    let injected = '';
     if (!content.includes(`href="${mapping.productUrl}"`)) {
-      const ctaBox = `
+      injected += `
     <div class="mt-10 rounded-2xl border border-brand/20 bg-gradient-to-r from-brand/5 via-white to-brandLt/60 p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
       <div>
         <p class="text-[11px] font-bold uppercase tracking-wider text-brand">Paisape Infrastructure</p>
@@ -384,14 +412,71 @@ function renderPhpToHtml(content, filePath, urlPath) {
       </a>
     </div>
 `;
-      content = content.replace('</article>', ctaBox + '  </article>');
+    }
+    if (!content.includes('data-related-articles')) {
+      const topProductSlug = mapping.productUrl.replace(/^\//, '');
+      const candidates = getProductRelatedBlogs(topProductSlug)
+        .filter(r => r.url !== urlPath)
+        .concat([
+          { url: '/blog/rbi-two-factor-authentication-rules-upi-fraud', title: 'RBI’s Two-Factor Rules: Who Pays When UPI Fraud Happens?' },
+          { url: '/blog/npci-upi-dispute-rules-nov-2026-merchants', title: 'NPCI UPI Dispute Rules (Nov 25, 2026) — What Changes for Merchants' },
+          { url: '/blog/post-quantum-security-in-fintech', title: 'Post-Quantum Security in Fintech: Why Indian Payment Infrastructure Must Prepare Today' }
+        ].filter(r => r.url !== urlPath));
+      const seen = new Set();
+      const picks = candidates.filter(r => (seen.has(r.url) ? false : (seen.add(r.url), true))).slice(0, 3);
+      injected += `
+    <section data-related-articles class="mt-10 pt-8 border-t border-slate-200">
+      <h2 class="font-display text-lg font-extrabold text-ink mb-4">Related Articles</h2>
+      <div class="grid gap-4 sm:grid-cols-3">
+        ${picks.map(r => `<a href="${r.url}" class="group rounded-2xl border border-slate-200/80 bg-white p-4 shadow-sm transition hover:-translate-y-0.5 hover:border-brand/40 hover:shadow-md flex flex-col justify-between">
+          <span class="font-display text-[13.5px] font-bold text-ink group-hover:text-brand leading-snug">${r.title}</span>
+          <span class="mt-2.5 inline-flex items-center gap-1 text-xs font-semibold text-brand">Read article &rarr;</span>
+        </a>`).join('\n        ')}
+      </div>
+    </section>
+`;
+    }
+    if (injected) {
+      content = content.replace('</article>', injected + '  </article>');
     }
   }
 
-  // SEO Fix #6: Auto-inject "Learn more from the Engineering Blog" section on product pages
+  // SEO Fix #6: Auto-inject Related Technical Guides + Related Solutions on product pages
   const topSlug = urlPath.replace(/^\//, '');
   if (PRODUCT_SLUGS.has(topSlug) && content.includes('</main>') && !content.includes('data-related-blogs')) {
     const related = getProductRelatedBlogs(topSlug);
+    const RELATED_PRODUCTS = {
+      'payment-gateway': [
+        { url: '/payment-orchestrator', name: 'Payment Orchestrator', desc: 'Smart multi-gateway routing & auto-failover' },
+        { url: '/payout', name: 'Instant Payouts', desc: '24x7 IMPS, UPI, NEFT & RTGS disbursals' },
+        { url: '/reconciliation-solution', name: 'Automated Reconciliation', desc: 'AI-powered 2-way & 3-way settlement matching' }
+      ],
+      'payment-orchestrator': [
+        { url: '/payment-gateway', name: 'Payment Gateway', desc: 'Unified checkout for UPI, cards & NetBanking' },
+        { url: '/upi-switch', name: 'Enterprise UPI Switch', desc: 'Active-Active 100k+ TPS switching engine' },
+        { url: '/reconciliation-solution', name: 'Automated Reconciliation', desc: 'Real-time T+0 settlement & ledger sync' }
+      ],
+      'upi-switch': [
+        { url: '/payment-orchestrator', name: 'Payment Orchestrator', desc: 'Multi-acquirer smart routing layer' },
+        { url: '/payout', name: 'Instant Payouts', desc: 'High-throughput 24x7 bank & VPA disbursals' },
+        { url: '/soundbox', name: 'Audio Soundbox', desc: 'Instant voice alerts for merchant QR payments' }
+      ],
+      'payout': [
+        { url: '/connected-banking', name: 'Connected Banking', desc: 'ERP banking & Smart Virtual Accounts' },
+        { url: '/reconciliation-solution', name: 'Automated Reconciliation', desc: 'Match every payout UTR automatically' },
+        { url: '/payment-orchestrator', name: 'Payment Orchestrator', desc: 'Unify collections & payouts on one API' }
+      ],
+      'connected-banking': [
+        { url: '/payout', name: 'Instant Payouts', desc: 'Automated vendor & payroll disbursals' },
+        { url: '/reconciliation-solution', name: 'Automated Reconciliation', desc: '100% automated bank statement matching' },
+        { url: '/neobanking', name: 'Neobanking Solution', desc: 'Embed virtual accounts & corporate cards' }
+      ]
+    };
+    const relProds = (RELATED_PRODUCTS[topSlug] || [
+      { url: '/payment-orchestrator', name: 'Payment Orchestrator', desc: 'Multi-gateway smart routing & failover' },
+      { url: '/payout', name: 'Instant Payouts', desc: '24x7 automated IMPS, UPI, NEFT & RTGS' },
+      { url: '/connected-banking', name: 'Connected Banking', desc: 'Virtual accounts & ERP bank integration' }
+    ]).filter(p => p.url !== urlPath);
     const relatedHtml = `
 <section data-related-blogs class="bg-slate-50/70 border-t border-slate-100 py-14">
   <div class="mx-auto max-w-site px-5">
@@ -407,6 +492,15 @@ function renderPhpToHtml(content, filePath, urlPath) {
         <span class="font-display text-[15px] font-bold text-ink group-hover:text-brand leading-snug">${r.title}</span>
         <span class="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-brand">Read guide &rarr;</span>
       </a>`).join('\n      ')}
+    </div>
+    <div class="mt-10 pt-8 border-t border-slate-200/80">
+      <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-brand mb-4">Related Solutions</p>
+      <div class="grid gap-4 sm:grid-cols-3">
+        ${relProds.slice(0, 3).map(p => `<a href="${p.url}" class="group rounded-2xl border border-slate-200/80 bg-white p-4 shadow-sm transition hover:-translate-y-0.5 hover:border-brand/40 hover:shadow-md">
+          <div class="font-display text-[14.5px] font-bold text-ink group-hover:text-brand">${p.name} &rarr;</div>
+          <p class="mt-1 text-xs text-body">${p.desc}</p>
+        </a>`).join('\n        ')}
+      </div>
     </div>
   </div>
 </section>

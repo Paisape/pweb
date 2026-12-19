@@ -5,6 +5,9 @@ Disallow: /api/
 Allow: /
 
 # Explicit AI Search Engine & LLM Crawlers Permissions (GEO)
+User-agent: OAI-SearchBot
+Allow: /
+
 User-agent: GPTBot
 Allow: /
 

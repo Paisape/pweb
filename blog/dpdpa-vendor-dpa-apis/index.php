@@ -119,7 +119,7 @@
       </div>
 
       <div class="my-10 overflow-hidden rounded-3xl border border-slate-200 shadow-md">
-        <img src="/assets/blog/blog_dpdpa_vendor.jpg" alt="Hero Image" class="w-full h-auto object-cover" />
+        <img src="/assets/blog/blog_dpdpa_vendor.jpg" alt="Securing Data Processors: DPA Requirements for Cloud, SMS & WhatsApp APIs — illustration" class="w-full h-auto object-cover" />
       </div>
 
       <!-- Language Toggle Control -->

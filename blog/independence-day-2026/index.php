@@ -117,7 +117,7 @@
       </div>
 
       <div class="my-10 overflow-hidden rounded-3xl border border-slate-200 shadow-md">
-        <img src="/assets/blog/blog_independence_day.jpg" alt="Hero Image" class="w-full h-auto object-cover" />
+        <img src="/assets/blog/blog_independence_day.jpg" alt="Celebrating Financial Independence: India's Digital Payment Revolution — illustration" class="w-full h-auto object-cover" />
       </div>
   
       <div class="prose prose-slate max-w-none space-y-6 text-[15.5px] leading-relaxed text-body">

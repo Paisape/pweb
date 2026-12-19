@@ -119,7 +119,7 @@
       </div>
 
       <div class="my-10 overflow-hidden rounded-3xl border border-slate-200 shadow-md">
-        <img src="/assets/blog/blog_orchestration.jpg" alt="Hero Image" class="w-full h-auto object-cover" />
+        <img src="/assets/blog/blog_orchestration.jpg" alt="The Ultimate Guide to Payment Orchestration in India — illustration" class="w-full h-auto object-cover" />
       </div>
   
       <div class="prose prose-slate max-w-none space-y-6 text-[15.5px] leading-relaxed text-body">

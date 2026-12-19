@@ -16,7 +16,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>About Us — Enterprise Payment Infrastructure — Paisape</title>
-<meta name="description" content="Learn about Paisape Techfin Private Limited. We build next-generation payment orchestration, issuing, merchant acquiring, and transaction banking infrastructure for modern enterprises." />
+<meta name="description" content="About Paisape Techfin Pvt. Ltd.: building payment orchestration, issuing, acquiring, and connected banking infrastructure for Indian enterprises." />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="About Us — Enterprise Payment Infrastructure — Paisape" />
 <meta property="og:description" content="Discover how Paisape powers seamless digital payments for enterprises across India." />

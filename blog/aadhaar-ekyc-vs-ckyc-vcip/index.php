@@ -117,7 +117,7 @@
       </div>
 
       <div class="my-10 overflow-hidden rounded-3xl border border-slate-200 shadow-md">
-        <img src="/assets/blog/blog_kyc_comparison.jpg" alt="Hero Image" class="w-full h-auto object-cover" />
+        <img src="/assets/blog/blog_kyc_comparison.jpg" alt="Aadhaar eKYC vs CKYC vs V-CIP: Which KYC Method Should Your Fintech Choose? — illustration" class="w-full h-auto object-cover" />
       </div>
 
       <!-- Language Toggle Control -->

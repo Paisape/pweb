@@ -119,7 +119,7 @@
       </div>
 
       <div class="my-10 overflow-hidden rounded-3xl border border-slate-200 shadow-md">
-        <img src="/assets/blog/blog_dpdpa_consent.jpg" alt="Hero Image" class="w-full h-auto object-cover" />
+        <img src="/assets/blog/blog_dpdpa_consent.jpg" alt="Building DPDPA-Compliant Consent Engines & 22-Language Notices — illustration" class="w-full h-auto object-cover" />
       </div>
 
       <!-- Language Toggle Control -->
