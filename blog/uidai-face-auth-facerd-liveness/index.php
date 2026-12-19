@@ -12,7 +12,7 @@
 </script>
   <!-- SEO Canonical & Robots Tags -->
   <link rel="canonical" href="https://paisape.in/blog/uidai-face-auth-facerd-liveness">
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="robots" content="noindex, follow">
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>UIDAI Face Authentication (FaceRD) &amp; Passive 3D AI Liveness Detection in Digital Onboarding — Paisape Blog</title>

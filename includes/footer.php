@@ -32,15 +32,15 @@
         <div class="mt-4 pt-3 border-t border-white/10">
           <p class="text-[10px] font-semibold uppercase tracking-wider text-slate-400 mb-2">Integrated Acquirers &amp; Rails</p>
           <div class="flex flex-wrap items-center gap-2">
-            <a href="/payment-orchestrator" class="inline-flex items-center px-2 py-1 rounded-md bg-white/90 hover:bg-white transition" title="PayU Integration">
+            <a href="https://pmny.in/er1smJcqj6z5" target="_blank" rel="noopener" class="inline-flex items-center px-2 py-1 rounded-md bg-white/90 hover:bg-white transition" title="PayU Certified Partner">
               <img src="/assets/payu-logo.svg" alt="PayU" class="h-3.5 w-auto" width="46" height="16" />
             </a>
             <a href="https://easebuzz.in/merchant/signup/Paisape1BU" target="_blank" rel="noopener" class="inline-flex items-center px-2 py-1 rounded-md bg-white/90 hover:bg-white transition" title="Easebuzz Registered Partner">
               <img src="/assets/easebuzz-logo.svg" alt="Easebuzz" class="h-3.5 w-auto" width="65" height="16" />
             </a>
-            <a href="/payment-orchestrator" class="inline-flex items-center px-2 py-1 rounded-md bg-white/90 hover:bg-white transition" title="Zaakpay Integration">
+            <span class="inline-flex items-center px-2 py-1 rounded-md bg-white/90" title="Zaakpay Integrated Rail">
               <img src="/assets/zaakpay-logo.svg" alt="Zaakpay" class="h-3.5 w-auto" width="54" height="16" />
-            </a>
+            </span>
           </div>
         </div>
         <!-- Google Business Profile & Reviews QR -->
@@ -107,6 +107,19 @@
           <li><a href="/neobanking" class="transition hover:text-brand">Issuing Solution</a></li>
           <li><a href="/qr-code-solution" class="transition hover:text-brand">Merchant Acquiring</a></li>
         </ul>
+      </div>
+    </div>
+  </div>
+  <!-- Registered Entity & Trust Bottom Bar -->
+  <div class="border-t border-white/10 bg-night2">
+    <div class="mx-auto max-w-site px-5 py-5 flex flex-col md:flex-row items-start md:items-center justify-between gap-3 text-[12px] text-slate-400">
+      <div>
+        <span class="font-semibold text-white">Paisape Techfin Private Limited</span> &bull; 409, Fortune Emporio, Mira Road East, Mumbai, Maharashtra 401107
+      </div>
+      <div class="flex flex-wrap items-center gap-4">
+        <a href="mailto:info@paisape.in" class="hover:text-brand transition">info@paisape.in</a>
+        <a href="tel:02268833223" class="hover:text-brand transition">022 68833223</a>
+        <span>&copy; 2026 Paisape Techfin Pvt. Ltd.</span>
       </div>
     </div>
   </div>

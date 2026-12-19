@@ -15,9 +15,9 @@
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Post-Quantum Security in Fintech: Why Indian Payment Infrastructure Must Prepare Today | Paisape Blog</title>
+  <title>Post-Quantum Security in Indian Fintech | Paisape</title>
   <!-- Last Updated: 07 December 2026 12:30 PM IST -->
-  <meta name="description" content="Why banks, NBFCs, and Indian payment infrastructure providers must prepare for Post-Quantum Cryptography (PQC) today — covering Harvest Now, Decrypt Later (HNDL), NIST ML-KEM & ML-DSA standards, crypto-agility, and hybrid TLS." />
+  <meta name="description" content="Why Indian banks & payment rails must prepare for Post-Quantum Cryptography (ML-KEM, ML-DSA, hybrid TLS) against Harvest Now, Decrypt Later." />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="Post-Quantum Security in Fintech: Why Indian Payment Infrastructure Must Prepare Today" />
   <meta property="og:description" content="Quantum computing changes the encryption equation. Here is why Indian payment rails must build cryptographic inventories, adopt crypto-agility, and test hybrid PQC today." />

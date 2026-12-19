@@ -16,7 +16,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Payment Gateway — High-Converting Multi-Rail Checkout Platform | Paisape</title>
-<meta name="description" content="Accept payments across India with Paisape Payment Gateway. Support cards, UPI Intent, 50+ NetBanking banks, BNPL, and wallets with RBI-compliant tokenization and 99.99% uptime." />
+<meta name="description" content="Accept UPI, cards, NetBanking & wallets with one Payment Gateway. RBI CoFT tokenisation, 99.99% uptime, fast settlements. Start with Paisape." />
 <meta name="keywords" content="Payment Gateway, Payment Gateway India, Online Payments, UPI Intent Checkout, Card Tokenization, NetBanking Gateway, Paisape Payment Gateway" />
 
 <meta property="og:type" content="website" />

@@ -15,9 +15,9 @@
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>NPCI Just Rewrote UPI Dispute Rules (Effective Nov 25) — Here’s What Actually Changes for Merchants | Paisape Blog</title>
+  <title>NPCI UPI Dispute Rules (Nov 25, 2026) | Paisape</title>
   <!-- Last Updated: 29 November 2026 05:35 PM IST -->
-  <meta name="description" content="A plain-English breakdown of NPCI Operating Circulars 240 and 241 (effective November 25, 2026): Wrong Payment Reversal Requests, deemed-approved TCC rules, new URCS reason codes, and the evidence merchants must keep ready." />
+  <meta name="description" content="Plain-English guide to NPCI OC 240 & 241: Wrong Payment Reversal Requests, deemed-approved TCC rules, new URCS codes & merchant evidence." />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="NPCI Just Rewrote UPI Dispute Rules (Effective Nov 25) — Here’s What Actually Changes for Merchants" />
   <meta property="og:description" content="NPCI's OC No. 240 & 241 went live on November 25, 2026. Here is what actually changes on the ground for merchants, finance ops, and payment teams." />

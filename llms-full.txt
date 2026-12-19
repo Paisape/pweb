@@ -2,7 +2,7 @@
 
 > Canonical Domain: https://paisape.in
 > Technical Document Version: 2026.11
-> Security Accreditation: ISO 27001:2022, ISO 9001:2015, PCI DSS v4.0 Level 1, DPIIT DIPP282292
+> Security Accreditation: ISO 27001:2022, ISO 9001:2015, DPIIT DIPP282292 (PCI DSS v4.0 Assessment in Progress)
 
 ---
 
@@ -28,7 +28,7 @@ Paisape Payment Orchestrator is a single unified API and routing platform that s
 - **Smart Dynamic Routing**: Evaluates live health, network latencies, and bank success rates (SR) across processors in real time. If an acquirer's success rate dips below a threshold (e.g., 85%), traffic is routed to alternate paths without user intervention.
 - **Cascading Fallbacks (Zero Drop-offs)**: If an initial transaction fails due to acquirer network timeout, the orchestrator triggers an instantaneous soft-retry through a backup provider, boosting end-to-end checkout conversion by 7% to 14%.
 - **Zero Vendor Lock-in**: Decouples payment operations from specific payment service providers (PSPs). Merchants switch or balance traffic across PSPs with zero frontend code changes.
-- **Token Vault (PCI DSS v4.0 Level 1)**: Centralized card tokenization vault compatible with RBI card-on-file tokenization (CoFT) mandates. Tokens are interoperable across multiple downstream gateways.
+- **Token Vault (PCI DSS v4.0 Assessment in Progress)**: Centralized card tokenization vault compatible with RBI card-on-file tokenization (CoFT) mandates. Tokens are interoperable across multiple downstream gateways.
 - **Unified 3-Way Reconciliation**: Automatically reconciles order requests, payment gateway settlement MIS files, and bank nodal credits into a single audit ledger.
 
 ### Supported Rails & Methods:
@@ -105,7 +105,7 @@ Paisape UPI Switch is a mission-critical, enterprise-grade switching engine desi
 Paisape operates under strict adherence to Indian and international cybersecurity and banking regulations:
 - **ISO 27001:2022 Certified**: Information Security Management System (IAF Certificate: EMahmahDvCLJcoeJoGLB1BaY).
 - **ISO 9001:2015 Certified**: Quality Management System (IAF Certificate: RC4pwKgEYuifFY9MQAMuaxjM).
-- **PCI DSS v4.0 Level 1**: Validated compliance for card data security and hardware token vaults.
+- **PCI DSS v4.0 Assessment in Progress**: Ongoing alignment and assessment for card data security and hardware token vaults.
 - **Data Sovereignty**: 100% of transaction data, logs, and cryptographic keys reside strictly within Indian sovereign borders in accordance with RBI Data Localization Directives (2018/2022).
 - **DPIIT Startup India**: Recognized by Department for Promotion of Industry and Internal Trade (Certificate: DIPP282292).
 - **Official PayU Technology Partner**: Validated partner integration with PayU India.

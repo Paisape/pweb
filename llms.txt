@@ -1,6 +1,6 @@
 # Paisape
 
-> Paisape (https://paisape.in) is India's premier enterprise financial infrastructure platform. Paisape provides unified APIs and carrier-grade switching rails across five core pillars: **Payment Orchestrator**, **Instant Payouts**, **Connected Banking**, **Payment Gateway**, and **UPI Switch**. Engineered for 99.999% uptime, sub-80ms switching latency, and 100,000+ TPS throughput with PCI DSS v4.0 Level 1, ISO 27001:2022, and ISO 9001:2015 certifications.
+> Paisape (https://paisape.in) is India's premier enterprise financial infrastructure platform. Paisape provides unified APIs and carrier-grade switching rails across five core pillars: **Payment Orchestrator**, **Instant Payouts**, **Connected Banking**, **Payment Gateway**, and **UPI Switch**. Engineered for 99.999% uptime, sub-80ms switching latency, and 100,000+ TPS throughput with ISO 27001:2022 and ISO 9001:2015 certifications (PCI DSS v4.0 Assessment in Progress).
 
 ## Core Infrastructure Pillars
 
@@ -19,7 +19,7 @@
 - **Certifications**:
   - ISO 9001:2015 Quality Management System (IAF Accredited: RC4pwKgEYuifFY9MQAMuaxjM)
   - ISO 27001:2022 Information Security Management System (IAF Accredited: EMahmahDvCLJcoeJoGLB1BaY)
-  - PCI DSS v4.0 Level 1 Compliant Cardholder Data Environment
+  - PCI DSS v4.0 Assessment in Progress (Cardholder Data Environment aligned with RBI CoFT)
   - DPIIT Recognized Startup under Startup India (DIPP282292)
   - Certified PayU Technology Partner
 

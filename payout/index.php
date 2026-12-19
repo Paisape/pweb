@@ -16,7 +16,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Instant Payout Rails — 24x7 Bulk Disbursals via IMPS, UPI, NEFT & RTGS | Paisape</title>
-<meta name="description" content="Send instant 24x7 payouts to bank accounts and UPI IDs across India with Paisape. Automated vendor disbursals, high-concurrency queueing, penny drop validation, and 99.99% success rates." />
+<meta name="description" content="Automate 24x7 instant bulk payouts via IMPS, UPI, NEFT & RTGS with penny-drop validation and sub-2 second settlement on Paisape." />
 <meta name="keywords" content="Payout, Instant Payouts, Bulk Payouts India, Payout API, UPI Payout, IMPS Disbursal, Vendor Payouts, Paisape Payout" />
 
 <meta property="og:type" content="website" />

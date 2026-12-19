@@ -204,7 +204,7 @@
 
   <!-- Hero Header (Centered Compact to Fit Above the Fold) -->
   <div class="relative mx-auto max-w-5xl text-center px-5">
-    <p data-reveal class="mb-2.5 inline-flex items-center gap-2 rounded-full border border-brand/20 bg-white/85 px-3.5 py-1 text-[10px] font-semibold uppercase tracking-[0.16em] text-brand backdrop-blur shadow-xs">
+    <p class="mb-2.5 inline-flex items-center gap-2 rounded-full border border-brand/20 bg-white/85 px-3.5 py-1 text-[10px] font-semibold uppercase tracking-[0.16em] text-brand backdrop-blur shadow-xs">
       <span class="relative flex h-2 w-2">
         <span class="absolute inline-flex h-full w-full rounded-full bg-brand animate-ping opacity-75"></span>
         <span class="relative inline-flex h-2 w-2 rounded-full bg-brand"></span>
@@ -216,17 +216,17 @@
       Payment Orchestration <span class="text-brand">for Every Payment Rail.</span>
     </h1>
 
-    <p data-reveal data-delay="120" class="mt-2 max-w-2xl mx-auto text-[13.5px] sm:text-[15px] leading-snug text-body">
+    <p class="mt-2 max-w-2xl mx-auto text-[13.5px] sm:text-[15px] leading-snug text-ink2">
       A unified financial API layer that streamlines payments, payouts and complex cash flows &mdash; with smart dynamic routing, automated retries and real-time reconciliation built in.
     </p>
 
-    <div data-reveal data-delay="200" class="mt-3.5 flex flex-wrap items-center justify-center gap-3">
+    <div class="mt-3.5 flex flex-wrap items-center justify-center gap-3">
       <a href="/contact" class="inline-flex items-center justify-center gap-2 rounded-xl bg-brand px-5 py-2.5 text-[12.5px] font-bold text-white shadow-lg shadow-brand/25 transition hover:bg-brandDk hover:-translate-y-0.5">
         <span>Talk to Sales</span>
         <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
       </a>
       <a href="/payment-orchestrator" class="inline-flex items-center justify-center rounded-xl border border-slate-200 bg-white px-5 py-2.5 text-[12.5px] font-bold text-ink shadow-xs transition hover:border-slate-300 hover:bg-slate-50">
-        Read the docs
+        Explore the Platform
       </a>
     </div>
   </div>

@@ -2,3 +2,12 @@
 /payment-orchestration  /payment-orchestrator  301
 /payouts                /payout                301
 /admin                  https://portal.paisape.in/login 302
+
+# Consolidate overlapping blog posts (SEO Fix #7 — eliminate keyword cannibalization)
+/blog/upi-autopay                          /blog/npci-autopay-recurring-mandate-switch     301
+/blog/upi-autopay-mandate-lifecycle        /blog/npci-autopay-recurring-mandate-switch     301
+/blog/uidai-face-auth-facerd-liveness      /blog/aadhaar-facerd-passive-liveness-ekyc      301
+/blog/credit-line-on-upi                   /blog/credit-lines-on-upi-shadow-ledgers        301
+/blog/automated-reconciliation             /blog/multi-bank-reconciliation-engine          301
+/blog/failover-design                      /blog/payment-gateway-failover-architecture     301
+/blog/zero-downtime-payment-switch         /blog/payment-gateway-failover-architecture     301

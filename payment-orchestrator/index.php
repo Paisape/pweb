@@ -16,7 +16,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Payment Orchestrator — Enterprise Multi-Gateway Orchestration Platform | Paisape</title>
-<meta name="description" content="Paisape Payment Orchestrator unifies 8+ payment gateways into a single API with smart dynamic routing, cascading fallbacks, token vault, and real-time reconciliation." />
+<meta name="description" content="Connect PayU, Easebuzz, Zaakpay & 8+ gateways via one Payment Orchestrator API. Smart routing boosts checkout success rates by up to 14%." />
 <meta name="keywords" content="Payment Orchestrator, Payment Orchestration India, Multi Gateway Routing, Dynamic Fallback, Smart Routing Payments, Paisape Orchestrator" />
 
 <meta property="og:type" content="website" />

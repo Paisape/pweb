@@ -16,7 +16,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>UPI Switch — Enterprise Active-Active UPI 2.0 Switching Infrastructure | Paisape</title>
-<meta name="description" content="High-throughput, carrier-grade UPI Switch engineered for banks, aggregators, and fintechs. Active-Active multi-cloud architecture, 100k+ TPS, sub-80ms switching, UPI AutoPay, and Credit on UPI." />
+<meta name="description" content="Carrier-grade Active-Active UPI 2.0 Switch for Indian banks & fintechs. 100,000+ TPS, sub-80ms latency, AutoPay & Credit on UPI ready." />
 <meta name="keywords" content="UPI Switch, UPI Switching Solution, Enterprise UPI Switch, Active-Active UPI Switch, UPI 2.0 Switch, NPCI UPI Rail, Paisape UPI Switch" />
 
 <meta property="og:type" content="website" />
