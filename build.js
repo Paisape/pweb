@@ -181,10 +181,20 @@ function getBlogProductMapping(slug) {
 function getProductRelatedBlogs(slug) {
   const map = {
     'payment-gateway': [
-      { url: '/blog/payment-gateway-failover-architecture', title: 'Payment Gateway Failover Architecture & Zero-Downtime Routing' },
-      { url: '/blog/card-tokenisation', title: 'RBI CoFT Card Tokenisation Explained for Merchants' },
-      { url: '/blog/what-is-mid-and-tid', title: 'What Is MID and TID in Payment Gateways?' },
-      { url: '/blog/post-quantum-security-in-fintech', title: 'Post-Quantum Security in Fintech: Why Indian Payment Infrastructure Must Prepare Today' }
+      { url: '/blog/payment-gateway-settlement-time', title: 'Payment Gateway Settlement Time: What T+1 Means & Why Delays Happen' },
+      { url: '/blog/payment-aggregator-vs-payment-gateway', title: 'Payment Aggregator vs Payment Gateway: RBI 2025 Rules Explained' },
+      { url: '/blog/upi-intent-vs-collect-vs-qr', title: 'UPI Intent, Collect or QR: Which Should Your Checkout Use?' },
+      { url: '/blog/payment-gateway-failover-architecture', title: 'Payment Gateway Failover Architecture & Zero-Downtime Routing' }
+    ],
+    'upi': [
+      { url: '/blog/upi-intent-vs-collect-vs-qr', title: 'UPI Intent, Collect or QR: Which Should Your Checkout Use?' },
+      { url: '/blog/npci-upi-dispute-rules-nov-2026-merchants', title: 'NPCI UPI Dispute Rules (Nov 25, 2026) — What Changes for Merchants' },
+      { url: '/blog/upi-decline-codes', title: 'Complete Guide to UPI Decline & Error Codes' }
+    ],
+    'onboarding-solution': [
+      { url: '/blog/penny-drop-bank-account-verification', title: 'Penny Drop Verification: How Bank Account Checks Work' },
+      { url: '/blog/payment-aggregator-vs-payment-gateway', title: 'Payment Aggregator vs Payment Gateway: Merchant KYC Under RBI 2025 Rules' },
+      { url: '/blog/aadhaar-ekyc-vs-ckyc-vcip', title: 'Aadhaar eKYC vs CKYC vs V-CIP: Which KYC Method to Choose?' }
     ],
     'payment-orchestrator': [
       { url: '/blog/payment-orchestration', title: 'Enterprise Payment Orchestration: Multi-Acquirer Routing Blueprint' },
@@ -199,9 +209,9 @@ function getProductRelatedBlogs(slug) {
       { url: '/blog/npci-autopay-recurring-mandate-switch', title: 'NPCI UPI AutoPay Recurring Mandate Switch Architecture' }
     ],
     'payout': [
-      { url: '/blog/nodal-accounts', title: 'Nodal & Escrow Account Settlement Architecture in India' },
-      { url: '/blog/iso-20022-cbs-migration-pacs008-pacs002', title: 'ISO 20022 Core Banking Migration: MT103 to pacs.008' },
-      { url: '/blog/multi-bank-reconciliation-engine', title: 'Engineering a Multi-Bank Reconciliation Engine' }
+      { url: '/blog/imps-neft-rtgs-upi-payouts', title: 'IMPS, NEFT, RTGS or UPI: Which Rail Should Your Payouts Use?' },
+      { url: '/blog/penny-drop-bank-account-verification', title: 'Penny Drop Verification: How to Check a Bank Account Before You Pay' },
+      { url: '/blog/nodal-accounts', title: 'Escrow Accounts & Settlement Cycles (Formerly Nodal Accounts)' }
     ],
     'connected-banking': [
       { url: '/blog/neobanking-api-architecture', title: 'Neobanking API Architecture & Virtual Account Rails' },

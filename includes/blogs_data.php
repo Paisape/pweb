@@ -6,6 +6,61 @@
 function get_all_blogs() {
     $static_blogs = [
         [
+            'slug' => 'upi-intent-vs-collect-vs-qr',
+            'url' => '/blog/upi-intent-vs-collect-vs-qr',
+            'title' => 'UPI intent, collect or QR: which one should your checkout use?',
+            'image' => '/assets/blog/blog_dynamic_qr_engine_handwritten.jpg',
+            'category' => 'UPI • Checkout Flows',
+            'read_time' => '5 min read',
+            'date' => '19 Dec 2026',
+            'timestamp' => strtotime('2026-12-19 09:00:00'),
+            'description' => "NPCI ended P2P collect requests on 1 Oct 2025. Here's how UPI intent, collect and QR differ for merchants, and which to use at checkout."
+        ],
+        [
+            'slug' => 'imps-neft-rtgs-upi-payouts',
+            'url' => '/blog/imps-neft-rtgs-upi-payouts',
+            'title' => 'IMPS, NEFT, RTGS or UPI: which rail should your payouts use?',
+            'image' => '/assets/blog/blog_upi_active_active_handwritten.jpg',
+            'category' => 'Payouts • Banking Rails',
+            'read_time' => '5 min read',
+            'date' => '19 Dec 2026',
+            'timestamp' => strtotime('2026-12-19 09:00:00'),
+            'description' => "Limits, timings and charges for IMPS, NEFT, RTGS and UPI, and which rail to use for vendor, salary and customer payouts in India."
+        ],
+        [
+            'slug' => 'penny-drop-bank-account-verification',
+            'url' => '/blog/penny-drop-bank-account-verification',
+            'title' => 'Penny drop verification: how to check a bank account before you pay',
+            'image' => '/assets/blog/blog_kyc_comparison.jpg',
+            'category' => 'Onboarding • Verification',
+            'read_time' => '5 min read',
+            'date' => '19 Dec 2026',
+            'timestamp' => strtotime('2026-12-19 09:00:00'),
+            'description' => "How penny drop, reverse penny drop and RBI's name lookup confirm a bank account before you pay, and what to do when the name doesn't match."
+        ],
+        [
+            'slug' => 'payment-gateway-settlement-time',
+            'url' => '/blog/payment-gateway-settlement-time',
+            'title' => 'Payment gateway settlement time: what T+1 means and why money gets delayed',
+            'image' => '/assets/blog/blog_nodal.jpg',
+            'category' => 'Settlement • Payments',
+            'read_time' => '5 min read',
+            'date' => '19 Dec 2026',
+            'timestamp' => strtotime('2026-12-19 09:00:00'),
+            'description' => "What T+1 and T+0 settlement mean, what RBI's 2025 rules say about escrow, and the usual reasons money reaches your bank later than expected."
+        ],
+        [
+            'slug' => 'payment-aggregator-vs-payment-gateway',
+            'url' => '/blog/payment-aggregator-vs-payment-gateway',
+            'title' => 'Payment aggregator vs payment gateway: what RBI\'s 2025 rules mean for merchants',
+            'image' => '/assets/blog/blog_rbi_dpsc_2026_handwritten.jpg',
+            'category' => 'Regulation • RBI 2025',
+            'read_time' => '5 min read',
+            'date' => '19 Dec 2026',
+            'timestamp' => strtotime('2026-12-19 09:00:00'),
+            'description' => "What separates a payment aggregator from a payment gateway under RBI's 2025 Directions, and what the rules change for merchant KYC and money."
+        ],
+        [
             'slug' => 'rbi-two-factor-authentication-rules-upi-fraud',
             'url' => '/blog/rbi-two-factor-authentication-rules-upi-fraud',
             'title' => 'RBI’s Two-Factor Rules: Who Pays When UPI Fraud Happens?',

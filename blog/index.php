@@ -180,6 +180,111 @@
 
     <div id="grid" class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
 
+      <!-- UPI Intent vs Collect vs QR: Which to Use in 2026 -->
+      <article class="post card-lift flex flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm" data-cat="upi" data-reveal data-delay="0">
+        <a href="/blog/upi-intent-vs-collect-vs-qr" class="block overflow-hidden h-48 bg-slate-100">
+          <img src="/assets/blog/blog_dynamic_qr_engine_handwritten.jpg" alt="UPI intent, collect or QR: which one should your checkout use?" class="h-full w-full object-cover transition duration-500 hover:scale-105" loading="lazy" />
+        </a>
+        <div class="flex flex-1 flex-col p-6">
+          <div class="flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.14em]">
+            <span class="text-brand">UPI &bull; Checkout Flows</span>
+            <span class="text-body/50">5 min read</span>
+          </div>
+          <a href="/blog/upi-intent-vs-collect-vs-qr">
+            <h3 class="mt-3 font-display text-[16px] font-bold leading-snug text-ink hover:text-brand">UPI intent, collect or QR: which one should your checkout use?</h3>
+          </a>
+          <p class="mt-2.5 flex-1 text-[13.5px] leading-relaxed text-body">NPCI ended P2P collect requests on 1 Oct 2025. Here's how UPI intent, collect and QR differ for merchants, and which to use at checkout.</p>
+          <div class="mt-5 flex items-center justify-between border-t border-slate-100 pt-4">
+            <span class="text-[12px] text-body/70">19 Dec 2026</span>
+            <a href="/blog/upi-intent-vs-collect-vs-qr" class="inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand">Read &rarr;</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- IMPS vs NEFT vs RTGS vs UPI: Payout Rails Compared -->
+      <article class="post card-lift flex flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm" data-cat="engineering" data-reveal data-delay="0">
+        <a href="/blog/imps-neft-rtgs-upi-payouts" class="block overflow-hidden h-48 bg-slate-100">
+          <img src="/assets/blog/blog_upi_active_active_handwritten.jpg" alt="IMPS, NEFT, RTGS or UPI: which rail should your payouts use?" class="h-full w-full object-cover transition duration-500 hover:scale-105" loading="lazy" />
+        </a>
+        <div class="flex flex-1 flex-col p-6">
+          <div class="flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.14em]">
+            <span class="text-brand">Payouts &bull; Banking Rails</span>
+            <span class="text-body/50">5 min read</span>
+          </div>
+          <a href="/blog/imps-neft-rtgs-upi-payouts">
+            <h3 class="mt-3 font-display text-[16px] font-bold leading-snug text-ink hover:text-brand">IMPS, NEFT, RTGS or UPI: which rail should your payouts use?</h3>
+          </a>
+          <p class="mt-2.5 flex-1 text-[13.5px] leading-relaxed text-body">Limits, timings and charges for IMPS, NEFT, RTGS and UPI, and which rail to use for vendor, salary and customer payouts in India.</p>
+          <div class="mt-5 flex items-center justify-between border-t border-slate-100 pt-4">
+            <span class="text-[12px] text-body/70">19 Dec 2026</span>
+            <a href="/blog/imps-neft-rtgs-upi-payouts" class="inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand">Read &rarr;</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Penny Drop Verification: How Bank Account Checks Work -->
+      <article class="post card-lift flex flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm" data-cat="compliance" data-reveal data-delay="0">
+        <a href="/blog/penny-drop-bank-account-verification" class="block overflow-hidden h-48 bg-slate-100">
+          <img src="/assets/blog/blog_kyc_comparison.jpg" alt="Penny drop verification: how to check a bank account before you pay" class="h-full w-full object-cover transition duration-500 hover:scale-105" loading="lazy" />
+        </a>
+        <div class="flex flex-1 flex-col p-6">
+          <div class="flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.14em]">
+            <span class="text-brand">Onboarding &bull; Verification</span>
+            <span class="text-body/50">5 min read</span>
+          </div>
+          <a href="/blog/penny-drop-bank-account-verification">
+            <h3 class="mt-3 font-display text-[16px] font-bold leading-snug text-ink hover:text-brand">Penny drop verification: how to check a bank account before you pay</h3>
+          </a>
+          <p class="mt-2.5 flex-1 text-[13.5px] leading-relaxed text-body">How penny drop, reverse penny drop and RBI's name lookup confirm a bank account before you pay, and what to do when the name doesn't match.</p>
+          <div class="mt-5 flex items-center justify-between border-t border-slate-100 pt-4">
+            <span class="text-[12px] text-body/70">19 Dec 2026</span>
+            <a href="/blog/penny-drop-bank-account-verification" class="inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand">Read &rarr;</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Payment Gateway Settlement Time in India: T+1 Explained -->
+      <article class="post card-lift flex flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm" data-cat="compliance" data-reveal data-delay="0">
+        <a href="/blog/payment-gateway-settlement-time" class="block overflow-hidden h-48 bg-slate-100">
+          <img src="/assets/blog/blog_nodal.jpg" alt="Payment gateway settlement time: what T+1 means and why money gets delayed" class="h-full w-full object-cover transition duration-500 hover:scale-105" loading="lazy" />
+        </a>
+        <div class="flex flex-1 flex-col p-6">
+          <div class="flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.14em]">
+            <span class="text-brand">Settlement &bull; Payments</span>
+            <span class="text-body/50">5 min read</span>
+          </div>
+          <a href="/blog/payment-gateway-settlement-time">
+            <h3 class="mt-3 font-display text-[16px] font-bold leading-snug text-ink hover:text-brand">Payment gateway settlement time: what T+1 means and why money gets delayed</h3>
+          </a>
+          <p class="mt-2.5 flex-1 text-[13.5px] leading-relaxed text-body">What T+1 and T+0 settlement mean, what RBI's 2025 rules say about escrow, and the usual reasons money reaches your bank later than expected.</p>
+          <div class="mt-5 flex items-center justify-between border-t border-slate-100 pt-4">
+            <span class="text-[12px] text-body/70">19 Dec 2026</span>
+            <a href="/blog/payment-gateway-settlement-time" class="inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand">Read &rarr;</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Payment Aggregator vs Payment Gateway: RBI Rules 2025 -->
+      <article class="post card-lift flex flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm" data-cat="compliance" data-reveal data-delay="0">
+        <a href="/blog/payment-aggregator-vs-payment-gateway" class="block overflow-hidden h-48 bg-slate-100">
+          <img src="/assets/blog/blog_rbi_dpsc_2026_handwritten.jpg" alt="Payment aggregator vs payment gateway: what RBI's 2025 rules mean for merchants" class="h-full w-full object-cover transition duration-500 hover:scale-105" loading="lazy" />
+        </a>
+        <div class="flex flex-1 flex-col p-6">
+          <div class="flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.14em]">
+            <span class="text-brand">Regulation &bull; RBI 2025</span>
+            <span class="text-body/50">5 min read</span>
+          </div>
+          <a href="/blog/payment-aggregator-vs-payment-gateway">
+            <h3 class="mt-3 font-display text-[16px] font-bold leading-snug text-ink hover:text-brand">Payment aggregator vs payment gateway: what RBI's 2025 rules mean for merchants</h3>
+          </a>
+          <p class="mt-2.5 flex-1 text-[13.5px] leading-relaxed text-body">What separates a payment aggregator from a payment gateway under RBI's 2025 Directions, and what the rules change for merchant KYC and money.</p>
+          <div class="mt-5 flex items-center justify-between border-t border-slate-100 pt-4">
+            <span class="text-[12px] text-body/70">19 Dec 2026</span>
+            <a href="/blog/payment-aggregator-vs-payment-gateway" class="inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand">Read &rarr;</a>
+          </div>
+        </div>
+      </article>
+
       <!-- RBI Two-Factor Rules: Who Pays When UPI Fraud Happens? -->
       <article class="post card-lift flex flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm" data-cat="compliance" data-reveal data-delay="0">
         <a href="/blog/rbi-two-factor-authentication-rules-upi-fraud" class="block overflow-hidden h-48 bg-slate-100">

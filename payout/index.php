@@ -371,7 +371,7 @@
       <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
         <h3 class="font-display text-[17px] font-bold text-ink">What rails are available for instant payouts?</h3>
         <p class="mt-2 text-[14.5px] leading-relaxed text-body">
-          Paisape supports IMPS and UPI for instant 24x7 settlements up to INR 5,00,000 per transaction, alongside NEFT and RTGS for high-value scheduled transfers exceeding INR 2,00,000.
+          Paisape supports IMPS up to &#8377;5,00,000 per transaction and UPI transfers to individuals up to &#8377;1,00,000 per transaction for instant 24x7 payouts, alongside NEFT and RTGS for high-value transfers exceeding &#8377;2,00,000.
         </p>
       </div>
 

@@ -15,8 +15,8 @@
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Paisape — Payment Orchestrator, Instant Payouts, Connected Banking, Payment Gateway & UPI Switch</title>
-<meta name="description" content="Enterprise Payment Orchestrator, 24x7 Instant Payouts, Connected Banking, Payment Gateway &amp; UPI Switch for India. 99.999% uptime. Start with Paisape." />
+<title>Paisape: Payment Gateway, UPI Switch and Payouts in India</title>
+<meta name="description" content="Accept UPI, cards and netbanking, send instant payouts and run your own UPI switch with Paisape. Sandbox-first APIs for Indian businesses." />
 <meta name="keywords" content="Payment Orchestrator, Payout, Connected Banking, Payment Gateway, UPI Switch, Payment Orchestration India, Instant Payout Rails, Neobanking APIs, Paisape" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="Paisape — Payment Orchestrator, Instant Payouts, Connected Banking, Payment Gateway & UPI Switch" />

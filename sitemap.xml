@@ -97,6 +97,10 @@
     <lastmod>2026-12-19</lastmod>
   </url>
   <url>
+    <loc>https://paisape.in/blog/imps-neft-rtgs-upi-payouts</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
     <loc>https://paisape.in/blog/iso-20022-cbs-migration-pacs008-pacs002</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -133,8 +137,16 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://paisape.in/blog/payment-aggregator-vs-payment-gateway</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
     <loc>https://paisape.in/blog/payment-gateway-failover-architecture</loc>
     <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://paisape.in/blog/payment-gateway-settlement-time</loc>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://paisape.in/blog/payment-orchestration</loc>
@@ -143,6 +155,10 @@
   <url>
     <loc>https://paisape.in/blog/pci-dss-v4-vault-tokenization-architecture</loc>
     <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://paisape.in/blog/penny-drop-bank-account-verification</loc>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://paisape.in/blog/pos-terminal-firmware-remote-key-injection</loc>
@@ -215,6 +231,10 @@
   <url>
     <loc>https://paisape.in/blog/upi-icd-interoperable-cash-deposit-atms</loc>
     <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://paisape.in/blog/upi-intent-vs-collect-vs-qr</loc>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://paisape.in/blog/upi-lite-x-offline-payments</loc>
