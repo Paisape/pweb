@@ -180,6 +180,30 @@
 
     <div id="grid" class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
 
+      <!-- RBI Two-Factor Rules: Who Pays When UPI Fraud Happens? -->
+      <article class="post card-lift flex flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm" data-cat="compliance" data-reveal data-delay="0">
+        <a href="/blog/rbi-two-factor-authentication-rules-upi-fraud" class="block overflow-hidden h-48 bg-slate-100">
+          <img src="/assets/blog/blog_rbi_two_factor_rules_upi_fraud.jpg" alt="Notebook-style graphic on UPI fraud and RBI two-factor rules" class="h-full w-full object-cover transition duration-500 hover:scale-105" loading="lazy" />
+        </a>
+        <div class="flex flex-1 flex-col p-6">
+          <div class="flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.14em]">
+            <span class="text-brand">Security &bull; RBI Guidelines</span>
+            <span class="text-body/50">4 min read</span>
+          </div>
+          <a href="/blog/rbi-two-factor-authentication-rules-upi-fraud">
+            <h3 class="mt-3 font-display text-[16px] font-bold leading-snug text-ink hover:text-brand">RBI&rsquo;s Two-Factor Rules: Who Pays When UPI Fraud Happens?</h3>
+          </a>
+          <p class="mt-2.5 flex-1 text-[13.5px] leading-relaxed text-body">
+            RBI&rsquo;s 2026 rules need two checks on every UPI, card and wallet payment. Learn what changed, why OTP alone isn&rsquo;t enough, and who bears the loss.
+          </p>
+          <div class="mt-5 flex items-center justify-between border-t border-slate-100 pt-4">
+            <span class="text-[12px] text-body/70">20 Dec 2026</span>
+            <a href="/blog/rbi-two-factor-authentication-rules-upi-fraud" class="inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand">Read &rarr;</a>
+          </div>
+        </div>
+      </article>
+
+
       <!-- UPI Intent vs Collect vs QR: Which to Use in 2026 -->
       <article class="post card-lift flex flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm" data-cat="upi" data-reveal data-delay="0">
         <a href="/blog/upi-intent-vs-collect-vs-qr" class="block overflow-hidden h-48 bg-slate-100">
@@ -285,28 +309,6 @@
         </div>
       </article>
 
-      <!-- RBI Two-Factor Rules: Who Pays When UPI Fraud Happens? -->
-      <article class="post card-lift flex flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm" data-cat="compliance" data-reveal data-delay="0">
-        <a href="/blog/rbi-two-factor-authentication-rules-upi-fraud" class="block overflow-hidden h-48 bg-slate-100">
-          <img src="/assets/blog/blog_rbi_two_factor_rules_upi_fraud.jpg" alt="Notebook-style graphic on UPI fraud and RBI two-factor rules" class="h-full w-full object-cover transition duration-500 hover:scale-105" loading="lazy" />
-        </a>
-        <div class="flex flex-1 flex-col p-6">
-          <div class="flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.14em]">
-            <span class="text-brand">Security &bull; RBI Guidelines</span>
-            <span class="text-body/50">4 min read</span>
-          </div>
-          <a href="/blog/rbi-two-factor-authentication-rules-upi-fraud">
-            <h3 class="mt-3 font-display text-[16px] font-bold leading-snug text-ink hover:text-brand">RBI&rsquo;s Two-Factor Rules: Who Pays When UPI Fraud Happens?</h3>
-          </a>
-          <p class="mt-2.5 flex-1 text-[13.5px] leading-relaxed text-body">
-            RBI&rsquo;s 2026 rules need two checks on every UPI, card and wallet payment. Learn what changed, why OTP alone isn&rsquo;t enough, and who bears the loss.
-          </p>
-          <div class="mt-5 flex items-center justify-between border-t border-slate-100 pt-4">
-            <span class="text-[12px] text-body/70">20 Dec 2026</span>
-            <a href="/blog/rbi-two-factor-authentication-rules-upi-fraud" class="inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand">Read &rarr;</a>
-          </div>
-        </div>
-      </article>
 
       <!-- Post-Quantum Security in Fintech -->
       <article class="post card-lift flex flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm" data-cat="compliance" data-reveal data-delay="0">

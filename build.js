@@ -36,7 +36,6 @@ function getTopBlogsHtml(count = 3) {
   const blogs = [];
 
   for (const block of blocks) {
-    if (blogs.length >= count) break;
     const slug = block.match(/^\s*'([^']+)'/)?.[1] || block.match(/'slug'\s*=>\s*'([^']+)'/)?.[1] || '';
     const urlM = block.match(/'url'\s*=>\s*'([^']+)'/);
     const titleM = block.match(/'title'\s*=>\s*'([^']+)'/);
@@ -44,9 +43,11 @@ function getTopBlogsHtml(count = 3) {
     const catM = block.match(/'category'\s*=>\s*'([^']+)'/);
     const readM = block.match(/'read_time'\s*=>\s*'([^']+)'/);
     const dateM = block.match(/'date'\s*=>\s*'([^']+)'/);
+    const tsM = block.match(/strtotime\(['"]([^'"]+)['"]\)/);
     const descM = block.match(/'description'\s*=>\s*["']([\s\S]*?)["']\s*(\]|,)/);
 
     if (slug && titleM) {
+      const ts = tsM ? Date.parse(tsM[1].replace(' ', 'T')) : (dateM ? Date.parse(dateM[1]) : 0);
       blogs.push({
         url: urlM ? urlM[1] : `/blog/${slug}`,
         title: titleM[1],
@@ -54,12 +55,14 @@ function getTopBlogsHtml(count = 3) {
         category: catM ? catM[1] : 'Engineering & Architecture',
         read_time: readM ? readM[1] : '10 min read',
         date: dateM ? dateM[1] : '04 Nov 2026',
-        description: descM ? descM[1] : ''
+        description: descM ? descM[1] : '',
+        ts: Number.isNaN(ts) ? 0 : ts
       });
     }
   }
 
-  return blogs.map(b => `
+  blogs.sort((a, b) => b.ts - a.ts);
+  return blogs.slice(0, count).map(b => `
     <article class="card-lift flex flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm">
       <a href="${b.url}" class="block overflow-hidden h-44 bg-slate-100">
         <img src="${b.image}" alt="${b.title}" class="h-full w-full object-cover transition duration-500 hover:scale-105" loading="lazy" />

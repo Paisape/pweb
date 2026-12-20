@@ -6,6 +6,17 @@
 function get_all_blogs() {
     $static_blogs = [
         [
+            'slug' => 'rbi-two-factor-authentication-rules-upi-fraud',
+            'url' => '/blog/rbi-two-factor-authentication-rules-upi-fraud',
+            'title' => 'RBI’s Two-Factor Rules: Who Pays When UPI Fraud Happens?',
+            'image' => '/assets/blog/blog_rbi_two_factor_rules_upi_fraud.jpg',
+            'category' => 'Security • RBI Guidelines',
+            'read_time' => '4 min read',
+            'date' => '20 Dec 2026',
+            'timestamp' => strtotime('2026-12-20 10:00:00'),
+            'description' => "RBI's 2026 rules need two checks on every UPI, card and wallet payment. Learn what changed, why OTP alone isn't enough, and who bears the loss."
+        ],
+        [
             'slug' => 'upi-intent-vs-collect-vs-qr',
             'url' => '/blog/upi-intent-vs-collect-vs-qr',
             'title' => 'UPI intent, collect or QR: which one should your checkout use?',
@@ -59,17 +70,6 @@ function get_all_blogs() {
             'date' => '19 Dec 2026',
             'timestamp' => strtotime('2026-12-19 09:00:00'),
             'description' => "What separates a payment aggregator from a payment gateway under RBI's 2025 Directions, and what the rules change for merchant KYC and money."
-        ],
-        [
-            'slug' => 'rbi-two-factor-authentication-rules-upi-fraud',
-            'url' => '/blog/rbi-two-factor-authentication-rules-upi-fraud',
-            'title' => 'RBI’s Two-Factor Rules: Who Pays When UPI Fraud Happens?',
-            'image' => '/assets/blog/blog_rbi_two_factor_rules_upi_fraud.jpg',
-            'category' => 'Security • RBI Guidelines',
-            'read_time' => '4 min read',
-            'date' => '20 Dec 2026',
-            'timestamp' => strtotime('2026-12-20 10:00:00'),
-            'description' => "RBI's 2026 rules need two checks on every UPI, card and wallet payment. Learn what changed, why OTP alone isn't enough, and who bears the loss."
         ],
         [
             'slug' => 'post-quantum-security-in-fintech',
