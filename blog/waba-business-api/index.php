@@ -100,7 +100,7 @@
       </div>
   
       <h1 class="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight text-ink">
-        The Complete DPDPA Guide: Data Privacy for Indian Fintechs & Merchants
+        WhatsApp Business API (WABA): Complete Guide for Indian Fintechs
       </h1>
   
       <p class="mt-4 text-lg text-body leading-relaxed">

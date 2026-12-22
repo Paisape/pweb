@@ -15,7 +15,7 @@
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Dynamic QR Code Solution � Paisape</title>
+<title>Dynamic UPI QR Code for Business | Paisape</title>
 <meta name="description" content="Instantly collect payments with zero MDR using static or dynamic UPI QR codes, fully integrated with your billing system and mobile app." />
 <link rel="icon" type="image/svg+xml" href="/assets/paisape-icon.svg" />
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png" />

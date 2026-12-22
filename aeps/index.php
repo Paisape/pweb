@@ -15,8 +15,8 @@
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Aadhaar Enabled Payment System (AEPS) � Paisape</title>
-<meta name="description" content="Turn any retail store into a micro-ATM. Allow customers to withdraw cash, check balances, and transfer funds securely using just their Aadhaar number and b" />
+<title>AEPS API for Retailers and Fintechs | Paisape</title>
+<meta name="description" content="Turn any retail store into a micro-ATM with our AEPS API. Enable cash withdrawal, balance enquiry, and mini statements using Aadhaar biometric auth." />
 <link rel="icon" type="image/svg+xml" href="/assets/paisape-icon.svg" />
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png" />
 <link rel="shortcut icon" href="/favicon.ico" />

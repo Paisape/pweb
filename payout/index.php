@@ -15,7 +15,7 @@
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Instant Payout Rails — 24x7 Bulk Disbursals via IMPS, UPI, NEFT & RTGS | Paisape</title>
+<title>Payout API for Bulk and Instant Payouts | Paisape</title>
 <meta name="description" content="Automate 24x7 instant bulk payouts via IMPS, UPI, NEFT & RTGS with penny-drop validation and sub-2 second settlement on Paisape." />
 <meta name="keywords" content="Payout, Instant Payouts, Bulk Payouts India, Payout API, UPI Payout, IMPS Disbursal, Vendor Payouts, Paisape Payout" />
 
@@ -355,6 +355,22 @@
     "callback_url": "https://api.yourdomain.com/payouts/callback"
   }'</code></pre>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- Bank Account Verification (Penny Drop API) -->
+<section class="bg-white border-t border-slate-100 py-14 md:py-16">
+  <div class="mx-auto max-w-site px-5">
+    <div class="max-w-3xl">
+      <p class="text-[11px] font-bold uppercase tracking-[0.18em] text-brand">Pre-Payout Verification</p>
+      <h2 class="mt-2 font-display text-[26px] font-extrabold text-ink sm:text-[32px]">Verify Bank Accounts Before You Pay (Penny Drop API)</h2>
+      <p class="mt-3 text-[15px] leading-relaxed text-body">
+        Avoid failed transfers and wrong-account payouts. Before sending vendor payments, salary payouts, or refunds, validate the beneficiary&rsquo;s account number and IFSC with our penny drop check. It transfers &#8377;1 over IMPS, confirms the account is active, and returns the registered account holder name for matching.
+      </p>
+      <p class="mt-3 text-[14.5px] leading-relaxed text-body">
+        Learn more in our guides on <a href="/blog/penny-drop-bank-account-verification" class="text-brand font-semibold hover:underline">penny drop bank account verification</a> and <a href="/blog/imps-neft-rtgs-upi-payouts" class="text-brand font-semibold hover:underline">IMPS vs NEFT vs RTGS vs UPI for payouts</a>.
+      </p>
     </div>
   </div>
 </section>

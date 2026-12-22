@@ -6,6 +6,17 @@
 function get_all_blogs() {
     $static_blogs = [
         [
+            'slug' => 'payment-gateway-without-gst',
+            'url' => '/blog/payment-gateway-without-gst',
+            'title' => 'Payment Gateway Without GST in India: What New Businesses Need',
+            'image' => '/assets/blog/blog_rbi_dpsc_2026_handwritten.jpg',
+            'category' => 'Small Business • Onboarding',
+            'read_time' => '4 min read',
+            'date' => '22 Dec 2026',
+            'timestamp' => strtotime('2026-12-22 12:30:00'),
+            'description' => "Can you get a payment gateway without GST in India? Learn the RBI 2025 small merchant route, required documents, limits, and how to go live."
+        ],
+        [
             'slug' => 'rbi-two-factor-authentication-rules-upi-fraud',
             'url' => '/blog/rbi-two-factor-authentication-rules-upi-fraud',
             'title' => 'RBI’s Two-Factor Rules: Who Pays When UPI Fraud Happens?',

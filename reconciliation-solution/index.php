@@ -15,7 +15,7 @@
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Automated Reconciliation � Paisape</title>
+<title>Payment Reconciliation Software | Paisape</title>
 <meta name="description" content="Say goodbye to manual Excel sheets. Automate 2-way and 3-way reconciliation across all your payment gateways, banks, and internal ERP systems." />
 <link rel="icon" type="image/svg+xml" href="/assets/paisape-icon.svg" />
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png" />

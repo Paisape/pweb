@@ -15,8 +15,8 @@
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>POS Solution � Paisape</title>
-<meta name="description" content="Transform your retail business with our advanced Point of Sale (POS) solution. Accept payments anywhere, anytime with secure and lightning-fast transaction" />
+<title>Android POS Machine for Shops | Paisape</title>
+<meta name="description" content="Accept cards, tap-to-pay, and dynamic UPI QR payments in-store with Paisape Android POS machines built for fast, reliable retail checkout." />
 <link rel="icon" type="image/svg+xml" href="/assets/paisape-icon.svg" />
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png" />
 <link rel="shortcut icon" href="/favicon.ico" />

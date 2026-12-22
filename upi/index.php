@@ -15,8 +15,8 @@
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Enterprise UPI Stack � Paisape</title>
-<meta name="description" content="Deploy a high-performance UPI infrastructure for your enterprise. Support UPI Intent, collect requests, and dynamic QR codes with automated reconciliation " />
+<title>UPI Payment Gateway and UPI Collection API | Paisape</title>
+<meta name="description" content="Accept UPI payments with Intent, dynamic QR codes, and automated reconciliation via one UPI payment gateway and collection API for Indian businesses." />
 <link rel="icon" type="image/svg+xml" href="/assets/paisape-icon.svg" />
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png" />
 <link rel="shortcut icon" href="/favicon.ico" />

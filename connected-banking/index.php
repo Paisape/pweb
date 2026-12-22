@@ -15,7 +15,7 @@
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Connected Banking — API-First Neobanking & Corporate Treasury Platform | Paisape</title>
+<title>Connected Banking &amp; Virtual Account API | Paisape</title>
 <meta name="description" content="Bridge SAP, Oracle, Tally & Zoho directly to 50+ Indian banks with Smart Virtual Accounts and 100% automated reconciliation on Paisape." />
 <meta name="keywords" content="Connected Banking, Neobanking APIs, Virtual Accounts, Smart VAs, ERP Banking, Corporate Treasury, Automated Reconciliation, Paisape Banking" />
 

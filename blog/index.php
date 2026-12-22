@@ -180,6 +180,27 @@
 
     <div id="grid" class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
 
+      <!-- Payment Gateway Without GST in India -->
+      <article class="post card-lift flex flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm" data-cat="compliance" data-reveal data-delay="0">
+        <a href="/blog/payment-gateway-without-gst" class="block overflow-hidden h-48 bg-slate-100">
+          <img src="/assets/blog/blog_rbi_dpsc_2026_handwritten.jpg" alt="Payment gateway without GST onboarding rules under RBI 2025 small merchant guidelines" class="h-full w-full object-cover transition duration-500 hover:scale-105" loading="lazy" />
+        </a>
+        <div class="flex flex-1 flex-col p-6">
+          <div class="flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.14em]">
+            <span class="text-brand">Small Business &bull; Onboarding</span>
+            <span class="text-body/50">4 min read</span>
+          </div>
+          <a href="/blog/payment-gateway-without-gst">
+            <h3 class="mt-3 font-display text-[16px] font-bold leading-snug text-ink hover:text-brand">Payment Gateway Without GST in India: What New Businesses Need</h3>
+          </a>
+          <p class="mt-2.5 flex-1 text-[13.5px] leading-relaxed text-body">Can you get a payment gateway without GST in India? Learn the RBI 2025 small merchant route, required documents, limits, and how to go live.</p>
+          <div class="mt-5 flex items-center justify-between border-t border-slate-100 pt-4">
+            <span class="text-[12px] text-body/70">22 Dec 2026</span>
+            <a href="/blog/payment-gateway-without-gst" class="inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand">Read &rarr;</a>
+          </div>
+        </div>
+      </article>
+
       <!-- RBI Two-Factor Rules: Who Pays When UPI Fraud Happens? -->
       <article class="post card-lift flex flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm" data-cat="compliance" data-reveal data-delay="0">
         <a href="/blog/rbi-two-factor-authentication-rules-upi-fraud" class="block overflow-hidden h-48 bg-slate-100">

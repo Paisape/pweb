@@ -15,15 +15,15 @@
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Why your UPI success rate drops at 9 PM � and what routing can do about it — Paisape Blog</title>
+<title>Why UPI Success Rate Drops at 9 PM | Paisape</title>
 <meta name="description" content="Peak-hour declines are rarely a customer problem. We pulled 40 million transactions across eight acquirers to show where the failures actually originate." />
 <meta property="og:type" content="article" />
-<meta property="og:title" content="Why your UPI success rate drops at 9 PM � and what routing can do about it" />
+<meta property="og:title" content="Why your UPI success rate drops at 9 PM - and what routing can do about it" />
 <meta property="og:description" content="Peak-hour declines are rarely a customer problem. We pulled 40 million transactions across eight acquirers to show where the failures actually originate." />
 <meta property="og:image" content="https://paisape.in/assets/blog/blog_featured.jpg" />
 <meta property="og:url" content="https://paisape.in/blog/upi-success-rate-drops" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Why your UPI success rate drops at 9 PM � and what routing can do about it" />
+<meta name="twitter:title" content="Why your UPI success rate drops at 9 PM - and what routing can do about it" />
 <meta name="twitter:description" content="Peak-hour declines are rarely a customer problem. We pulled 40 million transactions across eight acquirers to show where the failures actually originate." />
 <meta name="twitter:image" content="https://paisape.in/assets/blog/blog_featured.jpg" />
 
@@ -61,7 +61,7 @@
 {
   "@context": "https://schema.org",
   "@type": "TechArticle",
-  "headline": "Why your UPI success rate drops at 9 PM � and what routing can do about it",
+  "headline": "Why your UPI success rate drops at 9 PM - and what routing can do about it",
   "description": "Peak-hour declines are rarely a customer problem. We pulled 40 million transactions across eight acquirers to show where the failures actually originate.",
   "image": ["https://paisape.in/assets/blog/blog_featured.jpg"],
   "datePublished": "12 August 2026",
@@ -100,7 +100,7 @@
       </div>
   
       <h1 class="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight text-ink">
-        Why your UPI success rate drops at 9 PM � and what routing can do about it
+        Why your UPI success rate drops at 9 PM - and what routing can do about it
       </h1>
   
       <p class="mt-4 text-lg text-body leading-relaxed">
@@ -119,7 +119,7 @@
       </div>
 
       <div class="my-10 overflow-hidden rounded-3xl border border-slate-200 shadow-md">
-        <img src="/assets/blog/blog_featured.jpg" alt="Why your UPI success rate drops at 9 PM � and what routing can do about it — illustration" class="w-full h-auto object-cover" />
+        <img src="/assets/blog/blog_featured.jpg" alt="Why your UPI success rate drops at 9 PM - and what routing can do about it — illustration" class="w-full h-auto object-cover" />
       </div>
   
       <div class="prose prose-slate max-w-none space-y-6 text-[15.5px] leading-relaxed text-body">

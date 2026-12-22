@@ -15,7 +15,7 @@
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Instant Audio Soundbox � Paisape</title>
+<title>UPI Soundbox for Shops | Paisape</title>
 <meta name="description" content="Never miss a payment confirmation again. Our portable Soundbox provides instant, loud audio alerts for every successful UPI transaction." />
 <link rel="icon" type="image/svg+xml" href="/assets/paisape-icon.svg" />
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png" />

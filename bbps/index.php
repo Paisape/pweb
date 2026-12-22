@@ -15,8 +15,8 @@
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Bharat Bill Payment System (BBPS) � Paisape</title>
-<meta name="description" content="Transform your platform into an authorized BBPS agent institution. Enable your customers to pay electricity, water, DTH, and FASTag bills instantly through" />
+<title>BBPS API for Bill Payments | Paisape</title>
+<meta name="description" content="Integrate Bharat Bill Payment System (BBPS) APIs to let customers pay electricity, water, gas, DTH, and FASTag bills instantly across India." />
 <link rel="icon" type="image/svg+xml" href="/assets/paisape-icon.svg" />
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png" />
 <link rel="shortcut icon" href="/favicon.ico" />

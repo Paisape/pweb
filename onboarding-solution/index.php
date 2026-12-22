@@ -15,8 +15,8 @@
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Digital Merchant Onboarding � Paisape</title>
-<meta name="description" content="Automate your entire merchant lifecycle. From eKYC and document verification to underwriting and instant activations, onboard merchants in minutes instead " />
+<title>Digital Merchant Onboarding &amp; eKYC API | Paisape</title>
+<meta name="description" content="Automate merchant onboarding with eKYC, PAN verification, bank penny-drop checks, and underwriting workflows to activate businesses in minutes." />
 <link rel="icon" type="image/svg+xml" href="/assets/paisape-icon.svg" />
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png" />
 <link rel="shortcut icon" href="/favicon.ico" />

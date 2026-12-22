@@ -16,7 +16,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Aadhaar eKYC vs CKYC vs V-CIP: Which KYC Method Should Your Fintech Choose?</title>
-<meta name="description" content="A comprehensive guide to India's Digital Personal Data Protection Act (DPDPA 2023/2026), compliance rules, penalties, and fintech implementation." />
+<meta name="description" content="Compare Aadhaar eKYC, CKYC, and V-CIP for Indian fintech onboarding: speed, cost, RBI KYC compliance, and when to use each method." />
 <meta property="og:type" content="article" />
 <meta property="og:title" content="Aadhaar eKYC vs CKYC vs V-CIP: Which KYC Method Should Your Fintech Choose?<meta property="og:description" content="A comprehensive guide to India's Digital Personal Data Protection Act (DPDPA 2023/2026), compliance rules, penalties, and fintech implementation." />
 <meta property="og:image" content="https://paisape.in/assets/blog/blog_kyc_comparison.jpg" />

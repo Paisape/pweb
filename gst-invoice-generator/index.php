@@ -15,7 +15,7 @@
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Free GST Invoice & Dynamic UPI QR Generator — Paisape</title>
+<title>Free GST Invoice Generator &amp; Format | Paisape</title>
 <meta name="description" content="Generate professional Indian GST invoices with custom merchant logo upload, automatic HSN/SAC tax calculation, and embedded dynamic UPI QR codes. 100% free and instant PDF export." />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="Free GST Invoice & Dynamic UPI QR Generator — Paisape" />

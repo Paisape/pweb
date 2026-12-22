@@ -15,7 +15,7 @@
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Payment Gateway — High-Converting Multi-Rail Checkout Platform | Paisape</title>
+<title>Payment Gateway for Small Business &amp; Startups | Paisape</title>
 <meta name="description" content="Accept UPI, cards, NetBanking & wallets with one Payment Gateway. RBI CoFT tokenisation, 99.99% uptime, fast settlements. Start with Paisape." />
 <meta name="keywords" content="Payment Gateway, Payment Gateway India, Online Payments, UPI Intent Checkout, Card Tokenization, NetBanking Gateway, Paisape Payment Gateway" />
 
@@ -346,6 +346,34 @@
       <a href="https://portal.paisape.in/signup" class="rounded-full border border-white/30 px-8 py-3.5 text-[15px] font-semibold text-white transition hover:bg-white/10 hover:-translate-y-0.5">
         Sign Up Free
       </a>
+    </div>
+  </div>
+</section>
+
+<!-- Payment Gateway for Small Businesses, Startups & New Companies -->
+<section class="bg-slate-50/70 border-t border-slate-100 py-14 md:py-16">
+  <div class="mx-auto max-w-site px-5">
+    <div class="max-w-3xl">
+      <p class="text-[11px] font-bold uppercase tracking-[0.18em] text-brand">MSMEs &amp; New Companies</p>
+      <h2 class="mt-2 font-display text-[26px] font-extrabold text-ink sm:text-[32px]">Payment Gateway for Small Businesses &amp; Startups</h2>
+      <p class="mt-3 text-[15px] leading-relaxed text-body">
+        Whether you are launching your first D2C store, running a service agency, or registering a new company in India, Paisape helps small businesses and startups go live without complex enterprise paperwork.
+      </p>
+    </div>
+
+    <div class="mt-8 grid gap-5 md:grid-cols-3">
+      <div class="rounded-2xl border border-slate-200 bg-white p-6">
+        <h3 class="font-display text-[16px] font-bold text-ink">Who Can Sign Up</h3>
+        <p class="mt-2 text-[14px] leading-relaxed text-body">Proprietorships, freelancers, partnerships, LLPs, and private limited companies selling online or in-store across India.</p>
+      </div>
+      <div class="rounded-2xl border border-slate-200 bg-white p-6">
+        <h3 class="font-display text-[16px] font-bold text-ink">Documents Needed</h3>
+        <p class="mt-2 text-[14px] leading-relaxed text-body">PAN, active bank account details, and business address proof. For businesses with annual turnover up to &#8377;40 lakh, RBI&rsquo;s small merchant route allows onboarding with PAN or Form 60 and contact point verification. Read our guide on <a href="/blog/payment-gateway-without-gst" class="text-brand font-semibold hover:underline">payment gateway without GST</a>.</p>
+      </div>
+      <div class="rounded-2xl border border-slate-200 bg-white p-6">
+        <h3 class="font-display text-[16px] font-bold text-ink">Time to Go Live</h3>
+        <p class="mt-2 text-[14px] leading-relaxed text-body">Start testing in sandbox right away and activate live collections once KYC verification completes with our regulated payment partners. See <a href="/blog/payment-gateway-settlement-time" class="text-brand font-semibold hover:underline">how T+1 settlement works</a>.</p>
+      </div>
     </div>
   </div>
 </section>

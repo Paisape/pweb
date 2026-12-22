@@ -15,8 +15,8 @@
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Intelligent Payment Switch � Paisape</title>
-<meta name="description" content="Take complete control of your transaction routing. Our high-throughput payment switch ensures maximum uptime by dynamically routing traffic across multiple" />
+<title>Multi-Gateway Payment Routing &amp; Switch | Paisape</title>
+<meta name="description" content="Route transactions across multiple payment gateways with real-time health checks and automated failover to maximise uptime and success rates." />
 <link rel="icon" type="image/svg+xml" href="/assets/paisape-icon.svg" />
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png" />
 <link rel="shortcut icon" href="/favicon.ico" />
