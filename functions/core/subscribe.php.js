@@ -30,7 +30,7 @@ export async function onRequestPost(context) {
     if (hasMailProvider(context.env)) {
       const safeEmail = escapeHtml(email);
       const sent = await sendMail(context.env, {
-        to: 'info@paisape.in',
+        to: ['rs@paisape.in', 'Chanchal.Zende@paisape.in'],
         subject: `New Newsletter Subscriber: ${email}`,
         text: `New subscriber joined the newsletter list (source: ${source}): ${email}`,
         html: `<p>New subscriber joined the newsletter list (source: ${escapeHtml(source)}):</p><p><strong>${safeEmail}</strong></p>`

@@ -63,8 +63,7 @@ export async function onRequestPost(context) {
     const safeCompany = escapeHtml(company);
 
     const sent = await sendMail(env, {
-      to: 'info@paisape.in',
-      replyTo: email,
+      to: ['rs@paisape.in', 'Chanchal.Zende@paisape.in'],
       subject: `New Lead: ${name} (${company || 'Paisape Inquirer'})`,
       text: `New Inquiry from Paisape Contact Form\nName: ${name}\nEmail: ${email}\nPhone: ${phone || 'N/A'}\nCompany: ${company || 'N/A'}\nLocation: ${location || 'Unknown'}\n\nMessage:\n${message}`,
       html: `

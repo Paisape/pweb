@@ -42,9 +42,9 @@ docker-compose down
   - `functions/core/subscribe.php.js` handles newsletter sign-ups.
   - `functions/email-banner.png.js` serves the day-wise email banner.
 - **Required environment variables / bindings:**
-  - `RESEND_API_KEY` (secret) for sending mail.
+  - `TEXTZIMAIL_API_KEY` (secret) for sending mail via Textzi Mail API v1 (optional `TEXTZIMAIL_FROM`, defaults to `noreply@mail.paisape.in`).
   - `TURNSTILE_SECRET` (secret). The contact form rejects every submission while this is missing.
-  - `SUBSCRIBERS` KV namespace binding to store newsletter subscribers. Without it, sign-ups are only emailed to `info@paisape.in`.
+  - `SUBSCRIBERS` KV namespace binding to store newsletter subscribers. Sign-up and contact alerts are emailed to `rs@paisape.in` and `Chanchal.Zende@paisape.in`.
 - Edge handlers accept POSTs only from `https://paisape.in`, `https://www.paisape.in`, `https://paisape.pages.dev` and `http://localhost:8788` (see `lib/edge.js`).
 
 ### Coolify / Docker (PHP)
