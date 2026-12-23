@@ -73,6 +73,7 @@ export async function onRequestGet(context) {
       <input id="search" type="search" placeholder="Search name, email, company..." />
       <button id="refresh" type="button">Refresh</button>
       <a class="btn btn-primary" href="/api/leads?format=csv">Export CSV</a>
+      <a class="btn" href="/cdn-cgi/access/logout">Logout</a>
     </div>
   </header>
 
