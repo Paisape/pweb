@@ -8,26 +8,6 @@
         <p class="mt-4 max-w-xs text-[13px] leading-relaxed text-slate-400">
           Payments. Everytime. Everywhere. Paisape provides comprehensive payment solutions including issuing, acquiring, transaction banking, and payment orchestration.
         </p>
-        <!-- Verified Trust & Compliance Badges Grid -->
-        <div class="mt-5 flex flex-wrap items-center gap-2">
-          <a href="https://pmny.in/er1smJcqj6z5" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-2.5 py-1.5 rounded-lg bg-white/95 hover:bg-white transition hover:scale-105 shrink-0 shadow-sm border border-white/20" aria-label="PayU Certified Partner Verification">
-            <img width="54" height="20" src="/assets/payu-logo.svg" alt="PayU" class="h-5 w-auto" />
-            <span class="text-[10px] font-semibold text-slate-700 leading-none tracking-tight">Certified Partner</span>
-          </a>
-          <a href="https://easebuzz.in/merchant/signup/Paisape1BU" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-2.5 py-1.5 rounded-lg bg-white/95 hover:bg-white transition hover:scale-105 shrink-0 shadow-sm border border-white/20" aria-label="Easebuzz Registered Partner">
-            <img width="72" height="20" src="/assets/easebuzz-logo.svg" alt="Easebuzz" class="h-4 w-auto" />
-            <span class="text-[10px] font-semibold text-slate-700 leading-none tracking-tight">Registered Partner</span>
-          </a>
-          <a href="https://www.iafcertsearch.org/certification/RC4pwKgEYuifFY9MQAMuaxjM" target="_blank" rel="noopener" class="transition hover:scale-105 shrink-0" aria-label="ISO 9001:2015 IAF Verification">
-            <img width="160" height="50" src="/assets/iso-9001-logo.svg" alt="ISO 9001:2015 Certified" class="h-10 w-auto rounded-xl shadow-sm" />
-          </a>
-          <a href="https://www.iafcertsearch.org/certification/EMahmahDvCLJcoeJoGLB1BaY" target="_blank" rel="noopener" class="transition hover:scale-105 shrink-0" aria-label="ISO 27001:2022 IAF Verification">
-            <img width="160" height="50" src="/assets/iso-27001-logo.svg" alt="ISO 27001:2022 ISMS Certified" class="h-10 w-auto rounded-xl shadow-sm" />
-          </a>
-          <a href="/assets/startup-india-certificate.pdf" target="_blank" rel="noopener" class="transition hover:scale-105 shrink-0" aria-label="DPIIT Startup India Recognition Certificate DIPP282292">
-            <img width="190" height="50" src="/assets/startup-india-logo.svg" alt="DPIIT Recognized Startup DIPP282292" class="h-10 w-auto rounded-xl shadow-sm" />
-          </a>
-        </div>
         <!-- Integrated Routing & Acquirer Network -->
         <div class="mt-4 pt-3 border-t border-white/10">
           <p class="text-[10px] font-semibold uppercase tracking-wider text-slate-400 mb-2">Integrated Acquirers &amp; Rails</p>
