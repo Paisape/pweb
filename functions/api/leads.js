@@ -1,14 +1,9 @@
+import { getAccessUser } from '../../lib/edge.js';
+
 const NO_STORE_HEADERS = {
   'Cache-Control': 'no-store, no-cache, must-revalidate',
   'X-Robots-Tag': 'noindex, nofollow'
 };
-
-function getAuthorizedUser(request, env) {
-  const email = request.headers.get('Cf-Access-Authenticated-User-Email');
-  if (email) return email;
-  if (env && env.DEV_ORIGIN) return 'dev@localhost';
-  return null;
-}
 
 function csvCell(val) {
   let s = String(val ?? '');
@@ -19,7 +14,7 @@ function csvCell(val) {
 export async function onRequestGet(context) {
   const { request, env } = context;
 
-  const user = getAuthorizedUser(request, env);
+  const user = await getAccessUser(request, env);
   if (!user) {
     return new Response(JSON.stringify({ status: 'error', message: 'Unauthorized. Protect /leads and /api/leads with Cloudflare Access.' }), {
       status: 401,

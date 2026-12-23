@@ -1,4 +1,4 @@
-import { escapeHtml } from '../lib/edge.js';
+import { escapeHtml, getAccessUser } from '../lib/edge.js';
 
 const NO_STORE_HEADERS = {
   'Cache-Control': 'no-store, no-cache, must-revalidate',
@@ -8,7 +8,7 @@ const NO_STORE_HEADERS = {
 export async function onRequestGet(context) {
   const { request, env } = context;
 
-  const user = request.headers.get('Cf-Access-Authenticated-User-Email') || (env && env.DEV_ORIGIN ? 'dev@localhost' : '');
+  const user = await getAccessUser(request, env);
   if (!user) {
     return new Response(
       `<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="robots" content="noindex,nofollow"/><title>Access Required | Paisape Leads</title><style>body{font-family:system-ui,-apple-system,sans-serif;background:#f8fafc;color:#0f172a;display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0;padding:24px}.card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;max-width:440px;padding:28px;box-shadow:0 4px 16px rgba(15,23,42,.06)}h1{font-size:20px;margin:0 0 8px}p{font-size:14px;color:#475569;line-height:1.5;margin:0}</style></head><body><div class="card"><h1>Authentication required</h1><p>This page is restricted to authorized <strong>@paisape.in</strong> team members via Cloudflare Access.</p></div></body></html>`,
