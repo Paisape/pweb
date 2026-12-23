@@ -347,8 +347,8 @@ $msgID = isset($_GET['msg']) ? $_GET['msg'] : '';
             if (window.turnstile) {
               try { window.turnstile.reset(); } catch(e) {}
             }
-            showSuccessModal();
-            this.reset();
+            errorText.innerText = 'Network error. Please try again in a moment.';
+            errorBox.classList.remove('hidden');
           });
         });
       </script>

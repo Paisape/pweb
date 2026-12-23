@@ -94,6 +94,9 @@ export async function onRequestPost(context) {
         company,
         location,
         message,
+        status: 'New',
+        owner: '',
+        note: '',
         email_sent: !!sent,
         created_at: new Date(now).toISOString()
       };
