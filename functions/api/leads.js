@@ -243,19 +243,3 @@ export async function onRequestPost(context) {
   if (!sent) return jsonRes({ status: 'error', message: 'Textzi Mail failed to send. Check TEXTZIMAIL_API_KEY.' }, 502);
   return jsonRes({ status: 'success', lead: updated });
 }
-
-export async function onRequestDelete(context) {
-  const { request, env } = context;
-  const user = await getAccessUser(request, env);
-  if (!user) return jsonRes({ status: 'error', message: 'Unauthorized.' }, 401);
-
-  const store = env.LEADS || env.SUBSCRIBERS;
-  if (!store) return jsonRes({ status: 'error', message: 'No KV namespace bound.' }, 503);
-
-  const url = new URL(request.url);
-  const id = (url.searchParams.get('id') || '').trim();
-  if (!id || !/^[a-z0-9-]+$/i.test(id)) return jsonRes({ status: 'error', message: 'Invalid lead id.' }, 400);
-
-  await store.delete(`lead:${id}`);
-  return jsonRes({ status: 'success', deleted: id });
-}

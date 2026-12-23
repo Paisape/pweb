@@ -143,11 +143,10 @@ export async function onRequestGet(context) {
               <th>Status &amp; Owner</th>
               <th>Internal Note</th>
               <th>Mail Alert</th>
-              <th>Actions</th>
             </tr>
           </thead>
           <tbody id="leadRows">
-            <tr><td colspan="8" class="empty">Loading leads…</td></tr>
+            <tr><td colspan="7" class="empty">Loading leads…</td></tr>
           </tbody>
         </table>
       </div>
@@ -240,7 +239,7 @@ export async function onRequestGet(context) {
         if (!list.length) {
           const tr = document.createElement('tr');
           const td = document.createElement('td');
-          td.colSpan = 8;
+          td.colSpan = 7;
           td.className = 'empty';
           td.textContent = allLeads.length ? 'No leads match current filters.' : 'No contact submissions stored yet.';
           tr.appendChild(td);
@@ -416,32 +415,6 @@ export async function onRequestGet(context) {
           }
           tr.appendChild(tdMail);
 
-          // Actions (Delete)
-          const tdAct = document.createElement('td');
-          tdAct.className = 'nowrap';
-          const delBtn = document.createElement('button');
-          delBtn.type = 'button';
-          delBtn.className = 'btn-sm btn-danger';
-          delBtn.textContent = 'Delete';
-          delBtn.addEventListener('click', async () => {
-            if (!confirm('Delete this lead permanently?')) return;
-            delBtn.disabled = true;
-            try {
-              const res = await fetch('/api/leads?id=' + encodeURIComponent(l.id), { method: 'DELETE' });
-              const data = await res.json();
-              if (!res.ok || data.status !== 'success') throw new Error(data.message || 'Delete failed');
-              allLeads = allLeads.filter((x) => x.id !== l.id);
-              el('leadsTotal').textContent = String(allLeads.length);
-              flash(okBanner, 'Lead deleted.');
-              applyLeadFilters();
-            } catch (e) {
-              flash(errBanner, e.message);
-              delBtn.disabled = false;
-            }
-          });
-          tdAct.appendChild(delBtn);
-          tr.appendChild(tdAct);
-
           tbody.appendChild(tr);
         }
       }
@@ -538,7 +511,7 @@ export async function onRequestGet(context) {
           applySubFilters();
         } catch (err) {
           flash(errBanner, err.message || 'Unable to load dashboard data.');
-          el('leadRows').innerHTML = '<tr><td colspan="8" class="empty">Unable to load leads.</td></tr>';
+          el('leadRows').innerHTML = '<tr><td colspan="7" class="empty">Unable to load leads.</td></tr>';
         }
       }
 
