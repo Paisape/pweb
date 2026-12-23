@@ -81,6 +81,25 @@ export async function onRequestPost(context) {
         `
     });
 
+    // Store lead in Cloudflare KV (uses dedicated LEADS binding if present, otherwise existing SUBSCRIBERS).
+    const store = env.LEADS || env.SUBSCRIBERS;
+    if (store) {
+      const now = Date.now();
+      const id = `${String(9999999999999 - now).padStart(13, '0')}-${crypto.randomUUID().slice(0, 8)}`;
+      const record = {
+        id,
+        name,
+        email,
+        phone,
+        company,
+        location,
+        message,
+        email_sent: !!sent,
+        created_at: new Date(now).toISOString()
+      };
+      await store.put(`lead:${id}`, JSON.stringify(record)).catch(() => {});
+    }
+
     if (!sent) {
       return json('error', 'Failed to dispatch email.', 502);
     }

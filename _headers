@@ -13,5 +13,11 @@
 /_headers
   X-Robots-Tag: noindex
 
+/leads
+  X-Robots-Tag: noindex, nofollow
+
+/api/leads
+  X-Robots-Tag: noindex, nofollow
+
 /email-banner.png
   Cache-Control: no-cache, no-store, must-revalidate, max-age=0

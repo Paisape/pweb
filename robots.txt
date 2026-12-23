@@ -2,6 +2,7 @@
 User-agent: *
 Disallow: /admin/
 Disallow: /api/
+Disallow: /leads
 Allow: /
 
 # Explicit AI Search Engine & LLM Crawlers Permissions (GEO)
