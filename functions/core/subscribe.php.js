@@ -1,4 +1,4 @@
-import { json, isAllowedOrigin, escapeHtml, readFields, EMAIL_RE } from '../../lib/edge.js';
+import { json, isAllowedOrigin, escapeHtml, readFields, hasMailProvider, sendMail, EMAIL_RE } from '../../lib/edge.js';
 
 export async function onRequestPost(context) {
   try {
@@ -27,20 +27,15 @@ export async function onRequestPost(context) {
       recorded = true;
     }
 
-    const resendApiKey = context.env.RESEND_API_KEY;
-    if (resendApiKey) {
+    if (hasMailProvider(context.env)) {
       const safeEmail = escapeHtml(email);
-      const res = await fetch('https://api.resend.com/emails', {
-        method: 'POST',
-        headers: { 'Authorization': `Bearer ${resendApiKey}`, 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          from: 'Paisape Website <notifications@mail.paisape.in>',
-          to: ['info@paisape.in'],
-          subject: `New Newsletter Subscriber: ${email}`,
-          html: `<p>New subscriber joined the newsletter list (source: ${escapeHtml(source)}):</p><p><strong>${safeEmail}</strong></p>`
-        })
-      }).catch(() => null);
-      if (res && res.ok) recorded = true;
+      const sent = await sendMail(context.env, {
+        to: 'info@paisape.in',
+        subject: `New Newsletter Subscriber: ${email}`,
+        text: `New subscriber joined the newsletter list (source: ${source}): ${email}`,
+        html: `<p>New subscriber joined the newsletter list (source: ${escapeHtml(source)}):</p><p><strong>${safeEmail}</strong></p>`
+      });
+      if (sent) recorded = true;
     }
 
     if (!recorded) {

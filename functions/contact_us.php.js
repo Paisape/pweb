@@ -1,4 +1,4 @@
-import { json, isAllowedOrigin, escapeHtml, readFields, EMAIL_RE } from '../lib/edge.js';
+import { json, isAllowedOrigin, escapeHtml, readFields, hasMailProvider, sendMail, EMAIL_RE } from '../lib/edge.js';
 
 const SUCCESS = 'Thank you! We will connect with you shortly.';
 
@@ -35,8 +35,7 @@ export async function onRequestPost(context) {
 
     // Fail closed: never send mail without a verified Turnstile challenge.
     const turnstileSecret = env.TURNSTILE_SECRET;
-    const resendApiKey = env.RESEND_API_KEY;
-    if (!turnstileSecret || !resendApiKey) {
+    if (!turnstileSecret || !hasMailProvider(env)) {
       return json('error', 'Contact service is temporarily unavailable.', 503);
     }
 
@@ -63,15 +62,12 @@ export async function onRequestPost(context) {
     const safeEmail = escapeHtml(email);
     const safeCompany = escapeHtml(company);
 
-    const emailResponse = await fetch('https://api.resend.com/emails', {
-      method: 'POST',
-      headers: { 'Authorization': `Bearer ${resendApiKey}`, 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        from: 'Paisape Website <notifications@mail.paisape.in>',
-        to: ['info@paisape.in'],
-        reply_to: email,
-        subject: `New Lead: ${name} (${company || 'Paisape Inquirer'})`,
-        html: `
+    const sent = await sendMail(env, {
+      to: 'info@paisape.in',
+      replyTo: email,
+      subject: `New Lead: ${name} (${company || 'Paisape Inquirer'})`,
+      text: `New Inquiry from Paisape Contact Form\nName: ${name}\nEmail: ${email}\nPhone: ${phone || 'N/A'}\nCompany: ${company || 'N/A'}\nLocation: ${location || 'Unknown'}\n\nMessage:\n${message}`,
+      html: `
           <div style="font-family: Arial, sans-serif; max-width: 600px; padding: 20px; border: 1px solid #e2e8f0; border-radius: 8px;">
             <h2 style="color: #0066FF; margin-top: 0;">New Inquiry from Paisape Contact Form</h2>
             <p><strong>Name:</strong> ${safeName}</p>
@@ -84,10 +80,9 @@ export async function onRequestPost(context) {
             <p style="background: #f8fafc; padding: 15px; border-radius: 6px; line-height: 1.6;">${escapeHtml(message).replace(/\n/g, '<br/>')}</p>
           </div>
         `
-      })
     });
 
-    if (!emailResponse.ok) {
+    if (!sent) {
       return json('error', 'Failed to dispatch email.', 502);
     }
 
