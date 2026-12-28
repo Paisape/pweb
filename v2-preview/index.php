@@ -10,6 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
   <style>
     :root {
       --bg: #f8fcff;
@@ -353,14 +354,78 @@
     }
     .tool-pill:hover { border-color: var(--blue); color: var(--blue); }
 
-    footer.v2-foot { padding: 36px 0 48px; text-align: center; font-size: 13px; color: #64748b; }
-    footer.v2-foot a { color: var(--blue); font-weight: 600; }
+    footer.v2-foot { background: #0f172a; color: #cbd5e1; margin-top: 24px; }
+    .foot-grid { display: grid; grid-template-columns: 1.7fr 1fr 1fr 1fr 1fr; gap: 32px; padding: 56px 0 40px; }
+    .foot-logo { height: 34px; width: auto; }
+    .foot-desc { margin: 14px 0 0; font-size: 13px; line-height: 1.6; color: #94a3b8; max-width: 280px; }
+    .foot-h { margin: 0 0 14px; font-size: 13px; font-weight: 700; color: #fff; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; }
+    .foot-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; font-size: 13px; }
+    .foot-list a { color: #cbd5e1; }
+    .foot-list a:hover { color: #38bdf8; }
+    .foot-partners { margin-top: 16px; padding-top: 14px; border-top: 1px solid rgba(255,255,255,.1); }
+    .foot-partners p { margin: 0 0 8px; font-size: 10px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #94a3b8; }
+    .partner-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .partner-chip { background: rgba(255,255,255,.94); border-radius: 6px; padding: 5px 8px; display: inline-flex; align-items: center; }
+    .partner-chip img { height: 14px; width: auto; }
+    .qr-card { margin-top: 14px; display: flex; align-items: center; gap: 10px; border: 1px solid rgba(255,255,255,.12); background: rgba(255,255,255,.05); border-radius: 12px; padding: 10px; max-width: 270px; }
+    .qr-card:hover { border-color: rgba(56,189,248,.6); }
+    .qr-card img { width: 48px; height: 48px; border-radius: 6px; background: #fff; padding: 2px; }
+    .qr-card strong { display: block; font-size: 11.5px; color: #fff; }
+    .qr-card span { display: block; font-size: 11px; color: #94a3b8; margin-top: 2px; }
+    .foot-bottom { border-top: 1px solid rgba(255,255,255,.1); background: #020617; }
+    .foot-bottom-inner { padding: 18px 0; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; font-size: 12px; color: #94a3b8; }
+    .foot-bottom-inner a:hover { color: #38bdf8; }
+
+    /* Blog section */
+    .blog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .blog-card { background: #fff; border: 1px solid var(--line); border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; transition: transform .18s ease, box-shadow .18s ease; }
+    .blog-card:hover { transform: translateY(-2px); box-shadow: 0 18px 36px -24px rgba(10,33,45,.18); }
+    .blog-card img { width: 100%; height: 190px; object-fit: cover; display: block; background: #f1f5f9; }
+    .blog-body { padding: 20px; display: flex; flex-direction: column; flex: 1; }
+    .blog-meta { font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--blue); }
+    .blog-body h3 { margin: 10px 0 8px; font-size: 16px; line-height: 1.35; }
+    .blog-body p { margin: 0; font-size: 13.5px; line-height: 1.55; color: var(--body); flex: 1; }
+    .blog-foot { margin-top: 14px; padding-top: 12px; border-top: 1px solid #f1f5f9; display: flex; justify-content: space-between; font-size: 12px; color: #64748b; }
+    .blog-foot a { color: var(--blue); font-weight: 600; font-size: 13px; }
+    .sec-row { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 12px; margin-bottom: 28px; }
+    .sec-row h2 { margin: 0; font-size: clamp(26px, 3vw, 34px); letter-spacing: -0.02em; }
+    .sec-row p { margin: 6px 0 0; font-size: 15px; color: var(--body); }
+
+    /* Contact section */
+    .contact-wrap { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .contact-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 36px; align-items: start; }
+    .contact-info-card { background: linear-gradient(160deg, #0a212d 0%, #0f3547 100%); color: #e2e8f0; border-radius: 20px; padding: 30px; }
+    .contact-info-card h2 { color: #fff; margin: 0 0 10px; font-size: 28px; }
+    .contact-info-card p { margin: 0 0 22px; font-size: 14.5px; line-height: 1.6; color: #cbd5e1; }
+    .ci-item { display: flex; gap: 12px; margin-bottom: 16px; font-size: 13.5px; }
+    .ci-item strong { display: block; color: #fff; font-size: 12px; text-transform: uppercase; letter-spacing: .06em; margin-bottom: 2px; }
+    .ci-item a { color: #38bdf8; }
+    .contact-form { background: #f8fcff; border: 1px solid var(--line); border-radius: 20px; padding: 28px; }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; }
+    .field label { font-size: 12.5px; font-weight: 600; color: var(--ink); }
+    .field input, .field textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid #cbd5e1;
+      background: #fff;
+      font-family: inherit;
+      font-size: 14px;
+      color: var(--ink);
+    }
+    .field input:focus, .field textarea:focus { outline: none; border-color: var(--blue); box-shadow: 0 0 0 3px rgba(0,102,255,.12); }
+    .form-msg { padding: 10px 12px; border-radius: 10px; font-size: 13px; margin-bottom: 12px; display: none; }
+    .form-msg.err { background: var(--red-soft); color: var(--red); display: block; }
+    .form-msg.ok { background: var(--green-soft); color: var(--green); display: block; }
 
     @media (max-width: 960px) {
       nav.links { display: none; }
-      .hero-grid { grid-template-columns: 1fr; gap: 36px; }
-      .stage-grid { grid-template-columns: 1fr; }
-      .prod-grid { grid-template-columns: 1fr; }
+      .hero-grid, .stage-grid, .prod-grid, .blog-grid, .contact-grid, .form-grid { grid-template-columns: 1fr; }
+      .foot-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 560px) {
+      .foot-grid { grid-template-columns: 1fr; }
     }
   </style>
 </head>
@@ -382,11 +447,12 @@
         <a href="#products">Pay &amp; Verify</a>
         <a href="#products">Scale</a>
         <a href="#tools">Free Tools</a>
-        <a href="/blog">Blog</a>
+        <a href="#blog">Blog</a>
+        <a href="#contact">Contact</a>
       </nav>
       <div class="nav-cta">
-        <a href="https://app.paisape.in" class="btn btn-ghost">Login</a>
-        <a href="/contact" class="btn btn-primary">Start Free</a>
+        <a href="https://portal.paisape.in/login" class="btn btn-ghost">Login</a>
+        <a href="https://portal.paisape.in/signup" class="btn btn-primary">Sign Up</a>
       </div>
     </div>
   </header>
@@ -402,8 +468,8 @@
             Payment gateway, UPI collections, instant payouts, and smart routing across multiple acquirers — live in days.
           </p>
           <div class="hero-actions">
-            <a href="/contact" class="btn btn-primary">Start Free &rarr;</a>
-            <a href="/contact" class="btn btn-outline">Talk to Sales</a>
+            <a href="https://portal.paisape.in/signup" class="btn btn-primary">Sign Up Free &rarr;</a>
+            <a href="#contact" class="btn btn-outline">Talk to Sales</a>
           </div>
           <div class="trust-strip">
             <span>ISO 9001:2015</span>
@@ -625,8 +691,56 @@
       </div>
     </section>
 
+    <!-- Latest Blog Posts -->
+    <section class="block" id="blog">
+      <div class="wrap">
+        <div class="sec-row">
+          <div>
+            <h2>Latest from our Blog</h2>
+            <p>Practical guides on UPI, payouts, payment security, and RBI updates.</p>
+          </div>
+          <a href="/blog" class="btn btn-outline">View all articles &rarr;</a>
+        </div>
+        <div class="blog-grid">
+          <article class="blog-card">
+            <a href="/blog/upi-record-824-million-payments-a-day">
+              <img src="/assets/blog/2026-12-28-upi-record-824-million-daily.jpg" alt="UPI hit a record 824 million payments a day in November 2026" loading="lazy" />
+            </a>
+            <div class="blog-body">
+              <div class="blog-meta">UPI &bull; Payment Gateway</div>
+              <a href="/blog/upi-record-824-million-payments-a-day"><h3>UPI Hits a Record 824 Million Payments a Day</h3></a>
+              <p>UPI averaged a record 824 million payments a day in November 2026. What the NPCI numbers mean for success rates.</p>
+              <div class="blog-foot"><span>28 Dec 2026</span><a href="/blog/upi-record-824-million-payments-a-day">Read &rarr;</a></div>
+            </div>
+          </article>
+          <article class="blog-card">
+            <a href="/blog/upi-fraud-fy27-1701-crore">
+              <img src="/assets/blog/2026-12-27-upi-fraud-fy27.jpg" alt="UPI fraud rose to ₹1,701 crore in FY27" loading="lazy" />
+            </a>
+            <div class="blog-body">
+              <div class="blog-meta">Security &bull; UPI Fraud</div>
+              <a href="/blog/upi-fraud-fy27-1701-crore"><h3>UPI Fraud Hits &#8377;1,701 Crore in 8 Months of FY27</h3></a>
+              <p>UPI fraud crossed &#8377;1,701 crore from April to November 2026. What the data shows and how to stay safe.</p>
+              <div class="blog-foot"><span>27 Dec 2026</span><a href="/blog/upi-fraud-fy27-1701-crore">Read &rarr;</a></div>
+            </div>
+          </article>
+          <article class="blog-card">
+            <a href="/blog/upi-market-share-cap-payment-orchestration">
+              <img src="/assets/blog/2026-12-24-upi-market-share-cap-payment-orchestration.jpg" alt="UPI 30% market share cap due December 31, 2026" loading="lazy" />
+            </a>
+            <div class="blog-body">
+              <div class="blog-meta">UPI &bull; Orchestration</div>
+              <a href="/blog/upi-market-share-cap-payment-orchestration"><h3>UPI&rsquo;s 30% Cap Due Dec 31: Why Orchestration Matters</h3></a>
+              <p>NPCI&rsquo;s 30% UPI app cap deadline is here. What it means for merchants and why multi-route setups help.</p>
+              <div class="blog-foot"><span>24 Dec 2026</span><a href="/blog/upi-market-share-cap-payment-orchestration">Read &rarr;</a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- Free tools strip -->
-    <section class="block" id="tools">
+    <section class="block" id="tools" style="padding-top:16px">
       <div class="wrap">
         <div class="tools-strip">
           <strong>Free Tools:</strong>
@@ -640,11 +754,139 @@
         </div>
       </div>
     </section>
+
+    <!-- Contact Us Form Section -->
+    <section class="block contact-wrap" id="contact">
+      <div class="wrap contact-grid">
+        <div class="contact-info-card">
+          <h2>Talk to our team</h2>
+          <p>Need a payment gateway, instant payouts, or a custom multi-acquirer setup? Send your requirement and our team will reach out within one business day.</p>
+          <div class="ci-item">
+            <div><strong>Email</strong><a href="mailto:info@paisape.in">info@paisape.in</a></div>
+          </div>
+          <div class="ci-item">
+            <div><strong>Phone</strong><a href="tel:02268833223">022 68833223</a></div>
+          </div>
+          <div class="ci-item">
+            <div><strong>Registered Office</strong>409, Fortune Emporio, Mira Road East, Mumbai, Maharashtra 401107</div>
+          </div>
+          <div style="margin-top:22px;display:flex;gap:10px;flex-wrap:wrap">
+            <a href="https://portal.paisape.in/signup" class="btn btn-primary">Create Account</a>
+            <a href="https://portal.paisape.in/login" class="btn btn-outline" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.3)">Merchant Login</a>
+          </div>
+        </div>
+
+        <form id="v2ContactForm" class="contact-form" action="/contact_us.php" method="POST">
+          <input type="text" name="fax" style="display:none" tabindex="-1" autocomplete="off" />
+          <div id="v2FormMsg" class="form-msg"></div>
+          <div class="form-grid">
+            <div class="field">
+              <label for="v2name">Full Name *</label>
+              <input id="v2name" name="name" type="text" required placeholder="Your name" />
+            </div>
+            <div class="field">
+              <label for="v2email">Business Email *</label>
+              <input id="v2email" name="email" type="email" required placeholder="you@company.com" />
+            </div>
+          </div>
+          <div class="form-grid">
+            <div class="field">
+              <label for="v2phone">Mobile Number *</label>
+              <input id="v2phone" name="phone" type="tel" required placeholder="10-digit mobile" />
+            </div>
+            <div class="field">
+              <label for="v2company">Company Name</label>
+              <input id="v2company" name="company" type="text" placeholder="Your business" />
+            </div>
+          </div>
+          <div class="field">
+            <label for="v2msg">How can we help? *</label>
+            <textarea id="v2msg" name="message" rows="4" required placeholder="Tell us about your payment volume or product interest..."></textarea>
+          </div>
+          <div class="cf-turnstile" data-sitekey="0x4AAAAAAEK5xfziz4tzXcoo" data-action="turnstile-spin-v2" style="margin:12px 0"></div>
+          <button id="v2Submit" type="submit" class="btn btn-primary" style="width:100%;padding:12px">Send Inquiry &rarr;</button>
+        </form>
+      </div>
+    </section>
   </main>
 
+  <!-- Full Footer -->
   <footer class="v2-foot">
     <div class="wrap">
-      Paisape v2 Preview &bull; <a href="/">View current live homepage</a> &bull; Not indexed by search engines
+      <div class="foot-grid">
+        <div>
+          <img src="/assets/logo-white.svg" alt="Paisape" class="foot-logo" />
+          <p class="foot-desc">Payments. Everytime. Everywhere. Payment gateway, instant payouts, connected banking, and orchestration for Indian businesses.</p>
+          <div class="foot-partners">
+            <p>Integrated Acquirers &amp; Rails</p>
+            <div class="partner-row">
+              <a href="https://pmny.in/er1smJcqj6z5" target="_blank" rel="noopener" class="partner-chip"><img src="/assets/payu-logo.svg" alt="PayU" /></a>
+              <a href="https://easebuzz.in/merchant/signup/Paisape1BU" target="_blank" rel="noopener" class="partner-chip"><img src="/assets/easebuzz-logo.svg" alt="Easebuzz" /></a>
+              <span class="partner-chip"><img src="/assets/zaakpay-logo.svg" alt="Zaakpay" /></span>
+            </div>
+          </div>
+          <a href="https://g.page/r/CQtkbB5VM2iYEBM/review" target="_blank" rel="noopener" class="qr-card">
+            <img src="/assets/google-review-qr.png" alt="Scan to review Paisape on Google" loading="lazy" />
+            <div><strong>Review us on Google &#9733;&#9733;&#9733;&#9733;&#9733;</strong><span>Scan QR or tap to open our profile &rarr;</span></div>
+          </a>
+        </div>
+        <div>
+          <h3 class="foot-h">Company</h3>
+          <ul class="foot-list">
+            <li><a href="/about-us">About Us</a></li>
+            <li><a href="/blog">Blog</a></li>
+            <li><a href="/contact">Contact Us</a></li>
+            <li><a href="https://portal.paisape.in/login">Login</a></li>
+            <li><a href="https://portal.paisape.in/signup">Sign Up</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="foot-h">Legal &amp; Certs</h3>
+          <ul class="foot-list">
+            <li><a href="/privacy">Privacy Policy</a></li>
+            <li><a href="/refund-policy">Refund Policy</a></li>
+            <li><a href="/terms-and-conditions">Terms &amp; Conditions</a></li>
+            <li><a href="https://www.iafcertsearch.org/certification/RC4pwKgEYuifFY9MQAMuaxjM" target="_blank" rel="noopener">ISO 9001:2015 QMS</a></li>
+            <li><a href="https://www.iafcertsearch.org/certification/EMahmahDvCLJcoeJoGLB1BaY" target="_blank" rel="noopener">ISO 27001:2022 ISMS</a></li>
+            <li><a href="/assets/startup-india-certificate.pdf" target="_blank" rel="noopener">DPIIT Startup India</a></li>
+            <li><a href="/assets/pci-dss-certificate.pdf" target="_blank" rel="noopener">PCI-DSS v4.0.1 (EU Cert)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="foot-h">Free Tools</h3>
+          <ul class="foot-list">
+            <li><a href="/upi-qr-generator">UPI QR Generator</a></li>
+            <li><a href="/card-bin-lookup">Card BIN Lookup</a></li>
+            <li><a href="/ifsc-finder">IFSC Code Finder</a></li>
+            <li><a href="/hsn-sac-finder">HSN &amp; SAC Finder</a></li>
+            <li><a href="/gst-invoice-generator">GST Invoice Generator</a></li>
+            <li><a href="/mcc-finder">MCC Code Finder</a></li>
+            <li><a href="/excel-reconciliation-tool">Excel Reconciliation</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="foot-h">Solutions</h3>
+          <ul class="foot-list">
+            <li><a href="/payment-orchestrator">Payment Orchestrator</a></li>
+            <li><a href="/payout">Instant Payouts</a></li>
+            <li><a href="/connected-banking">Connected Banking</a></li>
+            <li><a href="/payment-gateway">Payment Gateway</a></li>
+            <li><a href="/upi-switch">UPI Switch</a></li>
+            <li><a href="/neobanking">Issuing Solution</a></li>
+            <li><a href="/qr-code-solution">Merchant Acquiring</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div class="wrap foot-bottom-inner">
+        <div><strong style="color:#fff">Paisape Techfin Private Limited</strong> &bull; 409, Fortune Emporio, Mira Road East, Mumbai, Maharashtra 401107</div>
+        <div style="display:flex;gap:16px;flex-wrap:wrap">
+          <a href="mailto:info@paisape.in">info@paisape.in</a>
+          <a href="tel:02268833223">022 68833223</a>
+          <span>&copy; 2026 Paisape Techfin Pvt. Ltd.</span>
+        </div>
+      </div>
     </div>
   </footer>
 
@@ -697,6 +939,38 @@
           status.classList.remove('warn');
         }
       });
+
+      // Real contact form submission
+      const form = document.getElementById('v2ContactForm');
+      const formMsg = document.getElementById('v2FormMsg');
+      const submitBtn = document.getElementById('v2Submit');
+      if (form) {
+        form.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          formMsg.className = 'form-msg';
+          submitBtn.disabled = true;
+          submitBtn.textContent = 'Sending...';
+          try {
+            const res = await fetch('/contact_us.php', { method: 'POST', body: new FormData(form) });
+            const data = await res.json();
+            if (res.ok && data.status === 'success') {
+              formMsg.textContent = data.message || 'Thank you! We will connect with you shortly.';
+              formMsg.className = 'form-msg ok';
+              form.reset();
+            } else {
+              formMsg.textContent = data.message || 'Unable to submit right now. Please try again.';
+              formMsg.className = 'form-msg err';
+            }
+          } catch {
+            formMsg.textContent = 'Network error. Please try again in a moment.';
+            formMsg.className = 'form-msg err';
+          } finally {
+            if (window.turnstile) { try { window.turnstile.reset(); } catch {} }
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = 'Send Inquiry &rarr;';
+          }
+        });
+      }
     })();
   </script>
 </body>
