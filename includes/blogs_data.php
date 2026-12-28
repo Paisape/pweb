@@ -6,6 +6,17 @@
 function get_all_blogs() {
     $static_blogs = [
         [
+            'slug' => 'upi-market-share-cap-payment-orchestration',
+            'url' => '/blog/upi-market-share-cap-payment-orchestration',
+            'title' => "UPI's 30% Cap Due Dec 31: Why Payment Orchestration Matters",
+            'image' => '/assets/blog/2026-12-24-upi-market-share-cap-payment-orchestration.jpg',
+            'category' => 'UPI • Payment Orchestration',
+            'read_time' => '4 min read',
+            'date' => '24 Dec 2026',
+            'timestamp' => strtotime('2026-12-24 10:00:00'),
+            'description' => "NPCI's 30% UPI app cap is due on Dec 31, 2026, with another delay under talks. What it means for merchants and why payment orchestration helps."
+        ],
+        [
             'slug' => 'payment-gateway-without-gst',
             'url' => '/blog/payment-gateway-without-gst',
             'title' => 'Payment Gateway Without GST in India: What New Businesses Need',
