@@ -180,6 +180,69 @@
 
     <div id="grid" class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
 
+      <!-- UPI Hit a Record 824 Million Payments a Day in November -->
+      <article class="post card-lift flex flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm" data-cat="upi" data-reveal data-delay="0">
+        <a href="/blog/upi-record-824-million-payments-a-day" class="block overflow-hidden h-48 bg-slate-100">
+          <img src="/assets/blog/2026-12-28-upi-record-824-million-daily.jpg" alt="Paisape notebook graphic for payment gateway India: UPI hit a record 824 million payments a day in November 2026." class="h-full w-full object-cover transition duration-500 hover:scale-105" loading="lazy" />
+        </a>
+        <div class="flex flex-1 flex-col p-6">
+          <div class="flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.14em]">
+            <span class="text-brand">UPI &bull; Payment Gateway</span>
+            <span class="text-body/50">4 min read</span>
+          </div>
+          <a href="/blog/upi-record-824-million-payments-a-day">
+            <h3 class="mt-3 font-display text-[16px] font-bold leading-snug text-ink hover:text-brand">UPI Hits a Record 824 Million Payments a Day</h3>
+          </a>
+          <p class="mt-2.5 flex-1 text-[13.5px] leading-relaxed text-body">UPI averaged a record 824 million payments a day in November 2026. What the NPCI numbers mean for success rates and your payment gateway in India.</p>
+          <div class="mt-5 flex items-center justify-between border-t border-slate-100 pt-4">
+            <span class="text-[12px] text-body/70">28 Dec 2026</span>
+            <a href="/blog/upi-record-824-million-payments-a-day" class="inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand">Read &rarr;</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- UPI Fraud Crossed ₹1,701 Crore in Just Eight Months of FY27 -->
+      <article class="post card-lift flex flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm" data-cat="upi" data-reveal data-delay="0">
+        <a href="/blog/upi-fraud-fy27-1701-crore" class="block overflow-hidden h-48 bg-slate-100">
+          <img src="/assets/blog/2026-12-27-upi-fraud-fy27.jpg" alt="Notebook style chart showing UPI fraud in India rising to ₹1,701 crore in the first eight months of FY27." class="h-full w-full object-cover transition duration-500 hover:scale-105" loading="lazy" />
+        </a>
+        <div class="flex flex-1 flex-col p-6">
+          <div class="flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.14em]">
+            <span class="text-brand">Security &bull; UPI Fraud</span>
+            <span class="text-body/50">5 min read</span>
+          </div>
+          <a href="/blog/upi-fraud-fy27-1701-crore">
+            <h3 class="mt-3 font-display text-[16px] font-bold leading-snug text-ink hover:text-brand">UPI Fraud Hits &#8377;1,701 Crore in 8 Months of FY27</h3>
+          </a>
+          <p class="mt-2.5 flex-1 text-[13.5px] leading-relaxed text-body">UPI fraud crossed &#8377;1,701 crore from April to November 2026, more than all of FY26. What the numbers show and how to keep your UPI PIN safe.</p>
+          <div class="mt-5 flex items-center justify-between border-t border-slate-100 pt-4">
+            <span class="text-[12px] text-body/70">27 Dec 2026</span>
+            <a href="/blog/upi-fraud-fy27-1701-crore" class="inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand">Read &rarr;</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- UPI's 30% Cap Due Dec 31: Why Payment Orchestration Matters -->
+      <article class="post card-lift flex flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm" data-cat="orchestration" data-reveal data-delay="0">
+        <a href="/blog/upi-market-share-cap-payment-orchestration" class="block overflow-hidden h-48 bg-slate-100">
+          <img src="/assets/blog/2026-12-24-upi-market-share-cap-payment-orchestration.jpg" alt="Paisape notebook graphic on payment orchestration and the UPI 30% market share cap due on December 31, 2026." class="h-full w-full object-cover transition duration-500 hover:scale-105" loading="lazy" />
+        </a>
+        <div class="flex flex-1 flex-col p-6">
+          <div class="flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.14em]">
+            <span class="text-brand">UPI &bull; Payment Orchestration</span>
+            <span class="text-body/50">4 min read</span>
+          </div>
+          <a href="/blog/upi-market-share-cap-payment-orchestration">
+            <h3 class="mt-3 font-display text-[16px] font-bold leading-snug text-ink hover:text-brand">UPI&rsquo;s 30% Cap Due Dec 31: Why Payment Orchestration Matters</h3>
+          </a>
+          <p class="mt-2.5 flex-1 text-[13.5px] leading-relaxed text-body">NPCI&rsquo;s 30% UPI app cap is due on Dec 31, 2026, with another delay under talks. What it means for merchants and why payment orchestration helps.</p>
+          <div class="mt-5 flex items-center justify-between border-t border-slate-100 pt-4">
+            <span class="text-[12px] text-body/70">24 Dec 2026</span>
+            <a href="/blog/upi-market-share-cap-payment-orchestration" class="inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand">Read &rarr;</a>
+          </div>
+        </div>
+      </article>
+
       <!-- Payment Gateway Without GST in India -->
       <article class="post card-lift flex flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm" data-cat="compliance" data-reveal data-delay="0">
         <a href="/blog/payment-gateway-without-gst" class="block overflow-hidden h-48 bg-slate-100">
