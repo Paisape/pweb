@@ -6,6 +6,17 @@
 function get_all_blogs() {
     $static_blogs = [
         [
+            'slug' => 'upi-fraud-fy27-1701-crore',
+            'url' => '/blog/upi-fraud-fy27-1701-crore',
+            'title' => 'UPI Fraud Hits ₹1,701 Crore in 8 Months of FY27',
+            'image' => '/assets/blog/2026-12-27-upi-fraud-fy27.jpg',
+            'category' => 'Security • UPI Fraud',
+            'read_time' => '5 min read',
+            'date' => '27 Dec 2026',
+            'timestamp' => strtotime('2026-12-27 10:00:00'),
+            'description' => "UPI fraud crossed ₹1,701 crore from April to November 2026, more than all of FY26. What the numbers show and how to keep your UPI PIN safe."
+        ],
+        [
             'slug' => 'upi-market-share-cap-payment-orchestration',
             'url' => '/blog/upi-market-share-cap-payment-orchestration',
             'title' => "UPI's 30% Cap Due Dec 31: Why Payment Orchestration Matters",
