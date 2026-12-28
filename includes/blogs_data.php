@@ -6,6 +6,17 @@
 function get_all_blogs() {
     $static_blogs = [
         [
+            'slug' => 'upi-record-824-million-payments-a-day',
+            'url' => '/blog/upi-record-824-million-payments-a-day',
+            'title' => 'UPI Hits a Record 824 Million Payments a Day',
+            'image' => '/assets/blog/2026-12-28-upi-record-824-million-daily.jpg',
+            'category' => 'UPI • Payment Gateway',
+            'read_time' => '4 min read',
+            'date' => '28 Dec 2026',
+            'timestamp' => strtotime('2026-12-28 10:00:00'),
+            'description' => "UPI averaged a record 824 million payments a day in November 2026. What the NPCI numbers mean for success rates and your payment gateway in India."
+        ],
+        [
             'slug' => 'upi-fraud-fy27-1701-crore',
             'url' => '/blog/upi-fraud-fy27-1701-crore',
             'title' => 'UPI Fraud Hits ₹1,701 Crore in 8 Months of FY27',
