@@ -1,11 +1,8 @@
-name: Auto Social Post on Blog Publish
+name: Manual Social Post on Blog Publish
 
 on:
-  push:
-    branches: [main]
-  repository_dispatch:     # Triggered by Coolify post-deployment webhook
-    types: [coolify_deployed]
-  workflow_dispatch:       # Allows manual trigger from GitHub UI
+  # Auto-posting disabled — only runs when triggered manually from GitHub Actions UI.
+  workflow_dispatch:
     inputs:
       blog_slug:
         description: 'Blog slug to post manually (leave empty for auto-detect newest)'
